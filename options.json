@@ -1,0 +1,41 @@
+{
+  "menu": {
+    "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
+    "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
+    "category-1": "{{{subitems}}}\n"
+  },
+  "rules": {
+    "exclude": [
+      "Home.md"
+    ],
+    "order": [
+      "articles.md",
+      "ci.md",
+      "ci@git.md",
+      "dev@electron.md",
+      "dev@elk.md",
+      "dev@etl.md",
+      "dev@lang.md",
+      "dev@modular-archi.md",
+      "dev@os.md",
+      "dev@processes.md",
+      "dev@threading.md",
+      "lang@coding-conventions.md",
+      "lang@cpp.md",
+      "lang@dotnet.md",
+      "lang@dotnet@netstandard.md",
+      "lang@fun.md",
+      "lang@python.md",
+      "lang@twincat.md",
+      "misc.md",
+      "os@windows.md",
+      "os@wsl.md",
+      "trainings.md"
+    ]
+  },
+  "separator": "@",
+  "linkTemplate": "./%s",
+  "menuFile": "_Sidebar.md",
+  "multilang": false,
+  "menuOnly": true
+}
