@@ -18,6 +18,7 @@
     * [fun](./lang%40fun)
     * [python](./lang%40python)
     * [twincat](./lang%40twincat)
+    * [rust](./lang%40rust)
   * [misc](./misc)
   * os
     * [windows](./os%40windows)

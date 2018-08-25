@@ -195,7 +195,3 @@ Only works in Windows 10...
 	
 	[HKEY_CURRENT_USER\Console]
 	"VirtualTerminalLevel"=dword:00000001
-
-## Setup Rust Debugging in VS Code
-
-[http://www.brycevandyk.com/debug-rust-on-windows-with-visual-studio-code-and-the-msvc-debugger/](http://www.brycevandyk.com/debug-rust-on-windows-with-visual-studio-code-and-the-msvc-debugger/) 
