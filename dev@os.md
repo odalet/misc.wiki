@@ -9,6 +9,14 @@
 	* PDF doc: [http://www.jbox.dk/presentations/sanostech.pdf](http://www.jbox.dk/presentations/sanostech.pdf)
 	* Builds: [http://www.jbox.dk/sanos/latest.shtm](http://www.jbox.dk/sanos/latest.shtm)
 
+## Linux
+
+### Old versions
+
+* [https://github.com/joeangel/linux-0.0.1](https://github.com/joeangel/linux-0.0.1)
+* [https://www.kernel.org/pub/linux/kernel/Historic/old-versions/](https://www.kernel.org/pub/linux/kernel/Historic/old-versions/)
+* [https://www.kernel.org/](https://www.kernel.org/)
+
 ## Compilers & libs
 
 * Tiny C: [https://bellard.org/tcc/](https://bellard.org/tcc/)
