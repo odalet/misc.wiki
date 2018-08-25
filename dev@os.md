@@ -1,6 +1,9 @@
 # OS Dev
 
 * OS Dev Wiki: [https://wiki.osdev.org/](https://wiki.osdev.org/)
+* [http://a.michelizza.free.fr/pmwiki.php?n=TutoOS.Intro](http://a.michelizza.free.fr/pmwiki.php?n=TutoOS.Intro) 
+* [http://www.osdever.net/tutorials/](http://www.osdever.net/tutorials/) 
+* [http://www.brokenthorn.com/Resources/OSDevIndex.html](http://www.brokenthorn.com/Resources/OSDevIndex.html)
 
 ## Sanos
 
