@@ -8,6 +8,8 @@
     * [lang](./dev%40lang)
     * [modular archi](./dev%40modular-archi)
     * [os](./dev%40os)
+      * [boot](./dev%40os%40boot)
+      * [emulation](./dev%40os%40emulation)
     * [processes](./dev%40processes)
     * [threading](./dev%40threading)
   * lang
