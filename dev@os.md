@@ -38,6 +38,8 @@
 
 ## Compilers & libs
 
+X-compil: [Compilation](dev@os@compilation.md)
+
 * Tiny C: [https://bellard.org/tcc/](https://bellard.org/tcc/)
 * Nasm: [https://www.nasm.us/](https://www.nasm.us/)
 * µ C Libs: [https://uclibc.org/other_libs.html](https://uclibc.org/other_libs.html)
