@@ -12,6 +12,7 @@
 ## ADS
 
 * OSS C++ Impl: [https://github.com/Beckhoff/ADS](https://github.com/Beckhoff/ADS)
+* Python: [https://github.com/stlehmann/pyads](https://github.com/stlehmann/pyads)
 * OSS C# Clients: 
 	* [https://github.com/MrCircuit/adsclient](https://github.com/MrCircuit/adsclient)
 	* [https://github.com/nikvoronin/AdsRemote](https://github.com/nikvoronin/AdsRemote)
