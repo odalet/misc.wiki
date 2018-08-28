@@ -15,6 +15,19 @@
 	* **myrepos**: [https://myrepos.branchable.com/](https://myrepos.branchable.com/)
 	* Google's repo: [https://source.android.com/setup/develop/](https://source.android.com/setup/develop/)
 
+## Huge repos handling
+
+* [https://www.atlassian.com/blog/git/handle-big-repositories-git](https://www.atlassian.com/blog/git/handle-big-repositories-git)
+	* shallow clone: `git clone --depth [depth] [remote-url]`
+	* 1-branch only clone: `git clone [remote url] --branch [branch_name] --single-branch [folder]`
+	* sparse checkout:
+		* [https://stackoverflow.com/questions/600079/how-do-i-clone-a-subdirectory-only-of-a-git-repository](https://stackoverflow.com/questions/600079/how-do-i-clone-a-subdirectory-only-of-a-git-repository)
+		* shallow clone + sparse checkout: [https://stackoverflow.com/questions/600079/how-do-i-clone-a-subdirectory-only-of-a-git-repository/28039894#28039894](https://stackoverflow.com/questions/600079/how-do-i-clone-a-subdirectory-only-of-a-git-repository/28039894#28039894)
+	* Via svn: [https://stackoverflow.com/questions/7106012/download-a-single-folder-or-directory-from-a-github-repo/18324458#18324458](https://stackoverflow.com/questions/7106012/download-a-single-folder-or-directory-from-a-github-repo/18324458#18324458)
+* sub-modules: [https://www.atlassian.com/blog/git/git-submodules-workflows-tips](https://www.atlassian.com/blog/git/git-submodules-workflows-tips)
+* sub-trees: [https://www.atlassian.com/blog/git/alternatives-to-git-submodule-git-subtree](https://www.atlassian.com/blog/git/alternatives-to-git-submodule-git-subtree) 
+* partial clone: [https://github.com/git/git/blob/master/Documentation/technical/partial-clone.txt](https://github.com/git/git/blob/master/Documentation/technical/partial-clone.txt)
+
 ## Trigger builds + Include/Exclude path
 
 * VSTS:
