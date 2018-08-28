@@ -12,7 +12,9 @@
 ## ADS
 
 * OSS C++ Impl: [https://github.com/Beckhoff/ADS](https://github.com/Beckhoff/ADS)
-* ODD C# Client: [https://github.com/MrCircuit/adsclient](https://github.com/MrCircuit/adsclient)
+* OSS C# Clients: 
+	* [https://github.com/MrCircuit/adsclient](https://github.com/MrCircuit/adsclient)
+	* [https://github.com/nikvoronin/AdsRemote](https://github.com/nikvoronin/AdsRemote)
 
 ## Automation
 
