@@ -14,6 +14,7 @@
       * [emulation](./dev%40os%40emulation)
     * [processes](./dev%40processes)
     * [threading](./dev%40threading)
+    * [logging](./dev%40logging)
   * lang
     * [coding conventions](./lang%40coding-conventions)
     * [cpp](./lang%40cpp)
