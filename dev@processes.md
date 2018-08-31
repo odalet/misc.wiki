@@ -5,6 +5,10 @@
 * Circus (python): [http://circus.readthedocs.io/en/latest/](http://circus.readthedocs.io/en/latest/)
 * Supervisord (no Windows): [http://supervisord.org/index.html](http://supervisord.org/index.html)
 
+## Piping tasks in a console
+
+* Bullseye: [https://codeopinion.com/creating-simple-tasks-in-net-with-bullseye/](https://codeopinion.com/creating-simple-tasks-in-net-with-bullseye/)
+	* [https://github.com/adamralph/bullseye/](https://github.com/adamralph/bullseye/)
 ## Gracefully terminating a process
 
 ### Windows
