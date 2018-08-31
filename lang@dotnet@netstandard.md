@@ -14,6 +14,7 @@
 * Ctrl+C / SIGTERM: [https://docs.microsoft.com/en-us/dotnet/api/microsoft.extensions.hosting.hostinghostbuilderextensions.useconsolelifetime?view=aspnetcore-2.1](https://docs.microsoft.com/en-us/dotnet/api/microsoft.extensions.hosting.hostinghostbuilderextensions.useconsolelifetime?view=aspnetcore-2.1)
 
 ## Architecture
+
 * [http://piotrgankiewicz.com/2018/07/05/net-core-microservices-dshop/](http://piotrgankiewicz.com/2018/07/05/net-core-microservices-dshop/)
 * [http://piotrgankiewicz.com/2018/07/09/net-core-microservices-theory-dshop-solution-structure/](http://piotrgankiewicz.com/2018/07/09/net-core-microservices-theory-dshop-solution-structure/)
 * [http://piotrgankiewicz.com/2017/03/13/net-core-continuous-deployment-part-i-travis-ci-integration/](http://piotrgankiewicz.com/2017/03/13/net-core-continuous-deployment-part-i-travis-ci-integration/)
