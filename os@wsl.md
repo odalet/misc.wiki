@@ -4,6 +4,8 @@
 
 ### Offline installs
 
+* [https://superuser.com/questions/1271682/is-there-a-way-of-installing-windows-subsystem-for-linux-on-win10-v1709-withou](https://superuser.com/questions/1271682/is-there-a-way-of-installing-windows-subsystem-for-linux-on-win10-v1709-withou)
+	* [https://docs.microsoft.com/en-us/windows/wsl/install-on-server](https://docs.microsoft.com/en-us/windows/wsl/install-on-server) 
 * LxRunOffline (no Microsoft's Ubuntu 18.04 this way...):
 	* [https://github.com/DDoSolitary/LxRunOffline](https://github.com/DDoSolitary/LxRunOffline)
 	* [https://github.com/DDoSolitary/LxRunOffline/wiki](https://github.com/DDoSolitary/LxRunOffline/wiki)
