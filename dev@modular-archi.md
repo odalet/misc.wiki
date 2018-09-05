@@ -64,6 +64,8 @@
 	* [https://insidethecpu.com/2015/05/22/microservices-with-c-and-rabbitmq/](https://insidethecpu.com/2015/05/22/microservices-with-c-and-rabbitmq/)
 	* [https://insidethecpu.com/2015/07/17/microservices-in-c-part-1-building-and-testing/](https://insidethecpu.com/2015/07/17/microservices-in-c-part-1-building-and-testing/)
 	* [https://insidethecpu.com/2015/07/31/microservices-in-c-part-2-consistent-message-delivery/](https://insidethecpu.com/2015/07/31/microservices-in-c-part-2-consistent-message-delivery/)
+* Sample RPC
+	* [https://github.com/rabbitmq/rabbitmq-tutorials/blob/master/dotnet/RPCClient/RPCClient.cs](https://github.com/rabbitmq/rabbitmq-tutorials/blob/master/dotnet/RPCClient/RPCClient.cs)
 
 ## Actor frameworks
 
