@@ -15,6 +15,7 @@
     * [processes](./dev%40processes)
     * [threading](./dev%40threading)
     * [logging](./dev%40logging)
+    * [installers](./dev%40installers)
   * lang
     * [coding conventions](./lang%40coding-conventions)
     * [cpp](./lang%40cpp)

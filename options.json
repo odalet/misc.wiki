@@ -25,6 +25,7 @@
       "dev@processes.md",
       "dev@threading.md",
       "dev@logging.md",
+	  "dev@installers.md",
       "lang@coding-conventions.md",
       "lang@cpp.md",
       "lang@dotnet.md",
