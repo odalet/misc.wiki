@@ -41,6 +41,7 @@
 
 ## Command-line
 
+* How is it possible to run Wordpad by just typing its name even though it isn’t on the PATH? [https://blogs.msdn.microsoft.com/oldnewthing/20110725-00/?p=10073/](https://blogs.msdn.microsoft.com/oldnewthing/20110725-00/?p=10073/)
 * Retrieve executables from Path on Windows:
 	* [https://stackoverflow.com/questions/3855956/check-if-an-executable-exists-in-the-windows-path](https://stackoverflow.com/questions/3855956/check-if-an-executable-exists-in-the-windows-path)
 	* [https://docs.microsoft.com/en-us/windows/desktop/api/shlwapi/nf-shlwapi-pathfindonpatha](https://docs.microsoft.com/en-us/windows/desktop/api/shlwapi/nf-shlwapi-pathfindonpatha)
