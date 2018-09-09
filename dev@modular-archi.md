@@ -39,6 +39,17 @@
 	* [https://github.com/dangeabunea/PMonitor](https://github.com/dangeabunea/PMonitor)
 	* [http://www.dotnetframework.org/default.aspx/WCF/WCF/3@5@30729@1/untmp/Orcas/SP/ndp/cdf/src/WCF/infocard/Service/managed/Microsoft/InfoCards/ProcessMonitor@cs/1/ProcessMonitor@cs](http://www.dotnetframework.org/default.aspx/WCF/WCF/3@5@30729@1/untmp/Orcas/SP/ndp/cdf/src/WCF/infocard/Service/managed/Microsoft/InfoCards/ProcessMonitor@cs/1/ProcessMonitor@cs)
 
+## Command-line
+
+* Retrieve executables from Path on Windows:
+	* [https://stackoverflow.com/questions/3855956/check-if-an-executable-exists-in-the-windows-path](https://stackoverflow.com/questions/3855956/check-if-an-executable-exists-in-the-windows-path)
+	* [https://docs.microsoft.com/en-us/windows/desktop/api/shlwapi/nf-shlwapi-pathfindonpatha](https://docs.microsoft.com/en-us/windows/desktop/api/shlwapi/nf-shlwapi-pathfindonpatha)
+		* [https://www.pinvoke.net/default.aspx/shlwapi.PathFindOnPath](https://www.pinvoke.net/default.aspx/shlwapi.PathFindOnPath)
+		* [https://github.com/dahall/Vanara/blob/master/PInvoke/ShlwApi/ShlwApi.PathXX.cs#L518](https://github.com/dahall/Vanara/blob/master/PInvoke/ShlwApi/ShlwApi.PathXX.cs#L518)
+* Linux:
+	* Which source code: [https://sources.debian.org/src/debianutils/4.8.6/which/](https://sources.debian.org/src/debianutils/4.8.6/which/)
+
+
 ## ServiceStack
 
 * Home: [https://servicestack.net/](https://servicestack.net/)
