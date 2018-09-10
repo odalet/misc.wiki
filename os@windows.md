@@ -25,3 +25,7 @@ As of 2018/08/14:
 	* [https://github.com/dotnet/standard/blob/master/docs/versions.md](https://github.com/dotnet/standard/blob/master/docs/versions.md)
 
 * .NET Core 2.1 is still .NET Standard 2.0 --> [https://stackoverflow.com/questions/49600807/target-netstandard-2-1-preview](https://stackoverflow.com/questions/49600807/target-netstandard-2-1-preview)
+
+## Tips
+
+* How to Make Windows 10 Accept File Paths Over 260 Characters: [https://www.howtogeek.com/266621/how-to-make-windows-10-accept-file-paths-over-260-characters/](https://www.howtogeek.com/266621/how-to-make-windows-10-accept-file-paths-over-260-characters/)
