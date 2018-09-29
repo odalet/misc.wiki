@@ -8,15 +8,25 @@
 * Revoir les interfaces d'exposition des résultats de validation
 	* Done: moins d'interfaces ; on renvoie directement des `ValidationRule<string>`
 
+## RPC with gRpc
+
+* Hashicorp has developped a golang:gRpc based plugin framework. It is open-sourced here: https://github.com/hashicorp/go-plugin
+	* Example interop with python plugin: https://github.com/hashicorp/go-plugin/blob/master/examples/grpc/plugin-python/plugin.py
+	* Protocol negotiation: https://docs.hashicorp.com/sentinel/internals/plugins
+	* Messages definition: https://github.com/hashicorp/sentinel-sdk/blob/master/proto/import.proto
+	* Broker? https://github.com/hashicorp/go-plugin/blob/master/grpc_broker.proto
+	* Multiplexing?
+
+
 ## Threading
 
-* Limiting concurrent threads: [http://markheath.net/post/constraining-concurrent-threads-csharp](http://markheath.net/post/constraining-concurrent-threads-csharp)
+* Limiting concurrent threads: http://markheath.net/post/constraining-concurrent-threads-csharp
 
 ## Micro-services
 
-* Polly (circuit breaker and the likes...): [https://github.com/App-vNext/Polly](https://github.com/App-vNext/Polly)
-	* [https://github.com/App-vNext/Polly/wiki/Circuit-Breaker](https://github.com/App-vNext/Polly/wiki/Circuit-Breaker)
-	* [https://github.com/App-vNext/Polly/wiki/Bulkhead](https://github.com/App-vNext/Polly/wiki/Bulkhead)
+* Polly (circuit breaker and the likes...): https://github.com/App-vNext/Polly
+	* https://github.com/App-vNext/Polly/wiki/Circuit-Breaker
+	* https://github.com/App-vNext/Polly/wiki/Bulkhead
 
 
 ## Process-based Architecture
@@ -106,7 +116,7 @@
 * [https://github.com/actor-framework/actor-framework](https://github.com/actor-framework/actor-framework)
 * [http://matthias.vallentin.net/slides/caf-rise.pdf](http://matthias.vallentin.net/slides/caf-rise.pdf)
 
-###Interop
+### Interop
 
 * CAF: NO [https://groups.google.com/forum/#!topic/actor-framework/-SsSiLdTico](https://groups.google.com/forum/#!topic/actor-framework/-SsSiLdTico)
 * Akka Artery (Experimental, UDP): [https://doc.akka.io/docs/akka/2.4/scala/remoting-artery.html](https://doc.akka.io/docs/akka/2.4/scala/remoting-artery.html)
