@@ -10,7 +10,7 @@
 
 ## RPC with gRpc
 
-* Hashicorp has developped a golang:gRpc based plugin framework. It is open-sourced here: https://github.com/hashicorp/go-plugin
+* Hashicorp has developped a golang/gRpc based plugin framework. It is open-sourced here: https://github.com/hashicorp/go-plugin
 	* Example interop with python plugin: https://github.com/hashicorp/go-plugin/blob/master/examples/grpc/plugin-python/plugin.py
 	* Protocol negotiation: https://docs.hashicorp.com/sentinel/internals/plugins
 	* Messages definition: https://github.com/hashicorp/sentinel-sdk/blob/master/proto/import.proto
