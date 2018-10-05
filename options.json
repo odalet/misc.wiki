@@ -10,10 +10,11 @@
     ],
     "order": [
       "articles.md",
+      "archi@modular-archi.md",
+      "archi@data.md",
       "ci.md",
       "ci@git.md",
-      "ci@docker.md",
-      "dev@modular-archi.md",
+      "ci@docker.md",      
       "dev@electron.md",
       "dev@elk.md",
       "dev@etl.md",

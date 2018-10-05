@@ -1,9 +1,11 @@
   * [articles](./articles)
+  * archi
+    * [modular archi](./archi%40modular-archi)
+    * [data](./archi%40data)
   * [ci](./ci)
     * [git](./ci%40git)
     * [docker](./ci%40docker)
-  * dev
-    * [modular archi](./dev%40modular-archi)
+  * dev    
     * [electron](./dev%40electron)
     * [elk](./dev%40elk)
     * [etl](./dev%40etl)
