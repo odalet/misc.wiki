@@ -7,3 +7,13 @@
 * Confluent's blog
   * Overview: <https://www.confluent.io/blog/stream-data-platform-1/> and <https://www.confluent.io/blog/stream-data-platform-2/>
   * Kafka for Data Scientists: <https://www.confluent.io/blog/putting-power-apache-kafka-hands-data-scientists/>
+
+## Machining Data
+
+* MTConnect vs OPC-UA: <https://www.mmsonline.com/columns/the-difference-between-mtconnect-and-opc-ua>
+
+### MTConnect
+
+### OPC-UA
+
+### MQTT
