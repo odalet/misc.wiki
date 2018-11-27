@@ -35,3 +35,7 @@
 ### OPC-UA
 
 ### MQTT
+
+## MongoDB
+
+* Article at red-gate: <https://www.red-gate.com/simple-talk/dotnet/net-development/how-to-program-with-mongodb-using-the-net-driver/>
