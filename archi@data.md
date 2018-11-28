@@ -38,4 +38,6 @@
 
 ## MongoDB
 
-* Article at red-gate: <https://www.red-gate.com/simple-talk/dotnet/net-development/how-to-program-with-mongodb-using-the-net-driver/>
+* Articles at red-gate:
+  * MongoDB: <https://www.red-gate.com/simple-talk/dotnet/net-development/how-to-program-with-mongodb-using-the-net-driver/>
+  * CQRS (using ASP.NET Core, RabbitMQ and MongoDB): <https://www.red-gate.com/simple-talk/dotnet/c-programming/getting-started-with-cqrs-part-1/>
