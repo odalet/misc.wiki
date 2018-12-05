@@ -19,6 +19,7 @@
     * [threading](./dev%40threading)
     * [logging](./dev%40logging)
     * [installers](./dev%40installers)
+	* [Visual Studio](./dev%40vstudio)
   * ops
     * [vm](./ops%40vm)
   * lang
