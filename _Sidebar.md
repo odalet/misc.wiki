@@ -10,6 +10,7 @@
     * [elk](./dev%40elk)
     * [etl](./dev%40etl)
     * [lang](./dev%40lang)
+	  * [compilation](./dev%40lang%40compilation)
       * [g-code](./dev%40lang%40gcode)
     * [os](./dev%40os)
       * [boot](./dev%40os%40boot)
