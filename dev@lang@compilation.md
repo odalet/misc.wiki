@@ -11,3 +11,7 @@
 * **Minsk**:
   * Github: <https://github.com/terrajobst/minsk>
   * Youtube Series: <https://www.youtube.com/playlist?list=PLRAdsfhKI4OWNOSfS7EUu5GRAVmze1t2y>
+
+## Tricks
+
+* **TextReader** to **IEnumerable**: <http://blog.einbu.no/2009/03/parsing-textfiles-with-linq/>
