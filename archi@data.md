@@ -19,6 +19,9 @@
 * **TIG** Stack (Telegraf/InfluxDB/Grafana) - MQTT -> Telegraf -> InfluxDB:
   * <https://xebia.com/blog/use-the-tig-stack-to-create-your-iot-home-automation-dashboards/>
   * <https://www.andymelichar.com/2017/02/26/iot-data-management-with-the-tig-stack/>
+* **Telegraf + MQTT** issues; how to map MQTT topics to InfluxDB tags and measurements?
+  * There is a proposal; howvever it is not implemented... As of now, the hack is to consume one's MQTT topics and re-publish them into a new 'unpacked' topic for consumption by Telegraf: _My current ugly workaround for this is that I write a small program that extracts fields from the topic and posts them on a new "unpacked" topic with the payload as json. I can then use the datatype json and the "tag_keys" to add specific json fields as tags in influxdb._ See <https://github.com/influxdata/telegraf/issues/648>.
+
 * Grafana vs Kibana: <https://logz.io/blog/grafana-vs-kibana/>
   * Logs vs. metrics: _Grafana is designed for analyzing and visualizing metrics (...). Kibana, on the other hand, runs on top of Elasticsearch and is used primarily for analyzing log messages._
 
