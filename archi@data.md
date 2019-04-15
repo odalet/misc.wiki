@@ -1,5 +1,27 @@
 # Data Architecture
 
+## Time Series, events, logging...
+
+* Influxdata - **TICK** Stack: <https://www.influxdata.com/time-series-platform/>
+  * Telegraf
+    * RabbitMQ Input Plugin: <https://github.com/influxdata/telegraf/tree/master/plugins/inputs/rabbitmq>
+    * MQTT Consumer Input Plugin: <https://github.com/influxdata/telegraf/tree/master/plugins/inputs/mqtt_consumer>
+      * <https://github.com/influxdata/telegraf/issues/4580>
+    * NB: runs on Windows: <https://github.com/influxdata/telegraf/blob/master/docs/WINDOWS_SERVICE.md>
+  * InfluxDB
+  * Chronograf
+    * Grafana vs Chronograf: <https://community.influxdata.com/t/grafana-and-chronograf-concurrents-what-is-the-difference/8282/2> 
+    * Use cases:
+      * _Chronograf is better at data exploration and understanding schemas for InfluxDB data._
+      * _Typically we tell people to use Chronograf to explore and play around with their data. Once they find something they want to be able to check/monitor then you create a Grafana dashboard and/or alert based on that data. If you have to find new data inside Grafana, well it can be painful_
+  * Kapacitor
+* InfluxDB + Grafana + Chronograf: <https://medium.com/@xaviergeerinck/how-to-visualize-metrics-with-grafana-and-chronograf-by-using-influxdb-450a6b796710>
+* **TIG** Stack (Telegraf/InfluxDB/Grafana) - MQTT -> Telegraf -> InfluxDB:
+  * <https://xebia.com/blog/use-the-tig-stack-to-create-your-iot-home-automation-dashboards/>
+  * <https://www.andymelichar.com/2017/02/26/iot-data-management-with-the-tig-stack/>
+* Grafana vs Kibana: <https://logz.io/blog/grafana-vs-kibana/>
+  * Logs vs. metrics: _Grafana is designed for analyzing and visualizing metrics (...). Kibana, on the other hand, runs on top of Elasticsearch and is used primarily for analyzing log messages._
+
 ## Big Data, Streaming
 
 ### Apache Kafka
@@ -20,8 +42,9 @@
     * <https://github.com/bureau14/kafka-connect-qdb>
     * <https://jujucharms.com/u/bigdata-dev/kafka-quasardb/>
 
-### Juju
+### Juju (Hadoop platform)
 
+Juju: _The reference implementation of the Anssr Data Platform, developed by Juju experts at Spicule._
 * <https://jujucharms.com/>
   * <https://jujucharms.com/big-data>
   * <https://jujucharms.com/how-it-works>
