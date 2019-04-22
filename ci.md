@@ -6,6 +6,14 @@
 	* Appveyor config: https://github.com/Microsoft/perfview/blob/master/appveyor.yml
 	* Codecov config: https://github.com/Microsoft/perfview/blob/master/.codecov.yml
 
+## CI/CD
+
+* Concourse: <https://concourse-ci.org/>
+  * Installation Tricks; in the yaml:
+    * set privileged to false (privileged s not supported when Docker is in Windows mode)
+	* Per <https://github.com/concourse/concourse/issues/3758>, append `CONCOURSE_WORKER_TSA_WORKER_PRIVATE_KEY: a` at the end of the file
+  * Tuto: <http://concoursetutorial.com/>
+
 ## Gitlab + Windows
 
 * Install Runner on Windows: https://docs.gitlab.com/runner/install/windows.html
