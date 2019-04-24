@@ -2,7 +2,7 @@
 
 ## JDK: 9 to 12 - Neuily 251
 
-Simon Ritter, Deputy CTO @ Azul Systems (azul.com), @speakjava
+_Simon Ritter_ / Deputy CTO @ Azul Systems (azul.com), @speakjava
 
 quelques Jdk 11 en prod dans la salle ; la plupart : Jdk 8
 
@@ -74,19 +74,21 @@ quelques Jdk 11 en prod dans la salle ; la plupart : Jdk 8
       * java.transaction
       * java.activztion
       * JAX
-        *  java.xml.bind
+        * java.xml.bind
         * java.xml.ws
         * ...
 * JDK 12 = 18 months after Jdk 9
   * Switch Expression
     * 1st preview feature
-      ```
+
+      ```java
       int numLetters = switch (day) {
           case MONDAY, FRIDAY, SUNDAY-> 6;
           ...
-          default -> throw new ooExcpetion("Yo");
+          default -> throw new ooException("Yo");
       }
       ```
+
       can be mixed with the old syntax, or even use code blocks after the arrow (ending the block with `break result;`)
   * Shenandoah GC
   * G1 GC updates
@@ -105,13 +107,13 @@ quelques Jdk 11 en prod dans la salle ; la plupart : Jdk 8
 
 ## Programmation modulaire ; au-delà des espaces de noms - Paris 243
 
-Xavier Van de Woestyne - https://xvw.github.io @ Margo Bank (construction d'une banque from scratch)
+_Xavier Van de Woestyne_ / <https://xvw.github.io> @ Margo Bank (construction d'une banque from scratch)
 
 * Groupe Lille FP (prog fonctionnelle)
 
-Se mettre d'accord sur 'est quoi : terminologie
+Se mettre d'accord sur ce que c'est : terminologie
 
-* Module en ruby <> module en programmation modulaire (fichier)
+* Module en ruby != module en programmation modulaire (fichier)
 * Exposé dans un langage fortement typé (car en non typé, aucune analyse avant le runtime)
 
 Ici : on fera du OCaml...
@@ -124,29 +126,31 @@ Le système de modules de Caml (là où il est meilleur qu'un Haskell ou rust...
 Module : modularisation + compilation séparée (unités de compilation)
 
 Histoire :
-* Modula-2 : premier langage à introduire de la compil séprée
+
+* Modula-2 : premier langage à introduire de la compil séparée
 * Standard-ML : premier langage à fournir des modules
 * Mais pas les 2 en même temps
 
 Modularisation :
+
 * découpler le travail sur un même programme
 * Définition de la structure haut niveau
 
 En Caml, séparation de l'impl et de l'interface :
 
-* fichier.ml, fichier.mli
-* let pour l'implémentation, val pour la déclaration
+* ``fichier.ml``, ``fichier.mli``
+* ``let`` pour l'implémentation, val pour la déclaration
 * mécanismes d'ouverture de module
-  * open module
-  * let open module in (utilisation locale dans le scope)
-  * open! module (importe tout sauf ce qu'on a déjà défini)
+  * ``open module``
+  * ``let open module in`` (utilisation locale dans le scope)
+  * ``open! module`` (importe tout sauf ce qu'on a déjà défini)
 * ça fait des espaces de nom un peu pauvres.
 * sous-modules ; module dans un fichier ml (qui lui-même est un module)
-  * module name = structure vs module name = sig (dan le mli)
-  * utilisation : foo.bar.baz
+  * ``module name = structure`` vs ``module name = sig`` (dan le mli)
+  * utilisation : ``foo.bar.baz``
   * on peut étendre les modules existants
-    * include Module
-* Signatures libres (on défini, on implémente plus tard)
+    * ``include Module``
+* Signatures libres (on définit, on implémente plus tard)
 * Le langage de modules
   * Value-level (niveau des valeurs)
   * Au dessus Type-level (réification passage de type à valeur, valeurs vers types : types dépendants ; pas turing complet)
@@ -157,39 +161,41 @@ En Caml, séparation de l'impl et de l'interface :
   * Foncteur applicatif : prend iun module en rgument et renvoie un nouvau module
   * Exemple : module mappable à convertir en iterable :
     * mappable -> iterable x mappable
-  * Notion d'intersection de modules (de types en fait)
+  * Notion d'intersection de modules (_de types en fait_)
   * -> Monade : bind/join ou map/join, flatmap...
-  * module infix : 
-        >>=
-        >|=
-        >>
-        <=<
-        >=>
-        =<<
-  * *résumé sur les foncteurs : fonctions sur des modules -> évite les héritages
-  * En swift, il ya 'self' qui représente la classe qui implémenter l'interface courante
+  * module infix :
+    * ``>>=``
+    * ``>|=``
+    * ``>>``
+    * ``<=<``
+    * ``>=>``
+    * ``=<<``
+  * Résumé sur les foncteurs : fonctions sur des modules -> évite les héritages
+  * En swift, il y a ``self`` qui peut représenter la classe qui implémente l'interface courante
   * Backpacking : sorte d'injection de dépendance
   * En Caml, on a aussi des foncteurs génératifs (ils pondent des types frais...)
 
   * Modules d'ordre supérieur
     * injection de dépendance
-    * Module Findable 
-    * Pas de HTT en OCaml (mais y'a des hacks) (types d'ordre supérieur)
+    * Module Findable
+    * Pas de HTT en OCaml (mais y'a des hacks) (types d'ordre supérieur ? Higher-Kinded Types?)
   * Améliorations futures du langage de modules
     * résolution implicites (polymorphisme ad hoc comme en Haskell) avec de la résolution de type structurelle
 
 ## Votre API web passe-t-elle les 50 points du contrôle technique ? - Amphi bleu
 
-François Guillaume RIBREAU
+_François Guillaume RIBREAU_
 
-API?
+<img src="https://d33wubrfki0l68.cloudfront.net/3116aca6f1ce43296561de6e264c7da470834a48/70537/assets/img/illustratio-author.png" alt="François Guillaume RIBREAU" width="200"/>
+
+### Définition API
 
 * 60s : contrat d'une bibliotheque
 * 80, 90 : remote acces (réseau) MoM, queuing
 * 00s : REST
 * 10s : Hipster RPC protocoles, public APIs, platforms... monétisation
 
-Points de contrôle
+### Points de contrôle
 
 * mettre le plus de contraintes en amont
 * Before Development
@@ -253,17 +259,20 @@ Points de contrôle
     * Dark launch, Canarying, rolling updates
   * Après la prod
     * Efficience ? Kubernetes vs Functions vs Bare metal?
-    * -> getnobullshit.com : check-list
+    * -> <https://getnobullshit.com/> : check-list
 
 ## D'architecte à meta-architecte - Maillot
 
-Rémi Cocula, IPPON - github: biconou / a commencé en 1995 sur de l'exploit de mainframes IBM
+_Rémi Cocula_ / IPPON - github: biconou 
+
+A commencé en 1995 sur de l'exploit de mainframes IBM
 
 Positionnement de l'archi...
 
 Archi ça veut plus dire la même chose
 
 La crise d'identité
+
 * Au début des années 2000 : les archis sont arrivés avec les archis 3-tiers (middleware, objet, frameworks, couches...) ; et là, c'étaient les dieux !
 * Vu par les autres, l'archi c'est  : le cp a pas confiance, on a besoin d'un archi ?, ça risque de compliquer le projet...
 * Les archis, ça sert juste a pondre des DAT...
@@ -271,10 +280,12 @@ La crise d'identité
 * ou alors, c'est juste des experts techniques... des pompiers
 
 Et pourtant
+
 * on a besoin d'architecturer...
 * Les "on a pas besoin d'arhis"... on n'est qu'aux débuts de l'informatique
 
 Le métier
+
 * différents niveaux, divers périmetres
 * entreprise
   * urbaniste
@@ -331,7 +342,7 @@ Nouveaux métiers et cultures
 
 Mai gros overlap entre ces métiers et les "archis"
 
-Donc, faut évoluerµ.
+Donc, faut évoluer.
 
 * Il fautr se reconfirmer ses propres skills, puis
 * Postmodernité numérique
@@ -349,6 +360,7 @@ Voire aussi le framework SAFe
 * Il faut cartographier ? OUI !!! A-t-on le bon formalisme ? cf. Archimate
 
 Les nouveaux skills 
+
 * Communication
 * Ecoute
 * Pragmatisme, réalisme
@@ -356,6 +368,6 @@ Les nouveaux skills
 
 L'archi, c'est pas (plus) notre "seul" expert technique ; cf. Socrate : il aide les gens à comprendre sur eux même (dialectique / maïeutique)
 
-Une nouvelle culture à inventer (let designers code and engineers design ; vu à la biennale du design à St Etienne).
+Une nouvelle culture à inventer (_let designers code and engineers design_ ; vu à la biennale du design à St Etienne).
 
 Les archis veulent juste remettre le bo,n niveau de conception dans les entreprises !

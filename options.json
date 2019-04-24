@@ -10,6 +10,8 @@
     ],
     "order": [
       "articles.md",
+	  "devoxx2019@jeudi.md",
+	  "devoxx2019@vendredi.md",
       "archi@modular-archi.md",
       "archi@data.md",
       "ci.md",

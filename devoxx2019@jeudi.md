@@ -2,11 +2,9 @@
 
 ## Observabilité, mythes, réalité et chaos
 
-Benjamin Gakic
+_Benjamin Gakic_ / Chaos engineer chez oui.sncf
 
-Chaos engineer chez oui.sncf
-
-Définitions :
+### Définitions
 
 Monitoring : indicateurs ; les machines monitorent ; répéter le test de manière régulière...
 
@@ -17,7 +15,7 @@ known/unknown vs knowns/unknowns
 * choszs qu'on connait et qu'on comprend (k/k)
 * choses dont on n'a  pas conscience mais qu'on comprend (u/k)
 
-Ex : k/U : un disque qui se remplit (on le sait, mais pas quand)
+Ex : k/u : un disque qui se remplit (on le sait, mais pas quand)
 
 * Détection : observabilité : nope,  monitoring oui, alerting, mieux
 * Diagnostic : observabilité, monitoring
@@ -26,6 +24,7 @@ Ex : k/U : un disque qui se remplit (on le sait, mais pas quand)
 Monitorer les services techniques, ça suffit pas !
 
 Bon indicateur ?
+
 * pertinent (spécifique à mon système)
 * utilisable (précis mais facilement interprétable)
 * utilisé :)
@@ -33,6 +32,7 @@ Bon indicateur ?
 Attention à l'interprétation des indicateurs
 
 Augmentation de la complexité des systèmes -> monitoring ne suffit plus
+
 * wordpress : simple
 * lamp : compliqué
 * docker / vm -> complexe
@@ -45,21 +45,22 @@ Augmentation de la complexité des systèmes -> monitoring ne suffit plus
 * microservices
 * lambdas
 
-Observabilité, buzzword ?
+### Observabilité, buzzword ?
 
-un sys est observable : déterminé complètement depuis ses I/O et quand on peut déduire son état des symptomes
+Un système est observable : déterminé complètement depuis ses I/O et quand on peut déduire son état des symptomes
 
-Capacité du sys à exposer des infos qu'on peut choisir d'exploiter et permettant d'appréhender son fonctionnemebnt et son état -> pour les humains !
+Capacité du système à exposer des infos qu'on peut choisir d'exploiter et permettant d'appréhender son fonctionnemebnt et son état -> pour les humains !
 
-traite les u/u
+Traite les u/u
 
-on en fait éjà : 
+On en fait déjà : 
+
 * monitoring
 * logs
 * corrélation d'événements ?
 * APM
 
-logs à l'ancienne vs "instrumentation" -> cf. **OpenTracing**
+Logs à l'ancienne vs "instrumentation" -> cf. [**OpenTracing**](https://opentracing.io/)
 
 * le monitoring se concentre sur des détails... mais possibilité de "détection indirecte"
 * Test -> on fout le bordel, le chaos...
@@ -72,45 +73,51 @@ Chaos : u/k, en foutant le feu dans un endroit ciblé, on sait où regarder (ser
 
 Ex : chaos monkey : tout marchait, mais mauvais monitoring : 40mn pour détecter que la mahine était tombée... Donc le pb était plus au niveau observabilité que résilience
 
-Et puis... Chaos Kong : pête ton datacenter....
+Et puis... Chaos Kong : pête ton datacenter...
 
-monitoring Netflix : vizceral
+Monitoring Netflix : [Vizceral](https://github.com/Netflix/vizceral)
 
-REX
+### REX
 
 Tests :
+
 * shift left = tests au plus tôt (agilité)
 * shift right (= chaos engineering) au plus tard, mais au plus près de la réalité : là, on teste en vrai...
 
 ## Synchro bidirectionnelle legacy <-> Archi micro services
 
-Brice Leporini / PALO IT (java, scala dev) @blep
+_Brice Leporini_ / PALO IT (java, scala dev) @blep
 
 e-Commerce Monolith (15 yo) to micro services; progressive migration
 
-L'appli n'est pas "arrêtabe" en prod... pas de big bang! 
+L'appli n'est pas "arrêtabe" en prod... pas de big bang !
 
 Buzz words
+
 * Event Sourcing
 * CQRS
 * DDD
 * Change data capture
 * Data streaming
 
-Why microservicesw?
+Why microservices?
+
 * scale out
 * distinct lifecycles (no more 6-monthly releases)
 * On choisit la techno en fonction du contexte
 
 Gradual migration:
+
 * No big bang
-* **Strangler Application Pattern**, feature by feature, bounded contexts (DDD)!!!
-* En plus, releases Canary (genre test A/B : les 2 versions tournent en //)
+* [**Strangler Application Pattern**](https://www.martinfowler.com/bliki/StranglerApplication.html), feature by feature, bounded contexts (DDD)!!!
+* En plus, [Releases Canary](https://martinfowler.com/bliki/CanaryRelease.html) (genre [Blue Green deployment](https://martinfowler.com/bliki/BlueGreenDeployment.html) ou test A/B : les 2 versions tournent en //)
+  * About differences between these deployment patterns: <https://blog.christianposta.com/deploy/blue-green-deployments-a-b-testing-and-canary-releases/> 
   * Donc compatibilité bi-directionnelle !
 
-The legacy and micro servives run SxS; they can modify the dame data concurrently!
+The legacy and micro-servives run SxS; they can modify the dame data concurrently!
 
-Chaque mservice a sa BDD dédiée. Le monolithe a la sienne ; y'a quoi entre les deux ?
+Chaque micro-service a sa BDD dédiée. Le monolithe a la sienne ; y'a quoi entre les deux ?
+
 * Pas de gestion des conflits ; pas d'arbre de décision pour décider qui a raison + pb de scalabilité
 * En phase de canary, le legacy est le maître des données
 * Une fois le contexte testé et dispo pour tout le monde, on continue de notifier le legacy des changements, mais le legacy ne valide plus rien
@@ -119,6 +126,7 @@ DB = Buffer = Transaction log -> Data files
 Donc, à l'envers, l'état du système, c'est les data files + le transaction log non encore appliqué
 
 Exemple : utilisateur change son n° de tél :
+
 * Création d'un événement métier "état avant + état après" envoyé dans l'event store, puis de manière asynchrone au legacy.
 * Si une UI demande ces infos, récupration des données en BDD (obsolète), puis regarde dans l'event store si il n'y a pas un event non traité, applique ça et affiche une donnée à jour...
 * Côté Legacy, modifs :
@@ -155,12 +163,13 @@ Events: dénormalisation???
 Evénement de création d'article et de commande sont pas au même endroit... comment on sait que la commande est finie ?
 On compte les trucs : à un moment la commnde est incohérente, mais à  la fin elle est bonne... Principe de "eventual consistency" appliqué au fonctionnel...
 
-Propagation des événements : Kafka
+Propagation des événements : **Kafka**
+
 * Delivery order is guaranted by _partition_
 
-## Back to basics: dates
+## Back to basics: Dates
 
-Frédéric Camblor - 4SH à Bordeaux
+_Frédéric Camblor_ / 4SH à Bordeaux
 
 * GMT est déprécié au profis d'UTC...
 * seconde : unité SI
@@ -180,7 +189,7 @@ Frédéric Camblor - 4SH à Bordeaux
   * réseau arborescent de serveurs (les racines sont des horloges atomiques)
   * NTP garantie une synchro toujours < 1s
 
-### Unix Timestamps 
+### Unix Timestamps
 
 nombre de s depuis epoch. Sur 32 bits, overflow en 2038...
 
@@ -193,12 +202,14 @@ comme le timestamp : moment dans le temps, mis formaté ; contient un TimeZone (
 ### Date & Time "local"
 
 Plein de problèmes
+
 * Manque d'infos,
 * peut représenter une date ou une heure ou les 2...
 
 ### Les TZ
 
 TZ <> TZ offset ; ex :
+
 * TS Europe/Paris,
 * Offset : +1, +2
 
@@ -233,14 +244,16 @@ Top : au maroc, pendant le ramadan, annulation de l'heure d'été -> donc 4 chan
 Aux samoa, le 30/12/2011 n'existe pas (changement de TZ...)
 
 Java :
-* Attention dt.plusDays(1) != dt.plusHours(24) les jours de chngement d'heure (1d = 23 ou 24...) 
-* Attention : .equals != isEqual (identité vs égalité)
 
-DAns les navigateurs, plein de bugs sur les vieux TZ offsets (<1970)
+* Attention ``dt.plusDays(1) != dt.plusHours(24)`` les jours de chngement d'heure (1d = 23 ou 24...)
+* Attention : ``.equals != isEqual`` (identité vs égalité)
+
+Dans les navigateurs, plein de bugs sur les vieux TZ offsets (<1970)
 
 ### Bonnes pratiques
 
 Serveurs en UTC !!! Idem DB et Serveur d'appli
+
 * Pas d'heure d'été/hiver
 * révèle les bugs :)
 
@@ -254,19 +267,21 @@ Intervalle de temps implicite ; attention à la différence entre la saisie d'un
 * Stockage de Date-only (ex : date de naissance) ; éviter de stocker dans un datetime, si quand même dans un datetime, mettre midi dans l'heure, pas minuit... Evite des problèmes si jamais on joue un peu avec l'heure... si on est sûr de la TZ, la stocker. Utiliser une structure de onnées ad hoc
 * Local DateTime : MAL !!!
 
-## Kotling under the covers - Neuilly 251
+## Kotlin under the covers - Neuilly 251
 
-Oops
+Oopsie... missed this one, went to the one below instead...
 
 ## Gérer des alertes @OVH-Scale avec Apache Flink
 
-Pierre Zemb infra engineer @OVH
+_Pierre Zemb_ / Infra Engineer @OVH
 
-Alerting, observabilité
+Missions :
 
-Equipe Metrics chez OVH
+* Alerting, observabilité
+* Equipe Metrics chez OVH
+* Projet OMNI (couche d'alerting)
 
-Projet OMNI (couche d'alerting)
+Infra :
 
 * 300000 serveurs clients
 * Serveurs, DC internes, apps OVH
@@ -276,25 +291,31 @@ Projet OMNI (couche d'alerting)
 * HBase : 1.5 millions d'écritures / seconde, 3millions de read/ secondes
 
 -> Metrics Data Platform
+
 * Time Series, Grafana + IoT
 * Support de graphite, flux, opentsdb, prometheus, warp10, tsl... en in/out
 
 Solutions OSS d'alerting :
+
 * prometheus/alertmanager
 * linkedin/iris
+
 -> nope, rien qui allait
 
 Donc OMNI:
+
 * Alerting as code -> Yaml
 * based on metrics
 * Distributed, scalable
 * multi-tenant
 
 Omni:
+
 * Loops (cf. photo) donne une photo de ce qui est en erreur ou pas (un gros json)
 * Omni va fournir du trending, des aggrégations (via des règles utilisateur)
 
 Le "métier" de l'alerting :
+
 * Escalade,
 * Agrégation
 * Acquittement
@@ -302,20 +323,21 @@ Le "métier" de l'alerting :
 * Planning...
 
 Plein de façons de communiquer :
+
 * Jabber, makl, SMS, slack, push notifs, 
 * web hooks ; permet de déclencher des actions en réponse à certaines alertes
 
-En regardant la donc de l'alerting de prometheus,
-Y'a du streaming là dedans ; y'a des mots clé : pipeline, dedup, task, router...
-Pareil avec iris, on a queue, task...
+En regardant la doc de l'alerting de **prometheus**, y'a du streaming là dedans ; y'a des mots clé : pipeline, dedup, task, router... Pareil avec **iris**, on a queue, task...
 
-CQFD : l'alerting, c'est un pb de streaming...
+_CQFD_ : l'alerting, c'est un pb de streaming...
 
 Solutions de streaming :
-* Rien que Apache... Apex, Beam, Flink, Spark, Storm, Gearpump, Samza
+
+* Rien que chez Apache... Apex, Beam, Flink, Spark, Storm, Gearpump, Samza
 * Y'en a aussi chez les fournisseurs de cloud (Google Dataflow, Amzon EMR, Azure Stream Anaytics, Ali baba Realtime compute)
 
 Chez OVH -> Flink (expérience interne chez OVH)
+
 * Faible latence
 * Gros débit
 * Stateful !!!
@@ -324,14 +346,15 @@ Chez OVH -> Flink (expérience interne chez OVH)
 
 Flink, c'est une plateforme ; on déploie des "jobs"
 
-"Job" de sErictreaming qui gère les alertes. 
+"Job" de sErictreaming qui gère les alertes.
+
 * Source : topic kafka
 * topic de contrôle qui dit cuoi/comment agréger
 * créer des notifs publiées dans un topic de notifications (le job flink fait donc du kafka to kafka)
 
 ### Code
 
-c'est du java
+C'est du java
 
 L'intéret de Flink c'est qu'il distribue les calculs... (parallélisation des maps par exemple)
 
@@ -347,26 +370,21 @@ RocksDB : state backend
 Pros : doc, awesome productivity, state, rock solid
 cons : queryable state:beta, java only, needs an external storage layer
 
-
-## Master tooling, containers with devops - Paris 241
-
-OOps
-
 ## Du monolithe aux microservices : Leboncoin - Maillot
 
-Eric Lefevre-Ardant @ leboncoin
+_Eric Lefevre-Ardant_ @ leboncoin
 
 * 2006 : leboncoin en france ; toute petite equipe
- * Socle en C 
- * Postgre
- * Front en php avec pas mal de métier dedans :D
- * Tout fait maison
- * Code éprouvé sur l'existant en Suède
- * Pas d'équipe data
- * Pas d'équipe mobile
- * déployé sur du Centos (puis avec le temps migration vers Debian)
+  * Socle en C
+  * Postgre
+  * Front en php avec pas mal de métier dedans :D
+  * Tout fait maison
+  * Code éprouvé sur l'existant en Suède
+  * Pas d'équipe data
+  * Pas d'équipe mobile
+  * déployé sur du Centos (puis avec le temps migration vers Debian)
 * 2016
- * Expérimentations : services en python, php au lieu de C... utilisation de Thrift, plusieurs bdd pour soulager la base principale
+  * Expérimentations : services en python, php au lieu de C... utilisation de _Thrift_, plusieurs bdd pour soulager la base principale
 * 2019
   * La base de D006 existe toujours et va rester
   * Moteur de recherche maison -> Elastic
@@ -377,32 +395,37 @@ Eric Lefevre-Ardant @ leboncoin
   * API Gateway (Kong) ; attention... on sort des trucs de Kong (authent par exemple)
 
 Pourquoi ?
+
 * Maintenance de la base de code en C (base de code datant du milieu des années 90)
 * Code très enrichi
 * Plus maintenable !
 * Mises en prod catastrophiques ! des jours voir des semaines pour déployer...
-* Perfs ! 
+* Perfs !
   * BDD (découpée mais pas suffisament)
 * Mobile first, faire du React -> API Rest... on sait pas vaiment faire du REST...
 * Composants : stratégie groupe en 2016 ; par exemple, service de modération automatique d'annonces appelé par pkusieurs applis du groupe
 
-Bénéfices 
+Bénéfices
+
 * Réorganisation en feature teams : de 2 à 5 dev backend par team (en fait 2 pour chaque couche tech : web, ios, android, back...)
 * Recrutement
 * Diversité (clean archi ?)
-* Pb : 
+* Pb :
   * 2 dans une feature team, comment on fait des codes review ?
   * Astreintes ?
 
 Techno :
+
 * Le go a beaucoup plu -> Go partout
 
 Architecture :
+
 * Service : pods dans kubernetes (mini : 4 pods : 2 pods par datacenter)
 * les fichiers de conf font partie des binaires
 
 ça c'était la vue d'aigle, mais en vrai :
-* Taille ? tout petit ou gros service ? 
+
+* Taille ? tout petit ou gros service ?
   * l'orateur -> un micro service par route http (et même par verb)
   * Mais d'autres font des plus gros micro services
 * Echec dans les dépendances ?
@@ -427,23 +450,24 @@ Séances de "Cleaning Week", 2x par an
 
 ## Dessine moi un vrai test d'intégration - Maillot
 
-Yvonnick Esnault @yesnault ; continuous delivery team @ OVH
+_Yvonnick Esnault_ @yesnault / continuous delivery team @ OVH
 
 Outil OVH maison : CDS Continuous Delivery Service (sur le github d'OVH)
 
 Tester les fonctionnaliotés d'un sys sur l'ensemble des coposants fraichements construits via des scénarios utilisateur...
 
--> pas seulement sur master... Tout le telps (à faire sur toutes les PR)
+-> pas seulement sur master... Tout le temps (à faire sur toutes les PR)
 
 * Scénario : Enregistrement d'un utilisateur (Web)
   * Navigateur : aller sur la page, saisir,... cliquer... (http / web)
   * Vérifier le mail (imap)
   * Revenir sur l'url de confirmation... (http / web)
 
-Automatisation au départ : 
+Automatisation au départ :
 bash + curl + regex...
 
 Requirements de l'outil de test :
+
 * Pas de boilerplate (bash)
 * As Code
 * Multi protocol
@@ -451,10 +475,10 @@ Requirements de l'outil de test :
 * Portable
 * fonctionne sur le poste de dév et en CI
 
--> ça s'appelle venom. cf.github
+-> ça s'appelle _venom_: <https://github.com/ovh/venom>
 
-test suires / cases... tout en yaml
-
-bof...
+test suites / cases... tout en yaml
 
 ## Etendre VSCode - Neuilly 251
+
+Live Coding: Cool

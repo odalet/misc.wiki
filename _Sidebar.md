@@ -1,4 +1,7 @@
 * [articles](./articles)
+  * Devox 2019
+    * [Jeudi](./devoxx2019%40jeudi)
+	* [Vendredi](./devoxx2019%40vendredi)
 * archi
   * [modular archi](./archi%40modular-archi)
   * [data](./archi%40data)
