@@ -10,3 +10,7 @@
 ## Eric Lippert
 
 * <https://ericlippert.com/2018/10/31/anti-unification-part-2/> (then go back back back...)
+
+## Bosque
+
+* <https://github.com/Microsoft/BosqueLanguage>
