@@ -19,7 +19,7 @@
 
 * <https://support.typora.io/Draw-Diagrams-With-Markdown/> // Editor _beta_
   * <https://bramp.github.io/js-sequence-diagrams/> 
-  * <http://flowchart.js.org/>, <https://github.com/dojo/dapi/wiki>, <https://dojotoolkit.org/api/>, <https://github.com/facebook/Docusaurus/issues/789>, **<https://facebook.github.io/react-native/docs/getting-started>**, **<https://bucklescript.github.io/docs/en/interop-overview>**
+  * <http://flowchart.js.org/>
 * **Mermaid**: <https://mermaidjs.github.io/>
   * [Markdown Plus](https://mdp.tylingsoft.com/) - Markdown editor with extra features
   * [gitbook-plugin](https://github.com/JozoVilcek/gitbook-plugin-mermaid)
@@ -41,7 +41,7 @@
   
 ----
 
-Inspiration: <https://github.com/lord/slate/wiki/Slate-in-the-Wild>, <https://docs.dwolla.com/#create-a-document-for-a-customer>, <https://github.com/pnerger/dpSlate>, <https://github.com/X1011/git-directory-deploy>
+Inspiration: <https://github.com/lord/slate/wiki/Slate-in-the-Wild>, <https://docs.dwolla.com/#create-a-document-for-a-customer>, <https://github.com/pnerger/dpSlate>, <https://github.com/X1011/git-directory-deploy>, <https://github.com/dojo/dapi/wiki>, <https://dojotoolkit.org/api/>, <https://github.com/facebook/Docusaurus/issues/789>, **<https://facebook.github.io/react-native/docs/getting-started>**, **<https://bucklescript.github.io/docs/en/interop-overview>**
 
 * Markdown Lorem Ipsum: <https://jaspervdj.be/lorem-markdownum/>
   * <https://daringfireball.net/projects/markdown/syntax> 
