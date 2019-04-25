@@ -2,18 +2,30 @@
 
 ## G: api documentation generator git markdown
 
-* <https://www.gatsbyjs.org/>
+* Gatsby: <https://www.gatsbyjs.org/> (JS)
+  * gate template: <https://github.com/sarasate/gate> (JS)
+    * <https://gatejs.netlify.com/>
+* **Slate**: <https://github.com/lord/slate> (JS)
+  * <https://lord.github.io/slate/#introduction> 
+  * Versioning: <https://github.com/lord/slate/issues/479>, <https://github.com/lord/slate/issues/138> --> Open Issue :(
+    * Example (with hacky versioning): <http://lfex.github.io/lhc/current/>
+* Stripe: <https://stripe.com/docs/api?lang=dotnet> (inspiration...)
+* Read the Docs (Python, JS: <https://github.com/rtfd/readthedocs.org>)
+  * Supports Sphinx, rST, Git... 
 * <https://github.com/myles/awesome-static-generators#documentation>
-* <https://docpad.org/>
+  * DocPad: <https://docpad.org/> (JS, Coffee) -> Too generalist...
+  * Docsify: <https://docsify.js.org/#/> (JS)
+    * Awesome Docsify: <https://github.com/docsifyjs/awesome-docsify>
+    * Versioning? Multi-language?
+  * **Docusaurus**: <https://docusaurus.io/>, <https://github.com/facebook/docusaurus> (JS)
+    * Multi-Language: OK (<https://docusaurus.io/docs/en/doc-markdown#language-specific-code-tabs>)
+    * Versioning: OK (<https://docusaurus.io/docs/en/versioning>)
 * <https://docute.org/guide/customization>
 * <http://www.sphinx-doc.org/en/master/>
-* <https://docsify.js.org/#/>
 * <https://www.mkdocs.org/>
 * <https://metalsmith.io/>
-* <https://github.com/lord/slate>
 * <https://apiblueprint.org/>
 * <https://dotnet.github.io/docfx/>
-* <https://docusaurus.io/>
 
 ## G: markdown diagram
 
