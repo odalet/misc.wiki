@@ -41,7 +41,10 @@
   
 ----
 
-Inspiration: <https://github.com/lord/slate/wiki/Slate-in-the-Wild>, <https://docs.dwolla.com/#create-a-document-for-a-customer>, <https://github.com/pnerger/dpSlate>, <https://github.com/X1011/git-directory-deploy>, <https://github.com/dojo/dapi/wiki>, <https://dojotoolkit.org/api/>, <https://github.com/facebook/Docusaurus/issues/789>, **<https://facebook.github.io/react-native/docs/getting-started>**, **<https://bucklescript.github.io/docs/en/interop-overview>**
+Inspiration: 
+
+* <https://www.staticgen.com/>
+* <https://github.com/lord/slate/wiki/Slate-in-the-Wild>, <https://docs.dwolla.com/#create-a-document-for-a-customer>, <https://github.com/pnerger/dpSlate>, <https://github.com/X1011/git-directory-deploy>, <https://github.com/dojo/dapi/wiki>, <https://dojotoolkit.org/api/>, <https://github.com/facebook/Docusaurus/issues/789>, **<https://facebook.github.io/react-native/docs/getting-started>**, **<https://bucklescript.github.io/docs/en/interop-overview>**, **<https://segment.com/blog/building-technical-documentation-with-metalsmith/>**
 
 * Markdown Lorem Ipsum: <https://jaspervdj.be/lorem-markdownum/>
   * <https://daringfireball.net/projects/markdown/syntax> 
