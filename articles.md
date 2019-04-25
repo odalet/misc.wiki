@@ -1,5 +1,9 @@
 # Interesting Articles & Blog Posts
 
+## 2019/04/24
+
+* DNS Server in .NET Core: <https://www.hanselman.com/blog/ExploringDNSWithTheNETCoreBasedTechnitiumDNSServer.aspx>
+
 ## 2018/06/21
 
 * Strings parsing optimisation: <https://medium.com/@indy_singh/strings-are-evil-a803d05e5ce3>
