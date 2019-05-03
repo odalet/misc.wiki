@@ -22,6 +22,10 @@
 * Grafana vs Kibana: <https://logz.io/blog/grafana-vs-kibana/>
   * Logs vs. metrics: _Grafana is designed for analyzing and visualizing metrics (...). Kibana, on the other hand, runs on top of Elasticsearch and is used primarily for analyzing log messages._
 
+* InfluxDB Articles
+  * Processing Time Series Data in Real-Time with InfluxDB and Structured Streaming: <https://towardsdatascience.com/processing-time-series-data-in-real-time-with-influxdb-and-structured-streaming-d1864154cf8b>
+  * InfluxDB Data Retention: <https://towardsdatascience.com/influxdb-data-retention-f026496d708f>
+
 ## Big Data, Streaming
 
 ### Apache Kafka

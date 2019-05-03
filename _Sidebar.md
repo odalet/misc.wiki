@@ -10,7 +10,7 @@
     * [elk](./dev%40elk)
     * [etl](./dev%40etl)
     * [lang](./dev%40lang)
-	  * [compilation](./dev%40lang%40compilation)
+    * [compilation](./dev%40lang%40compilation)
       * [g-code](./dev%40lang%40gcode)
     * [os](./dev%40os)
       * [boot](./dev%40os%40boot)
@@ -20,7 +20,8 @@
     * [threading](./dev%40threading)
     * [logging](./dev%40logging)
     * [installers](./dev%40installers)
-	* [Visual Studio](./dev%40vstudio)
+    * [web](./dev%40web)
+  * [Visual Studio](./dev%40vstudio)
   * ops
     * [vm](./ops%40vm)
   * lang

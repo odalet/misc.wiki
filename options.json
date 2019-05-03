@@ -29,6 +29,7 @@
       "dev@threading.md",
       "dev@logging.md",
       "dev@installers.md",
+      "dev@web.md",
 	  "dev@vstudio.md",
       "ops@vm.md",
       "lang@coding-conventions.md",
