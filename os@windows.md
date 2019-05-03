@@ -30,3 +30,6 @@ As of 2018/08/14:
 
 * How to Make Windows 10 Accept File Paths Over 260 Characters: <https://www.howtogeek.com/266621/how-to-make-windows-10-accept-file-paths-over-260-characters/>
 * OpenSSH config with PoSH-Git: <http://www.useful-it.nl/posh-git-unable-to-start-ssh-agent-service-error-1058/>
+* Take Ownership Context Menu: <https://www.tenforums.com/tutorials/3841-add-take-ownership-context-menu-windows-10-a.html>
+  * NB: one must replace `/d y` with `/d o` on a French Windows.
+* LockHunter: <https://lockhunter.com/>

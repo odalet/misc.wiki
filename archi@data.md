@@ -19,6 +19,9 @@
 * **TIG** Stack (Telegraf/InfluxDB/Grafana) - MQTT -> Telegraf -> InfluxDB:
   * <https://xebia.com/blog/use-the-tig-stack-to-create-your-iot-home-automation-dashboards/>
   * <https://www.andymelichar.com/2017/02/26/iot-data-management-with-the-tig-stack/>
+* **Telegraf + MQTT** issues; how to map MQTT topics to InfluxDB tags and measurements?
+  * There is a proposal; howvever it is not implemented... As of now, the hack is to consume one's MQTT topics and re-publish them into a new 'unpacked' topic for consumption by Telegraf: _My current ugly workaround for this is that I write a small program that extracts fields from the topic and posts them on a new "unpacked" topic with the payload as json. I can then use the datatype json and the "tag_keys" to add specific json fields as tags in influxdb._ See <https://github.com/influxdata/telegraf/issues/648>.
+
 * Grafana vs Kibana: <https://logz.io/blog/grafana-vs-kibana/>
   * Logs vs. metrics: _Grafana is designed for analyzing and visualizing metrics (...). Kibana, on the other hand, runs on top of Elasticsearch and is used primarily for analyzing log messages._
 
@@ -64,6 +67,17 @@ Juju: _The reference implementation of the Anssr Data Platform, developed by Juj
 ### MQTT
 
 ## MongoDB
+
+* Time-series and MongoDB:
+  * <https://www.mongodb.com/blog/post/time-series-data-and-mongodb-part-1-introduction>. This is the intro article; nothing really useful here...
+  * <https://www.mongodb.com/blog/post/time-series-data-and-mongodb-part-2-schema-design-best-practices>. Interesting concepts:
+    * Use **WiredTiger** engine, not **MMAPV1**
+    * data bucketting,
+    * **TTL** indexes (<https://docs.mongodb.com/manual/core/index-ttl/>)
+    * Collection per block of time
+  * <https://www.mongodb.com/blog/post/time-series-data-and-mongodb-part-3--querying-analyzing-and-presenting-timeseries-data>. Querying:
+    * Aggregation Framework
+    * Read Only Views (materialized at run-time)
 
 * Articles at red-gate:
   * MongoDB: <https://www.red-gate.com/simple-talk/dotnet/net-development/how-to-program-with-mongodb-using-the-net-driver/>

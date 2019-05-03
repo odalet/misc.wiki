@@ -11,6 +11,10 @@
 
 * <https://ericlippert.com/2018/10/31/anti-unification-part-2/> (then go back back back...)
 
+## Bosque
+
+* <https://github.com/Microsoft/BosqueLanguage>
+
 ## Mikhail Barash
 
 <https://medium.com/@mikhail.barash.mikbar>
@@ -20,7 +24,7 @@
 * A tale about domain-specific languages: <https://medium.com/@mikhail.barash.mikbar/a-tale-about-domain-specific-languages-bde2ace22f6c>
 * Looking at code through the prism of JetBrains MPS: <https://medium.com/@mikhail.barash.mikbar/looking-at-code-through-the-prism-of-jetbrains-mps-8e9b70e3257d>
 * Papers on programming languages: ideas from 70's for today: <https://medium.com/@mikhail.barash.mikbar/papers-on-programming-languages-ideas-from-70s-for-today-2931891d4dbd>
-* Language Wheel — language engineering for everyone: <https://medium.com/@mikhail.barash.mikbar/language-wheel-language-engineering-for-everyone-8a2a55e23a45>
+* Language Wheel?�?language engineering for everyone: <https://medium.com/@mikhail.barash.mikbar/language-wheel-language-engineering-for-everyone-8a2a55e23a45>
   * <http://www.metaborg.org/en/latest/>
   * <https://www.eclipse.org/Xtext/>
   * MPS <https://www.jetbrains.com/mps/>
