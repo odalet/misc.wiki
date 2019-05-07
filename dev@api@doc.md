@@ -1,33 +1,149 @@
 # API Documentation Tools
 
-## G: api documentation generator git markdown
+## Gatsby (JS)
 
-* Gatsby: <https://www.gatsbyjs.org/> (JS)
-  * gate template: <https://github.com/sarasate/gate> (JS)
-    * <https://gatejs.netlify.com/>
-* **Slate**: <https://github.com/lord/slate> (JS)
-  * <https://lord.github.io/slate/#introduction> 
-  * Versioning: <https://github.com/lord/slate/issues/479>, <https://github.com/lord/slate/issues/138> --> Open Issue :(
-    * Example (with hacky versioning): <http://lfex.github.io/lhc/current/>
-* Stripe: <https://stripe.com/docs/api?lang=dotnet> (inspiration...)
+<https://www.gatsbyjs.org/>
+
+* gate template: <https://github.com/sarasate/gate> (JS)
+  * <https://gatejs.netlify.com/>
+
+## Slate (JS, Ruby)
+
+<https://github.com/lord/slate>, <https://github.com/lord/slate>
+
+* <https://lord.github.io/slate/#introduction> 
+* Versioning: <https://github.com/lord/slate/issues/479>, <https://github.com/lord/slate/issues/138> --> Open Issue :(
+  * Example (with hacky versioning): <http://lfex.github.io/lhc/current/>
+* 2-column layout?
+  * <https://docs.dwolla.com/#introduction>
+  * <https://developers.wia.io/v1.0/reference#rest-api-generate-an-access-token>
+  * <https://switchpayments.com/docs/client-lib.html>
+  * flex.io
+    * <https://www.flex.io/docs/examples>
+    * <https://www.flex.io/docs/api/rest>
+    * <https://www.flex.io/docs/api/javascript>
+    * SRC: <https://github.com/flexiodata/flexio-docs>
+  * Aglio: <https://github.com/danielgtaylor/aglio>
+* Themes
+  * <https://developer.tradegecko.com/docs.html?shell#>
+* Forks
+  * <https://github.com/pnerger/dpSlate>
+  * Node.JS (<https://github.com/lord/slate/wiki/Slate-Related-Tools>)
+    * ~~<https://github.com/sdelements/node-slate> (Full JS)~~
+    * Shins: <https://github.com/mermade/shins>
+
+## Docbox (JS)
+
+<https://github.com/tmcw/docbox>
+
+* Example: <http://project-osrm.org/docs/v5.10.0/api/#general-options>
+
+### Tests
+
+* multi-lang: ok
+* automatic layout from file-system: doable, but work to do...
+* 2-column layout?
+* versions: ?
+
+## Docusaurus (JS)
+
+<https://docusaurus.io/>, <https://github.com/facebook/docusaurus>
+
+* Multi-Language: OK (<https://docusaurus.io/docs/en/doc-markdown#language-specific-code-tabs>)
+* Versioning: OK (<https://docusaurus.io/docs/en/versioning>)
+  * Though kluncky (not all files are versioned, only the different ones... no Git integration...)
+* Local Search: <https://github.com/facebook/Docusaurus/issues/776>
+* V2: <https://github.com/facebook/Docusaurus/pull/1058>
+* Help:
+  * <https://luctst.github.io/docusaurus-starter-pack/docs/sidebar.html>
+
+### Tests
+
+* Adaptation of **BuckleScript** Doc Site: <https://github.com/BuckleScript/bucklescript.github.io>
+  * multi-lang: tweaked _website\static\css\custom.css_, _website\static\js\toggleSyntaxButton.js_
+* New site from scratch
+
+## Metalsmith (JS)
+
+<https://metalsmith.io/>, <https://github.com/segmentio/metalsmith>
+
+* Awesome Metalsmith: <https://github.com/metalsmith/awesome-metalsmith>
+  * yeoman generator: <https://github.com/hariadi/generator-metalsmith>
+  * blue-system-group template: <https://github.com/blue-systems-group/www>
+  * Example (Kuzzle API): <https://docs.kuzzle.io/api/1/essentials/connecting-to-kuzzle/>
+  * Boilerplates: <https://github.com/doubleshow/metalsmith-boilerplates>
+  * Base templates (gulp): <https://github.com/evocode/metalsmith-base>
+
+## Docsify (JS)
+
+<https://docsify.js.org/#/>
+
+* Awesome Docsify: <https://github.com/docsifyjs/awesome-docsify>
+* Versioning? Multi-language?
+
+## Docute (JS)
+
+<https://github.com/egoist/docute>, <https://docute.org/>
+
+* No generation step: rendered on the fly
+* Markdown + Vue
+* No Search, Partials or Includes?
+* Versioning based on branches: <https://docute.org/guide/customization#versioning>
+* Plugins <https://github.com/egoist/docute-plugins>
+  * Mermaid: <https://github.com/egoist/docute-plugins/tree/master/packages/mermaid>
+  * Katex (maths): <https://github.com/egoist/docute-plugins/tree/master/packages/katex>
+* Example (Zeit Now site seems to be built with Docute, and has search support): <https://zeit.co/docs/v2/getting-started/installation>
+  * Source Code (in React/Next.js + MDX): <https://github.com/zeit/docs>
+
+## Draw.io Export
+
+* <https://github.com/jgraph/drawio/issues/150>
+  * <https://gist.github.com/wknapik/d4c3c662cbc79d2739725b34e088f545>
+  * <https://github.com/languitar/drawio-batch/issues/9>
+
+## Git based wikis
+
+* <https://paulhammant.com/2017/09/23/wikis-that-use-source-control-for-their-backing-store/>
+* <https://www.perforce.com/blog/comparison-of-git-powered-wikis-in-cloud-based-scm-tools>
+* <https://blog.ably.io/hacking-github-to-build-your-own-wiki-ab08aab58db1>
+
+### wiki.js (JS, Vue)
+
+<https://github.com/Requarks/wiki>, <https://wiki.js.org/>
+
+### Gollum (Ruby, JS)
+
+<https://github.com/gollum/gollum>
+
+### realms wiki (Python, JS)
+
+<https://github.com/scragg0x/realms-wiki>, ~~<https://realms.io/> (Error 502)~~
+
+## Other Tools
+
+* Awesome List: <https://github.com/myles/awesome-static-generators#documentation>
 * Read the Docs (Python, JS: <https://github.com/rtfd/readthedocs.org>)
   * Supports Sphinx, rST, Git...
-* <https://github.com/myles/awesome-static-generators#documentation>
-  * DocPad: <https://docpad.org/> (JS, Coffee) -> Too generalist...
-  * Docsify: <https://docsify.js.org/#/> (JS)
-    * Awesome Docsify: <https://github.com/docsifyjs/awesome-docsify>
-    * Versioning? Multi-language?
-  * **Docusaurus**: <https://docusaurus.io/>, <https://github.com/facebook/docusaurus> (JS)
-    * Multi-Language: OK (<https://docusaurus.io/docs/en/doc-markdown#language-specific-code-tabs>)
-    * Versioning: OK (<https://docusaurus.io/docs/en/versioning>)
-* Docbox: <https://github.com/tmcw/docbox> (JS)
-  * Exemple: <http://project-osrm.org/docs/v5.10.0/api/#general-options>
-* <https://docute.org/guide/customization>
-* <http://www.sphinx-doc.org/en/master/>
-* <https://www.mkdocs.org/>
-* <https://metalsmith.io/>
-* <https://apiblueprint.org/>
-* <https://dotnet.github.io/docfx/>
+* Nicedoc: <https://nicedoc.io/>, <https://github.com/IBM/nicedoc.io>
+  * Example: <https://nicedoc.io/cheeriojs/cheerio>
+* ~~DocPad: <https://docpad.org/> (JS, Coffee) -> Too generalist...~~
+* ~~<http://www.sphinx-doc.org/en/master/> (Python)~~
+* <https://www.mkdocs.org/> (Python)
+  * Versioning Example (thanks to ReadTheDoc: this is injected...): <https://osquery.readthedocs.io/en/stable/>
+* ~~<https://apiblueprint.org/>~~
+* ~~<https://dotnet.github.io/docfx/>~~
+
+## Inspiration
+
+* Ably
+  * Lang selection: <https://www.ably.io/documentation/mqtt>, <https://www.ably.io/documentation/quick-start-guide>
+  * Version selection: <https://www.ably.io/documentation/realtime>
+  * Source (in [Textile](https://textile-lang.com/)): <https://github.com/ably/docs>
+    * Master branch published here: <https://docs.ably.io/>
+
+## Misc
+
+* Running node in production: <http://pm2.keymetrics.io/> (grabbed from <https://github.com/Matterwiki/Matterwiki>)
 
 ## G: markdown diagram
 
@@ -82,8 +198,9 @@
 
 ----
 
-Inspiration:
+## Inspiration
 
+* Stripe API: <https://stripe.com/docs/api>
 * <https://www.staticgen.com/>
   * <https://github.com/lord/slate/wiki/Slate-in-the-Wild>
   * <https://docs.dwolla.com/#create-a-document-for-a-customer>
@@ -99,16 +216,21 @@ Inspiration:
 
 ----
 
-Tests:
+Tests
 
-* Docbox
-  * multi-lang: ok
-  * automatic layout from file-system: doable, but work to do...
-  * versions: ?
-* Docusaurus - adaptation of <https://github.com/BuckleScript/bucklescript.github.io>
-  * multi-lang: tweaked _website\static\css\custom.css_, _website\static\js\toggleSyntaxButton.js_
-* Docusaurus - new site from scratch
 * Metalsmith
   * Added <https://github.com/mayo/metalsmith-serve>
   * Added <https://www.npmjs.com/package/metalsmith-watch>
   * bof...
+
+<!-- 
+
+Accessing raw files in Bitbucket
+
+https://fmas-ul01.fmas.local:7993/projects/SFT/repos/machinecontrol/raw/build.cmd?at=refs%2Fheads%2Fmaster
+https://fmas-ul01.fmas.local:7993/projects/SFT/repos/machinecontrol/raw/build.cmd?at=refs%2Fheads%2Ffeature%2FSPI54_Outil_Estimation_MultiLaser
+https://fmas-ul01.fmas.local:7993/projects/SFT/repos/machinecontrol/raw/src/ncore-server/version.txt?at=refs%2Fheads%2Fmaster
+
+https://%SERVER%:%PORT%/projects/%PROJECT%/repos/%REPO%/raw/%PATH%?at=%REF%
+
+-->
