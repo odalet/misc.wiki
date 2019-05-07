@@ -1,7 +1,7 @@
 * [articles](./articles)
   * Devox 2019
     * [Jeudi](./devoxx2019%40jeudi)
-	* [Vendredi](./devoxx2019%40vendredi)
+    * [Vendredi](./devoxx2019%40vendredi)
 * archi
   * [modular archi](./archi%40modular-archi)
   * [data](./archi%40data)
@@ -10,12 +10,12 @@
   * [docker](./ci%40docker)
 * dev
   * api
-    * [doc](./dev%40api%40doc) 
+    * [doc](./dev%40api%40doc)
   * [electron](./dev%40electron)
   * [elk](./dev%40elk)
   * [etl](./dev%40etl)
   * [lang](./dev%40lang)
-  * [compilation](./dev%40lang%40compilation)
+    * [compilation](./dev%40lang%40compilation)
     * [g-code](./dev%40lang%40gcode)
   * [libs](./dev%40libs)
   * [os](./dev%40os)
@@ -26,6 +26,8 @@
   * [threading](./dev%40threading)
   * [logging](./dev%40logging)
   * [installers](./dev%40installers)
+  * [vstudio](./dev%40vstudio)
+  * [web](./dev%40web)
 * [Visual Studio](./dev%40vstudio)
 * ops
   * [vm](./ops%40vm)
@@ -33,7 +35,6 @@
   * [coding conventions](./lang%40coding-conventions)
   * [cpp](./lang%40cpp)
   * [dotnet](./lang%40dotnet)
-    * [core](./lang%40dotnet%40core)
     * [netstandard](./lang%40dotnet%40netstandard)
     * [nuget](./lang%40dotnet%40nuget)
   * [fun](./lang%40fun)
