@@ -11,6 +11,7 @@
 ### Projects and Items Templates
 
 * <https://docs.microsoft.com/en-us/visualstudio/ide/how-to-locate-and-organize-project-and-item-templates?view=vs-2017>
+* VS 2019 Tags: <https://devblogs.microsoft.com/visualstudio/build-visual-studio-templates-with-tags-for-efficient-user-search-and-grouping/>
 
 ### VSIX
 
