@@ -32,3 +32,7 @@
   * <https://blog.sverrirs.com/2017/05/vs-selfhosted-extension-gallery.html>
   * <https://github.com/sverrirs/vsgallery>
 * Atom Generator: <https://github.com/garrettpauls/VSGallery.AtomGenerator>
+
+## C++
+
+* C++ with VS 2019 and Windows Subsystem for Linux (WSL): <https://devblogs.microsoft.com/cppblog/c-with-visual-studio-2019-and-windows-subsystem-for-linux-wsl/>

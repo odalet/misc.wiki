@@ -1,5 +1,9 @@
 # Languages
 
+## Misc information
+
+* DSL Syllabus: <https://github.com/jeanqasaur/dsl-syllabus-fall-2016/blob/master/README.md>
+
 ## Oracle GraalVM
 
 * <https://blogs.oracle.com/developers/announcing-graalvm>

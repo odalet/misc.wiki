@@ -1,20 +1,23 @@
-# C#
+# Coding Conventions
 
-# C++
+## C#
 
-* [https://github.com/ethz-asl/programming_guidelines/wiki/Cpp-Coding-Style-Guidelines](https://github.com/ethz-asl/programming_guidelines/wiki/Cpp-Coding-Style-Guidelines)
-* [https://google.github.io/styleguide/cppguide.html](https://google.github.io/styleguide/cppguide.html)
+## C++
 
-# Python
+* <https://github.com/ethz-asl/programming_guidelines/wiki/Cpp-Coding-Style-Guidelines>
+* <https://google.github.io/styleguide/cppguide.html>
+
+## Python
 
 ----
 
-# Tools
+## Tools
 
-## QtCreator
+### QtCreator
 
-* [https://download.qt.io/official_releases/qtcreator/4.6/4.6.1/](https://download.qt.io/official_releases/qtcreator/4.6/4.6.1/)
+* <https://download.qt.io/official_releases/qtcreator/4.6/4.6.1/>
+* clang-format and QtCreator: <https://github.com/qt-creator/qt-creator/blob/master/dist/clangformat/README.md>
 
-## CMake
+### CMake
 
-* [https://github.com/15knots/cmake4eclipse-sample-projects/blob/master/C-flat/CMakeLists.txt](https://github.com/15knots/cmake4eclipse-sample-projects/blob/master/C-flat/CMakeLists.txt)
+* <https://github.com/15knots/cmake4eclipse-sample-projects/blob/master/C-flat/CMakeLists.txt>
