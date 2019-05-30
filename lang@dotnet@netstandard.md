@@ -1,5 +1,9 @@
 # .NET Standard / .NET Core
 
+## .NET Core 3
+
+* Porting desktop apps to .NET Core: <https://devblogs.microsoft.com/dotnet/porting-desktop-apps-to-net-core/>
+
 ## Hosting Console Background Services
 
 * <https://jmezach.github.io/2017/10/29/having-fun-with-the-.net-core-generic-host/>
