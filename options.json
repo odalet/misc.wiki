@@ -35,6 +35,9 @@
       "dev@installers.md",
       "dev@vstudio.md",
       "dev@web.md",
+      "ops@windows.md",
+      "ops@linux.md",
+      "ops@wsl.md",
       "ops@vm.md",
       "lang@coding-conventions.md",
       "lang@cpp.md",
@@ -47,8 +50,6 @@
       "lang@rust.md",
       "lang@twincat.md",
       "misc.md",
-      "os@windows.md",
-      "os@wsl.md",
       "trainings.md"
     ]
   },
