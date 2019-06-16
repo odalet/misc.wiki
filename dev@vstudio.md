@@ -16,6 +16,7 @@
 ### Language & Editor Extensions
 
 * Textmate Grammar sample: <https://github.com/Microsoft/VSSDK-Extensibility-Samples/tree/master/TextmateGrammar>
+* NodeJS Tools for VS2017 (see Jade support): <https://github.com/microsoft/nodejstools/blob/master/Nodejs/Product/Nodejs/Jade/Classifier/JadeClassifier.cs>
 * Colors:
   * Background Color Fix: <https://marketplace.visualstudio.com/items?itemName=NoahRichards.BackgroundColorFix>
   * Alternating Line Colors: <https://marketplace.visualstudio.com/items?itemName=sjnaughton.AlternatingLineColor>
