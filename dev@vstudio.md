@@ -5,6 +5,7 @@
 * Multiple Solution Explorer Tools
   * <https://marketplace.visualstudio.com/items?itemName=misaz.multiplesolutionexplorertools>
   * <https://www.davidyardy.com/blog/multiple-solution-explorer-tools–visual-studio-extension/>
+* VSX Blog: <http://www.visualstudioextensibility.com/>
 
 ## Extensibility
 
