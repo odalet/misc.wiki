@@ -32,7 +32,13 @@
   * <https://blog.sverrirs.com/2017/05/vs-selfhosted-extension-gallery.html>
   * <https://github.com/sverrirs/vsgallery>
 * Atom Generator: <https://github.com/garrettpauls/VSGallery.AtomGenerator>
+* Private Gallery blog: <https://devblogs.microsoft.com/visualstudio/create-a-private-gallery-for-self-hosted-visual-studio-extensions/>
+  * PrivateGalleryCreator: <https://github.com/madskristensen/PrivateGalleryCreator>
+  * Open VSIX Gallery: <http://vsixgallery.com/>
+    * <https://github.com/madskristensen/ExtensionGallery>
 
 ## C++
 
 * C++ with VS 2019 and Windows Subsystem for Linux (WSL): <https://devblogs.microsoft.com/cppblog/c-with-visual-studio-2019-and-windows-subsystem-for-linux-wsl/>
+
+--> https://github.com/madskristensen/TextmateBundleInstaller
