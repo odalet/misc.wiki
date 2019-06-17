@@ -28,7 +28,8 @@
     * <https://github.com/jpozo20/SharpLizer/blob/master/SharpLizer/Classification/TextViewColorizer.cs>
   * Theme detection:
     * <https://stackoverflow.com/questions/15920572/how-to-get-current-used-color-theme-of-visual-studio>
-    
+* Mads Kristensen's extensions
+  * Syntax Highlighting Pack: <https://github.com/madskristensen/TextmateBundleInstaller>
 * Roslyn-based:
   * <https://github.com/hicknhack-software/semantic-colorizer>
   * <https://github.com/tomasr/viasfora>
@@ -85,4 +86,3 @@
 
 * C++ with VS 2019 and Windows Subsystem for Linux (WSL): <https://devblogs.microsoft.com/cppblog/c-with-visual-studio-2019-and-windows-subsystem-for-linux-wsl/>
 
---> https://github.com/madskristensen/TextmateBundleInstaller
