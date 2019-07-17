@@ -8,6 +8,11 @@
 
 ## WSL
 
+### Ubuntu meta-package for WSL
+
+* See <https://wiki.ubuntu.com/WSL>
+  * WSLHub (WSLManager): <https://wslhub.com/>
+
 ### Offline installs
 
 * <https://superuser.com/questions/1271682/is-there-a-way-of-installing-windows-subsystem-for-linux-on-win10-v1709-withou>
