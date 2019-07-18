@@ -8,6 +8,7 @@
 * [ci](./ci)
   * [git](./ci%40git)
   * [docker](./ci%40docker)
+  * [vagrant](./ci%40vagrant)
 * dev
   * api
     * [doc](./dev%40api%40doc)

@@ -7,6 +7,10 @@
 * Build your own OS: <https://www.ops-class.org/asst/overview/>
   * OS/161: <http://os161.eecs.harvard.edu/>
 
+## Windows Kernel
+
+* Debugging Windows Kernel: <https://voidsec.com/windows-kernel-debugging-exploitation/>
+
 ## Sanos
 
 * <http://www.jbox.dk/sanos/index.htm>

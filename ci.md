@@ -6,6 +6,14 @@
   * Appveyor config: <https://github.com/Microsoft/perfview/blob/master/appveyor.yml>
   * Codecov config: <https://github.com/Microsoft/perfview/blob/master/.codecov.yml>
 
+## Code Coverage
+
+* Generate Code Coverage Reports with ReportGenerator in Azure DevOps: <https://ardalis.com/generate-code-coverage-reports-with-reportgenerator-in-azure-devops>
+* **ReportGenerator**
+  * <https://github.com/danielpalme/ReportGenerator>
+  * Supported by cake: <https://cakebuild.net/dsl/reportgenerator/>
+  * History: <https://github.com/danielpalme/ReportGenerator/wiki/Custom-history-storage>
+
 ## CI/CD
 
 * Concourse: <https://concourse-ci.org/>
@@ -13,6 +21,7 @@
     * set privileged to false (privileged s not supported when Docker is in Windows mode)
     * Per <https://github.com/concourse/concourse/issues/3758>, append `CONCOURSE_WORKER_TSA_WORKER_PRIVATE_KEY: a` at the end of the file
   * Tuto: <http://concoursetutorial.com/>
+* Gocd: <https://www.gocd.org/>
 
 ## Azure DevOps
 
