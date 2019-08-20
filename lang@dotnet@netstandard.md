@@ -26,6 +26,10 @@
   * <https://developers.redhat.com/blog/2017/06/07/writing-a-linux-daemon-in-c/>
   * <http://pmcgrath.net/running-a-simple-dotnet-core-linux-daemon>
 
+* **Support of systemd in .NET Core 3.0**:
+  * <https://devblogs.microsoft.com/dotnet/net-core-and-systemd/>
+  * <https://github.com/aspnet/Extensions/blob/master/src/Hosting/Systemd/src/SystemdHelpers.cs>
+
 ## Architecture
 
 * <http://piotrgankiewicz.com/2018/07/05/net-core-microservices-dshop/>

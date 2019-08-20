@@ -10,8 +10,8 @@
     ],
     "order": [
       "articles.md",
-	  "devoxx2019@jeudi.md",
-	  "devoxx2019@vendredi.md",
+	    "devoxx2019@jeudi.md",
+	    "devoxx2019@vendredi.md",
       "archi@modular-archi.md",
       "archi@data.md",
       "ci.md",
@@ -19,6 +19,7 @@
       "ci@docker.md",  
       "ci@vagrant.md",  
       "dev@api@doc.md",    
+      "dev@db.md",
       "dev@electron.md",
       "dev@elk.md",
       "dev@etl.md",

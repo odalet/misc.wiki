@@ -13,6 +13,11 @@
   * Part 3: <https://michaelscodingspot.com/c-job-queues-part-3-with-tpl-dataflow-and-failure-handling/>
   * Perf: <https://michaelscodingspot.com/performance-of-producer-consumer/>
 
+## Async, Parallelism, multi-threading
+
+* Async anti-patterns: <https://markheath.net/post/async-antipatterns>
+* I took Stack Overflow offline, again: <https://blog.marcgravell.com/2019/02/fun-with-spiral-of-death.html>
+
 ## .NET Core
 
 * SxS installs: <https://www.hanselman.com/blog/SideBySideUserScopedNETCoreInstallationsOnLinuxWithDotnetinstallsh.aspx>
@@ -29,4 +34,4 @@
 
 * .NET Core 'primitives' series:
   * <https://natemcmaster.com/blog/2017/12/21/netcore-primitives/>
-  * <https://natemcmaster.com/blog/2018/08/29/netcore-primitives-2/>  
+  * <https://natemcmaster.com/blog/2018/08/29/netcore-primitives-2/>

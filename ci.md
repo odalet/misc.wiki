@@ -1,5 +1,10 @@
 # Continuous Integration
 
+## Cake
+
+* How to build with Cake on Linux using Cake.CoreCLR or the Cake global tool: <https://andrewlock.net/how-to-build-with-cake-on-linux-using-cake-coreclr-or-the-cake-global-tool/>
+* A bootstrapper script for the Cake .NET Core Global Tool on Windows: <https://andrewlock.net/a-bootstrapper-script-for-the-cake-net-core-global-tool-on-windows/>
+
 ## Example projects
 
 * <https://github.com/Microsoft/perfview>

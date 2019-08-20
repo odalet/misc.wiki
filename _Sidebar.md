@@ -12,6 +12,7 @@
 * dev
   * api
     * [doc](./dev%40api%40doc)
+  * [db](./dev%40db)
   * [electron](./dev%40electron)
   * [elk](./dev%40elk)
   * [etl](./dev%40etl)
