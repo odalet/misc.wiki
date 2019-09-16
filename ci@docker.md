@@ -18,3 +18,7 @@
   * Logspout: <https://github.com/gliderlabs/logspout>
   * Portainer: <https://github.com/portainer/portainer>
   * Whalebrew: <https://github.com/whalebrew/whalebrew>
+
+## Docker & .NET
+
+* <https://itnext.io/dockerizing-net-core-app-a-case-study-on-the-allready-app-4d4a3b01a12a>
