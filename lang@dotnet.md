@@ -1,5 +1,11 @@
 # .NET Tools, Tips n' Tricks
 
+## Code Generation
+
+### Roslyn-based
+
+* <https://gunnarpeipman.com/using-roslyn-to-build-object-to-object-mapper/>
+
 ## Performance, .NET internals
 
 * Everything in this post: [http://mattwarren.org/2018/06/15/Tools-for-Exploring-.NET-Internals/](http://mattwarren.org/2018/06/15/Tools-for-Exploring-.NET-Internals/)
