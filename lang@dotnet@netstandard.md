@@ -2,6 +2,30 @@
 
 ## .NET Core
 
+### .NET Core 3
+
+* Single-file executables in .NET Core 3: <https://blog.magnusmontin.net/2019/09/22/single-file-exes-in-net-core/>
+* VS2019 Support: <https://devblogs.microsoft.com/visualstudio/dot-net-core-support-in-visual-studio-2019-version-16-3/>
+* Winforms Designer for .NET Core 3:
+  *  Hack: <https://www.codeproject.com/Articles/5163923/Use-Windows-Forms-Designer-on-NET-Core-3-0-Preview>
+  *  Extension (Preview): <https://aka.ms/winforms-designer>
+
+### Multi-targetting
+
+* <https://www.cafe-encounter.net/p2312/multi-targetting-net-framework-and-net-core-in-a-single-project>
+
+### .NET Core Native
+
+* Calling C# natively from Rust: <https://medium.com/@chyyran/calling-c-natively-from-rust-1f92c506289d>
+
+### Shared .NET Core framework
+
+* SxS installs: <https://www.hanselman.com/blog/SideBySideUserScopedNETCoreInstallationsOnLinuxWithDotnetinstallsh.aspx>
+
+* .NET Core 'primitives' series:
+  * <https://natemcmaster.com/blog/2017/12/21/netcore-primitives/>
+  * <https://natemcmaster.com/blog/2018/08/29/netcore-primitives-2/>
+
 * Deep-dive into .NET Core primitives:
   * deps.json, runtimeconfig.json, and dll's: <https://natemcmaster.com/blog/2017/12/21/netcore-primitives/>
   * the shared framework: <https://natemcmaster.com/blog/2018/08/29/netcore-primitives-2/>

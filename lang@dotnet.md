@@ -32,21 +32,3 @@
 
 * Async anti-patterns: <https://markheath.net/post/async-antipatterns>
 * I took Stack Overflow offline, again: <https://blog.marcgravell.com/2019/02/fun-with-spiral-of-death.html>
-
-## .NET Core
-
-* SxS installs: <https://www.hanselman.com/blog/SideBySideUserScopedNETCoreInstallationsOnLinuxWithDotnetinstallsh.aspx>
-
-### Multi-targetting
-
-* <https://www.cafe-encounter.net/p2312/multi-targetting-net-framework-and-net-core-in-a-single-project>
-
-### .NET Core Native
-
-* Calling C# natively from Rust: <https://medium.com/@chyyran/calling-c-natively-from-rust-1f92c506289d>
-
-### Shared .NET Core framework
-
-* .NET Core 'primitives' series:
-  * <https://natemcmaster.com/blog/2017/12/21/netcore-primitives/>
-  * <https://natemcmaster.com/blog/2018/08/29/netcore-primitives-2/>
