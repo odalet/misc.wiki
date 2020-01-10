@@ -4,7 +4,11 @@
 
 ### Scholar
 
+#### Type Inference
+
 * Gradual Typing + inference
+  * **mono- vs bi-directional type inference (Hindley-Milner): <https://eli.thegreenplace.net/2018/type-inference/>**
+    * Unification Algorithm: <https://eli.thegreenplace.net/2018/unification/>
   * <https://en.wikipedia.org/wiki/Gradual_typing>
   * <https://en.wikipedia.org/wiki/Hindley%E2%80%93Milner_type_system>
   * <http://www.cs.cmu.edu/~aldrich/FOOL/fool08/siek-slides.pdf>
