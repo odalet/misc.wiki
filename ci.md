@@ -33,6 +33,18 @@
 * Everything as Code with Azure DevOps Pipelines
   * Part #1: <https://jeremylindsayni.wordpress.com/2019/06/10/everything-as-code-with-azure-devops-pipelines-c-arm-and-yaml-part-1/> 
   * Part #2: <https://jeremylindsayni.wordpress.com/2019/06/10/everything-as-code-with-azure-devops-pipelines-c-arm-and-yaml-part-2-multi-stage-builds-in-yaml/>
+* VSTS is now Azure DevOps. What has changed and why? <https://www.dotnetcurry.com/devops/1473/vsts-azure-devops-change>
+* **Using Secrets in Azure Pipelines**: <https://www.dotnetcurry.com/devops/1507/azure-key-vault-secrets-pipelines>
+* **Azure DevOps - YAML for CI-CD Pipelines**: <https://www.dotnetcurry.com/devops/1522/azure-devops-yaml-ci-cd-pipelines>
+* Tutos
+  * Using Azure DevOps for CI / CD of ASP.NET Core application to Azure Kubernetes Service (AKS): <https://www.dotnetcurry.com/devops/1518/aspnet-core-cicd-azure-kubernetes-service>
+  * Using Azure DevOps for Build and Deployment of NodeJS application: <https://www.dotnetcurry.com/devops/1486/azure-devops-build-deploy-nodejs>
+  * Using Azure DevOps for NodeJS application optimization using Gulp: <https://www.dotnetcurry.com/devops/1487/azure-devops-nodejs-optimize-using-gulp>
+  * Azure DevOps to build and deploy ReactJS App: <https://www.dotnetcurry.com/devops/1488/azure-devops-build-deploy-reactjs>
+  * Azure DevOps for TypeScript React.JS App: <https://www.dotnetcurry.com/devops/1499/azure-devops-typescript-reactjs>
+  * Azure DevOps for Angular Applications: <https://www.dotnetcurry.com/devops/1504/azure-devops-angular-app>
+  * **Security in Azure DevOps (formerly called VSTS)**: <https://www.dotnetcurry.com/devops/1496/azure-devops-security>
+  * Use REST APIs to access Azure DevOps (formerly VSTS): <https://www.dotnetcurry.com/devops/1485/using-rest-api-azure-devops>
 
 ## Gitlab + Windows
 
