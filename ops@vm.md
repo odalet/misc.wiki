@@ -1,5 +1,10 @@
 # Ops - VM
 
+## Grafana / Influxdb deployment
+
+* OPNFV Barometer deployment: <https://opnfv-barometer.readthedocs.io/en/latest/release/userguide/installguide.docker.html>
+* Grafana, InfluxDB and Telegraf deployment automation with Ansible: <https://github.com/paralect/deploy-grafana>
+
 ## Docker For Windows
 
 * Running Linux and Windows containers SxS: <https://devblogs.microsoft.com/premier-developer/running-docker-windows-and-linux-containers-simultaneously/>

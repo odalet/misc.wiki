@@ -33,10 +33,17 @@
 
 ## Code / sample languages
 
+### XSharp
+
+* <https://www.x-sharp.net/>
+* <https://github.com/CosmosOS/XSharp>
+
+![XSharp VS Integration](https://www.x-sharp.net/wp-content/uploads/2018/01/XSharpVS2-1024x637.png)
+
 ### Minsk
 
-  * Github: <https://github.com/terrajobst/minsk>
-  * Youtube Series: <https://www.youtube.com/playlist?list=PLRAdsfhKI4OWNOSfS7EUu5GRAVmze1t2y>
+* Github: <https://github.com/terrajobst/minsk>
+* Youtube Series: <https://www.youtube.com/playlist?list=PLRAdsfhKI4OWNOSfS7EUu5GRAVmze1t2y>
 
 ### Go
 

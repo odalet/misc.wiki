@@ -2,13 +2,24 @@
 
 ## .NET Core
 
+### CoreRT
+
+* <https://github.com/dotnet/corert>
+* <https://medium.com/@MStrehovsky/fight-the-global-warming-compile-your-c-apps-ahead-of-time-9997e953645b>
+
+* Fun:
+  * <https://medium.com/@MStrehovsky/building-a-self-contained-game-in-c-under-8-kilobytes-74c3cf60ea04>
+  * <https://twitter.com/MStrehovsky/status/1215331352352034818>
+
 ### .NET Core 3
 
 * Single-file executables in .NET Core 3: <https://blog.magnusmontin.net/2019/09/22/single-file-exes-in-net-core/>
 * VS2019 Support: <https://devblogs.microsoft.com/visualstudio/dot-net-core-support-in-visual-studio-2019-version-16-3/>
 * Winforms Designer for .NET Core 3:
-  *  Hack: <https://www.codeproject.com/Articles/5163923/Use-Windows-Forms-Designer-on-NET-Core-3-0-Preview>
-  *  Extension (Preview): <https://aka.ms/winforms-designer>
+  * Hack: <https://www.codeproject.com/Articles/5163923/Use-Windows-Forms-Designer-on-NET-Core-3-0-Preview>
+  * Extension (Preview): <https://aka.ms/winforms-designer>
+* Porting desktop apps to .NET Core: <https://devblogs.microsoft.com/dotnet/porting-desktop-apps-to-net-core/>
+* `System.IO.Pipelines`: <https://blogs.msdn.microsoft.com/dotnet/2018/07/09/system-io-pipelines-high-performance-io-in-net/>
 
 ### Multi-targetting
 
@@ -83,13 +94,3 @@
 
 * <https://www.red-gate.com/simple-talk/blogs/first-experience-migrating-net-app-core/>
 * <http://www.lhotka.net/weblog/MigratingFromNETToNETStandard.aspx>
-
-### .NET Core 3
-
-* Porting desktop apps to .NET Core: <https://devblogs.microsoft.com/dotnet/porting-desktop-apps-to-net-core/>
-
-* `System.IO.Pipelines`
-
-## Misc
-
-* System.IO.Pipelines: <https://blogs.msdn.microsoft.com/dotnet/2018/07/09/system-io-pipelines-high-performance-io-in-net/>
