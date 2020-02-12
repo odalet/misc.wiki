@@ -35,6 +35,7 @@
   * [windows](./ops%40windows)
   * [linux](./ops%40linux)
   * [wsl](./ops%40wsl)
+  * [docker](./ops%40docker)
   * [vm](./ops%40vm)
 * lang
   * [coding conventions](./lang%40coding-conventions)
