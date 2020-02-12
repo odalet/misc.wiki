@@ -14,7 +14,7 @@ Made by [HashiCorp](https://www.packer.io/intro/index.html):
   * HyperV (from ISO or VMCX)
   * QEmu
   * VirtualBox (from ISO or OVF)
-  * VMWare (from ISO or VMX) 
+  * VMWare (from ISO or VMX)
 * [Provisioners](https://www.packer.io/docs/provisioners/index.html):
   * File
   * PowerShell
