@@ -16,7 +16,6 @@
       "archi@data.md",
       "ci.md",
       "ci@git.md",
-      "ci@docker.md",  
       "ci@vagrant.md",  
       "dev@api@doc.md",    
       "dev@db.md",

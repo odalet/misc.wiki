@@ -15,17 +15,42 @@
     * modify the yml and add `- --enable-skip-login` near the comment in `kubernetes-dashboard` container specification (this has the **skip** button appear in the login page).
     * in order to modify the service config, use `kubectl apply -f kubernetes-dashboard.yaml`.
 
-### Example Docker-deployed projects
+## Docker Development
+
+* <https://itnext.io/dockerizing-net-core-app-a-case-study-on-the-allready-app-4d4a3b01a12a>
+* VSCode
+  * Visual Studio Code Remote - Containers: <https://www.youtube.com/watch?v=TVcoGLL6Smo>
+  * <https://code.visualstudio.com/docs/remote/containers> 
+
+## Docker Tooling
+
+* <https://www.lemondeinformatique.fr/actualites/lireamp-12-outils-open-source-pour-ameliorer-docker-75082.html>
+  * Dive: <https://github.com/wagoodman/dive>
+  * Docker Compose UI: <https://github.com/francescou/docker-compose-ui>
+  * Dockly: <https://github.com/lirantal/dockly>
+  * Dusty: <https://github.com/gamechanger/dusty>
+  * Elsy: <https://github.com/cisco/elsy>
+  * Gockerize: <https://github.com/redbooth/gockerize>
+  * Habitus: <http://www.habitus.io/>
+  * Hyperd: <https://github.com/hyperhq/hyperd>
+  * Kytematic: <https://github.com/docker/kitematic>
+  * Logspout: <https://github.com/gliderlabs/logspout>
+  * Portainer: <https://github.com/portainer/portainer>
+  * Whalebrew: <https://github.com/whalebrew/whalebrew>
+
+## Example Docker-deployed projects
 
 * Onedev: <https://code.onedev.io/projects/onedev-manual/blob>
 * OPNFV Barometer Docker Install Guide: <https://opnfv-barometer.readthedocs.io/en/latest/release/userguide/installguide.docker.html>
 
-### Docker for CI/CD
+## Docker for CI/CD
 
 * Docker.DotNet: <https://github.com/Microsoft/Docker.DotNet>
 * A way to use Docker for integration tests: <https://jeremydmiller.com/2018/08/27/a-way-to-use-docker-for-integration-tests/>
 
-## Packer
+## Misc
+
+### Packer
 
 Made by [HashiCorp](https://www.packer.io/intro/index.html):
 
