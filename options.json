@@ -27,6 +27,7 @@
       "dev@lang@compilation.md",
       "dev@lang@gcode.md",
       "dev@libs.md",
+      "dev@mqtt.md",
 	    "dev@os.md",
       "dev@os@boot.md",
       "dev@os@compilation.md",
