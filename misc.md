@@ -3,6 +3,7 @@
 ## Embedded scripting
 
 * Why not use WebAssembly? <https://tirania.org/blog/archive/2020/Mar-02.html>
+  * With **wasmer: <https://wasmer.io/>**
 
 ## License Sites
 
