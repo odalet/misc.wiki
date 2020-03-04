@@ -7,6 +7,7 @@
 
 ## Example projects
 
+* Generating Nuget/Assembly Version info: <https://cezarypiatek.github.io/post/setting-assembly-and-package-metadata/>
 * <https://github.com/Microsoft/perfview>
   * Appveyor config: <https://github.com/Microsoft/perfview/blob/master/appveyor.yml>
   * Codecov config: <https://github.com/Microsoft/perfview/blob/master/.codecov.yml>
