@@ -1,5 +1,9 @@
 # misc
 
+## Embedded scripting
+
+* Why not use WebAssembly? <https://tirania.org/blog/archive/2020/Mar-02.html>
+
 ## License Sites
 
 * LVLGO: <https://www.lvlgo.com/> (ex: <https://www.lvlgo.com/microsoft-office-2016-home-and-student-cd-key.html>)
