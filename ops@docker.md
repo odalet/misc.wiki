@@ -42,6 +42,12 @@
 
 * Onedev: <https://code.onedev.io/projects/onedev-manual/blob>
 * OPNFV Barometer Docker Install Guide: <https://opnfv-barometer.readthedocs.io/en/latest/release/userguide/installguide.docker.html>
+* Docker Official Images:
+  * <https://github.com/docker-library/official-images/blob/master/README.md#library-definition-files>
+  * <https://github.com/docker-library/ghost>
+  * <https://github.com/influxdata/influxdata-docker/blob/master/circle-test.sh>
+* Private Registry:
+  * <https://www.digitalocean.com/community/tutorials/how-to-set-up-a-private-docker-registry-on-ubuntu-14-04>
 
 ## Docker for CI/CD
 

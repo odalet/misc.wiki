@@ -31,6 +31,7 @@
       "dev@os@boot.md",
       "dev@os@compilation.md",
       "dev@os@emulation.md",
+      "dev@perfs.md",
       "dev@processes.md",
       "dev@threading.md",
       "dev@logging.md",

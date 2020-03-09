@@ -1,5 +1,13 @@
 # misc
 
+## data url scheme
+
+* <data:text/plain;charset=UTF-8;page=21,the%20data:1234,5678>
+
+## scoop
+
+* <https://scoop.sh/>
+
 ## Embedded scripting
 
 * Why not use WebAssembly? <https://tirania.org/blog/archive/2020/Mar-02.html>

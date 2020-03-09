@@ -24,6 +24,7 @@
     * [boot](./dev%40os%40boot)
     * [compilation](./dev%40os%40compilation)
     * [emulation](./dev%40os%40emulation)
+  * [perfs](./dev%40perfs)
   * [processes](./dev%40processes)
   * [threading](./dev%40threading)
   * [logging](./dev%40logging)

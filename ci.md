@@ -46,6 +46,8 @@
   * Azure DevOps for Angular Applications: <https://www.dotnetcurry.com/devops/1504/azure-devops-angular-app>
   * **Security in Azure DevOps (formerly called VSTS)**: <https://www.dotnetcurry.com/devops/1496/azure-devops-security>
   * Use REST APIs to access Azure DevOps (formerly VSTS): <https://www.dotnetcurry.com/devops/1485/using-rest-api-azure-devops>
+  * <https://sibeeshpassion.com/move-git-repositories-from-one-to-other-organization-in-azure-devops/>
+  * shields: <https://raw.githubusercontent.com/ngs-lang/ngs/master/readme.md>
 
 ## Gitlab + Windows
 
