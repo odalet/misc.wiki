@@ -40,6 +40,7 @@
 
 ## Example Docker-deployed projects
 
+* Lessons learned porting Octopus Server to .NET Core 3.1 (especially, the § concerning SSL certificates): <https://octopus.com/blog/octopus-server-dotnet-core-lessons-learned>
 * Onedev: <https://code.onedev.io/projects/onedev-manual/blob>
 * OPNFV Barometer Docker Install Guide: <https://opnfv-barometer.readthedocs.io/en/latest/release/userguide/installguide.docker.html>
 * Docker Official Images:
