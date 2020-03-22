@@ -32,3 +32,7 @@
 
 * Async anti-patterns: <https://markheath.net/post/async-antipatterns>
 * I took Stack Overflow offline, again: <https://blog.marcgravell.com/2019/02/fun-with-spiral-of-death.html>
+
+## Tips
+
+* <https://blog.mzikmund.com/2020/03/how-to-create-a-blank-solution-without-a-folder/>

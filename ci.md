@@ -29,10 +29,35 @@
   * Tuto: <http://concoursetutorial.com/>
 * Gocd: <https://www.gocd.org/>
 
+## Github Actions
+
+* Series:
+  * <https://abelsquidhead.com/index.php/2019/08/30/github-actions-2-0-is-here/>
+  * <https://abelsquidhead.com/index.php/2019/09/02/github-actions-2-0-lets-do-something-a-little-more-involved/>; comment from this post:
+
+  >  Azure DevOps Services and Server are still here and going strong. In fact, the office team at microsoft just moved everything over to Azure DevOps Services.
+  >
+  >  GitHub is a premium offering from Microsoft. They are cloud agnostic and Actions only work with GitHub.
+  >
+  >  Open source? Code already in GitHub? Makes perfect sense to use Actions (specially when Actions gets more fully fleshed out in terms of features). You’re an enterprise whose code is not in GitHub? Azure DevOps Services work GREAT. And you are now left with a choice. Do you want to pay the premium for GitHub? Is the extra chrome you get with GitHub worth it to you?
+
+  * <https://abelsquidhead.com/index.php/2019/09/07/writing-my-first-custom-github-action/>
+* Other material fromthe same author:
+  * Example Github Actions: <https://github.com/abelsquidhead/MercuryHealthCore/blob/master/.github/workflows/FullCICD.yml>
+  * <https://github.com/abelsquidhead/MercuryHealth>
+* Multiple repo checkout: <https://github.com/actions/checkout>  
+* _Awesome Github Actions_: <https://github.com/sdras/awesome-actions>
+* Artifacts: <https://help.github.com/en/actions/configuring-and-managing-workflows/persisting-workflow-data-using-artifacts>
+  * NB: _GitHub does not currently offer a REST API to retrieve uploaded artifacts._
+  * Retention: _Artifacts automatically expire after 90 days_
+  * <https://github.com/actions/upload-artifact/issues/45>
+  * <https://github.com/actions/upload-artifact/issues/49>
+  * <https://github.com/kolpav/purge-artifacts-action>
+
 ## Azure DevOps
 
 * Everything as Code with Azure DevOps Pipelines
-  * Part #1: <https://jeremylindsayni.wordpress.com/2019/06/10/everything-as-code-with-azure-devops-pipelines-c-arm-and-yaml-part-1/> 
+  * Part #1: <https://jeremylindsayni.wordpress.com/2019/06/10/everything-as-code-with-azure-devops-pipelines-c-arm-and-yaml-part-1/>
   * Part #2: <https://jeremylindsayni.wordpress.com/2019/06/10/everything-as-code-with-azure-devops-pipelines-c-arm-and-yaml-part-2-multi-stage-builds-in-yaml/>
 * VSTS is now Azure DevOps. What has changed and why? <https://www.dotnetcurry.com/devops/1473/vsts-azure-devops-change>
 * **Using Secrets in Azure Pipelines**: <https://www.dotnetcurry.com/devops/1507/azure-key-vault-secrets-pipelines>
@@ -48,6 +73,50 @@
   * Use REST APIs to access Azure DevOps (formerly VSTS): <https://www.dotnetcurry.com/devops/1485/using-rest-api-azure-devops>
   * <https://sibeeshpassion.com/move-git-repositories-from-one-to-other-organization-in-azure-devops/>
   * shields: <https://raw.githubusercontent.com/ngs-lang/ngs/master/readme.md>
+* Multiple repo Checkout:
+  * <https://docs.microsoft.com/en-us/azure/devops/pipelines/repos/multi-repo-checkout?view=azure-devops>
+  * <https://stackoverflow.com/questions/54309467/azure-devops-multiple-repositories>
+  * <https://stackoverflow.com/questions/49571664/vsts-build-from-multiple-repositories>
+* Reuse:
+  * Task groups: <https://docs.microsoft.com/en-us/azure/devops/pipelines/library/task-groups?view=azure-devops&viewFallbackFrom=vsts>
+  * Yaml templates: <https://docs.microsoft.com/en-us/azure/devops/pipelines/yaml-schema?view=azure-devops&tabs=schema%2Cparameter-schema#step-templates>
+----
+
+* <http://www.frankysnotes.com/2020/03/how-to-know-how-much-your-application.html>
+* <https://devblogs.microsoft.com/devops/introducing-the-new-pull-request-experience-for-azure-repos/>
+
+## Azure DevOps vs Github Actions
+
+* <https://www.eshlomo.us/github-actions-vs-azure-devops-ap/>
+* <https://blogs.endjin.com/2019/10/comparing-github-actions-and-azure-pipelines-high-level-concepts/>
+* <https://www.jamesqmurphy.com/blog/2019/11/github-actions>
+
+> Essentially, the GitHub Actions feature seems to be Azure Pipelines baked right into GitHub.
+>
+> From a long term perspective, I'm curious about the future of GitHub as it pertains to Azure DevOps. Several speakers have described the GitHub community as "40 million collaborators to work with", so perhaps Microsoft intends to keep GitHub for open source projects, and Azure DevOps for private industry. We shall see.
+
+* Then: <https://www.jamesqmurphy.com/blog/2019/11/github-actions-is-not-azure-pipelines>
+
+> I was wrong about GitHub Actions being just "Azure Pipelines baked right into GitHub".
+>
+> In my previous post I challenged myself to convert my existing Azure DevOps Pipeline into GitHub Actions. So how did that work out?
+>
+> _What did not work (so well)_:
+>
+> * **Build Numbers**: GitHub Actions simply does not have the concept of build numbers.
+>
+> * **No Build Variables**: In GitHub Actions, there are no build variables per se.
+>
+> _Conclusion_:
+>
+> They _do_ serve different purposes. GitHub is geared for Open Source projects,
+> _(...)_ GitHub will (and _must_) remain neutral. _(...)_  Azure DevOps can promote the heck out of Microsoft Azure.
+
+* Github Actions as a way to drive Azure DevOps: <https://medium.com/@charotamine/azure-devops-as-code-github-actions-1b66c02c89d4>
+  * DevOps: _Azure DevOps exposes [REST APIs](https://docs.microsoft.com/en-us/rest/api/azure/devops/?view=azure-devops-rest-5.1&viewFallbackFrom=vsts-rest-5.0) which provide a full control of the service._
+* Converting Azure DevOps tasks to Github actions: <https://blogs.blackmarble.co.uk/rfennell/2019/09/10/a-first-look-at-github-action-converting-my-azure-devops-tasks-to-github-actions/>
+* Building My Blog with GitHub Actions _Coming from an Azure DevOps-based deployment pipeline_: <https://www.isaaclevin.com/post/blog-on-actions/>
+* _GitHub Actions for Azure Pipelines_: <https://docs.microsoft.com/en-us/azure/devops/release-notes/2019/sprint-161-update>
 
 ## Gitlab + Windows
 
