@@ -73,6 +73,9 @@
   * Use REST APIs to access Azure DevOps (formerly VSTS): <https://www.dotnetcurry.com/devops/1485/using-rest-api-azure-devops>
   * <https://sibeeshpassion.com/move-git-repositories-from-one-to-other-organization-in-azure-devops/>
   * shields: <https://raw.githubusercontent.com/ngs-lang/ngs/master/readme.md>
+  * Multiple-stage pipelines:
+    * <https://mohitgoyal.co/2019/07/30/create-multi-stage-pipelines-with-yaml-in-azure-devops/>
+    * <https://mohitgoyal.co/2019/08/21/add-manual-approvers-for-release-stages-in-multi-stage-pipelines-in-azure-devops/>
 * Multiple repo Checkout:
   * <https://docs.microsoft.com/en-us/azure/devops/pipelines/repos/multi-repo-checkout?view=azure-devops>
   * <https://stackoverflow.com/questions/54309467/azure-devops-multiple-repositories>
@@ -80,6 +83,7 @@
 * Reuse:
   * Task groups: <https://docs.microsoft.com/en-us/azure/devops/pipelines/library/task-groups?view=azure-devops&viewFallbackFrom=vsts>
   * Yaml templates: <https://docs.microsoft.com/en-us/azure/devops/pipelines/yaml-schema?view=azure-devops&tabs=schema%2Cparameter-schema#step-templates>
+
 ----
 
 * <http://www.frankysnotes.com/2020/03/how-to-know-how-much-your-application.html>
