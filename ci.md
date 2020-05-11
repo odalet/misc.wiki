@@ -83,7 +83,8 @@
 * Reuse:
   * Task groups: <https://docs.microsoft.com/en-us/azure/devops/pipelines/library/task-groups?view=azure-devops&viewFallbackFrom=vsts>
   * Yaml templates: <https://docs.microsoft.com/en-us/azure/devops/pipelines/yaml-schema?view=azure-devops&tabs=schema%2Cparameter-schema#step-templates>
-
+* Articles:
+  * [Caching and faster artifacts in Azure Pipelines](https://devblogs.microsoft.com/devops/caching-and-faster-artifacts-in-azure-pipelines/)
 ----
 
 * <http://www.frankysnotes.com/2020/03/how-to-know-how-much-your-application.html>

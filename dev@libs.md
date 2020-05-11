@@ -14,3 +14,8 @@
 ### Perfs
 
 * <https://aakinshin.net/posts/introducing-perfolizer/>
+
+### Logging
+
+* [Series: Using Serilog.AspNetCore in ASP.NET Core 3.0](https://andrewlock.net/series/using-serilog-aspnetcore-in-asp-net-core-3/)
+  1. [Reducing log verbosity with Serilog RequestLogging](https://andrewlock.net/using-serilog-aspnetcore-in-asp-net-core-3-reducing-log-verbosity/)
