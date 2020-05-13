@@ -30,6 +30,10 @@
 ![i](https://user-images.githubusercontent.com/7389110/59034037-1317a500-8862-11e9-8c17-8e3298a3491f.png)
 ![i](https://user-images.githubusercontent.com/7389110/59041318-42cda980-8870-11e9-92f4-b112355729ef.png)
 
+* [(Part 1) Replicating Flight UI: Preparing the project to work with MVVM](https://askxammy.com/part-1-replicating-flight-ui-preparing-the-project-to-work-with-mvvm/)
+
+![ui](https://cdn.dribbble.com/users/32512/screenshots/6776366/interface_flight_by_gleb3.png)
+
 ## data url scheme
 
 * <data:text/plain;charset=UTF-8;page=21,the%20data:1234,5678>
