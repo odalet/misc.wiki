@@ -9,3 +9,12 @@
 
 * <https://blog.maskalik.com/asp-net/sqlite-simple-database-with-dapper/>
 * <https://richardniemand.wordpress.com/2015/04/24/sqlite-and-dapper-in-c/>
+
+## MongoDB + .NET
+
+* <https://qappdesign.com/code/using-mongodb-with-net-core-webapi/>
+* <https://qappdesign.com/code/mongodb-aspnetmvc-core/>
+
+## Dataframe
+
+* <https://dfinke.github.io/powershell/2020/01/01/DataFrames-PowerShell-and-Excel.html>

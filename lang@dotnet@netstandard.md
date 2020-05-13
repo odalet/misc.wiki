@@ -20,6 +20,8 @@
   * Extension (Preview): <https://aka.ms/winforms-designer>
 * Porting desktop apps to .NET Core: <https://devblogs.microsoft.com/dotnet/porting-desktop-apps-to-net-core/>
 * `System.IO.Pipelines`: <https://blogs.msdn.microsoft.com/dotnet/2018/07/09/system-io-pipelines-high-performance-io-in-net/>
+* [.NET Core and systemd](https://devblogs.microsoft.com/dotnet/net-core-and-systemd/)
+* [Building Microservices On .NET Core – Part 6 Real time server client communication with SignalR and RabbitMQ](https://altkomsoftware.pl/en/blog/building-microservices-6/)
 
 ### Single file deployments
 

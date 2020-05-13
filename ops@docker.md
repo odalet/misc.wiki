@@ -55,7 +55,21 @@
 * Docker.DotNet: <https://github.com/Microsoft/Docker.DotNet>
 * A way to use Docker for integration tests: <https://jeremydmiller.com/2018/08/27/a-way-to-use-docker-for-integration-tests/>
 
+## Docker + .NET
+
+* [Docker with Real Applications](https://visualstudiomagazine.com/articles/2019/02/01/docker-with-real-applications.aspx)
+* [Dealing with Databases (and Data) in Docker](https://visualstudiomagazine.com/articles/2019/03/01/dealing-with-databases.aspx)
+* [Using .NET and Docker Together](https://devblogs.microsoft.com/dotnet/using-net-and-docker-together/)
+* [Using .NET and Docker Together – DockerCon 2018 Update](https://devblogs.microsoft.com/dotnet/using-net-and-docker-together-dockercon-2018-update/)
+* [Staying up-to-date with .NET Container Images](https://devblogs.microsoft.com/dotnet/staying-up-to-date-with-net-container-images/)
+* [Collecting .NET Core Linux Container CPU Traces from a Sidecar Container](https://devblogs.microsoft.com/dotnet/collecting-net-core-linux-container-cpu-traces-from-a-sidecar-container/)
+* [Building .NET Core container images using S2I](https://developers.redhat.com/blog/2018/12/13/building-net-core-container-images-using-s2i/)
+* [Reduce application image build times with .NET Core incremental builds](https://developers.redhat.com/blog/2019/04/08/reduce-application-image-build-times-with-net-core-incremental-builds/)
+
 ## Misc
+
+* [Using docker to generate CA, server & client certificates for TESTING](https://danielwertheim.se/using-docker-to-generate-ca-server-and-client-certificates-for-testing/)
+* [Walk through Running Træfik on Service Fabric Local Cluster](https://devblogs.microsoft.com/premier-developer/walk-through-running-traefik-on-service-fabric-local-cluster/)
 
 ### Packer
 

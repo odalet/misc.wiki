@@ -1,8 +1,46 @@
 # misc
 
+## Fractals
+
+* [Play the Chaos Game to Understand WebAssembly Memory Management](https://blog.jeremylikness.com/blog/2019-04-22_play-the-chaos-game-to-understand-webassembly-memory-management/)
+
+![ifs](https://blog.jeremylikness.com/blog/2019-04-22_play-the-chaos-game-to-understand-webassembly-memory-management/images/1.gif)
+
+* [Distributed Fractal Image processing with Akka.Net Clustering and Docker](http://www.rickyterrell.com/?p=197)
+
+![mandel](https://www.rickyterrell.com/wp-content/uploads/2019/12/Screen-Recording-2019-12-20-at-10.36.01-PM.gif)
+
+## UX
+
+* [The Fluent Design System for Windows app creators](https://docs.microsoft.com/en-us/windows/apps/fluent-design-system)
+
+* [Rounded controls in Windows](https://mspoweruser.com/microsoft-program-manager-asks-developers-to-implement-rounded-corners-in-ui-controls/)
+  * <https://github.com/microsoft/microsoft-ui-xaml/issues/524>
+  * <https://docs.microsoft.com/en-us/windows/uwp/design/style/reveal-focus>
+
+![i](https://raw.githubusercontent.com/mrlacey/microsoft-ui-xaml-specs/RoundedCornerVisualizations/active/RoundedCorner/ImageFiles/Selectors.png)
+![i](https://user-images.githubusercontent.com/7389110/57676863-66108a80-761d-11e9-9ff5-de6332ab2700.png)
+![i](https://user-images.githubusercontent.com/7389110/57676978-ab34bc80-761d-11e9-8081-11a929cc3297.png)
+![i](https://user-images.githubusercontent.com/7389110/57677134-11214400-761e-11e9-82a5-59607b315c91.png)
+![i](https://user-images.githubusercontent.com/7389110/58507627-150aa580-818a-11e9-855e-f55acc1258b9.png)
+![i](https://user-images.githubusercontent.com/7389110/58640978-2c64a280-82f2-11e9-812f-d8a40e944a7b.png)
+![i](https://user-images.githubusercontent.com/7389110/58824474-0c0b4f80-8634-11e9-8927-edbb04fa6b62.png)
+![i](https://user-images.githubusercontent.com/7389110/58822815-3c50ef00-8630-11e9-8cb2-ae2cc537373a.png)
+![i](https://user-images.githubusercontent.com/7389110/58925355-241bc580-873f-11e9-9cd6-1dc13fe3f9c9.png)
+![i](https://user-images.githubusercontent.com/7389110/59034037-1317a500-8862-11e9-8c17-8e3298a3491f.png)
+![i](https://user-images.githubusercontent.com/7389110/59041318-42cda980-8870-11e9-92f4-b112355729ef.png)
+
 ## data url scheme
 
 * <data:text/plain;charset=UTF-8;page=21,the%20data:1234,5678>
+
+## Big Data
+
+* [Introducing .NET for Apache® Spark™ Preview](https://devblogs.microsoft.com/dotnet/introducing-net-for-apache-spark/)
+
+## AI
+
+* [Bring Anomaly Detector on-premises with containers support](https://channel9.msdn.com/Shows/AI-Show/Bring-Anomaly-Detector-on-premise-with-containers-support)
 
 ## scoop
 
@@ -90,7 +128,7 @@
   * **<https://rix0r.nl/blog/2015/08/13/cmake-guide/>**
   * <http://cgold.readthedocs.io/en/latest/index.html>
 * pkg-config: <https://en.wikipedia.org/wiki/Pkg-config>
-* Hunter: 
+* Hunter:
   * <https://github.com/ruslo/hunter>
   * <https://docs.hunter.sh/en/latest/packages.html>
   * <https://hackernoon.com/approaches-to-c-dependency-management-or-why-we-built-buckaroo-26049d4646e7>
@@ -111,43 +149,25 @@
 * Keeping VS2017 Build Tools up-to-date: <https://alastaircrabtree.com/keeping-visual-studio-2017-build-tools-up-to-date/>
 
 ```text
-dotMemoryUnit.exe "C:\Program Files (x86)\Microsoft Visual Studio\2017\Enterprise\Common7\IDE\CommonExtensions\Microsoft\TestWindow\vstest.console.exe" -- "C:\Users\odalet\Documents\Visual Studio 2017\Projects\ConsoleApp4\MemTests\bin\Debug\MemTests.dll" /InIsolation /Settings:"C:\Users\odalet\Documents\Visual Studio 2017\Projects\ConsoleApp4\x64.runsettings" /TestAdapterPath:C:\WORK\REPOSITORIES\addup-cameras\buildtools\MsTest\Adapter /logger:Console                   
+dotMemoryUnit.exe "C:\Program Files (x86)\Microsoft Visual Studio\2017\Enterprise\Common7\IDE\CommonExtensions\Microsoft\TestWindow\vstest.console.exe" -- "C:\Users\odalet\Documents\Visual Studio 2017\Projects\ConsoleApp4\MemTests\bin\Debug\MemTests.dll" /InIsolation /Settings:"C:\Users\odalet\Documents\Visual Studio 2017\Projects\ConsoleApp4\x64.runsettings" /TestAdapterPath:C:\WORK\REPOSITORIES\addup-cameras\buildtools\MsTest\Adapter /logger:Console
 
-dotMemory Unit 3.0 part of 2017.3  build 111.0.20171219.95427. Copyright (C) 2015-2017 JetBrains s.r.o.                                                                                                                                       
-Outil en ligne de commande d'exécution de tests Microsoft (R), version 15.5.0                                                                                                                                                                 
-Copyright (c) Microsoft Corporation. Tous droits réservés.                                                                                                                                                                                    
-                                                                                                                                                                                                                                              
-Démarrage de l'exécution de tests, patientez...                                                                                                                                                                                               
-La série de tests utilise des DLL générées pour le framework .NETFramework,Version=v4.5 et la plateforme X64. Les DLL suivantes ne font pas partie de la série de tests :                                                                     
-MemTests.dll est généré pour le framework 4.6.2 et la plateforme X86.                                                                                                                                                                         
-Accédez à http://go.microsoft.com/fwlink/?LinkID=236877&clcid=0x409 pour plus de détails sur la gestion de ces paramètres.                                                                                                                    
-                                                                                                                                                                                                                                              
-Réussi(s) : Fake                                                                                                                                                                                                                              
-Messages de sortie standard :                                                                                                                                                                                                                 
-                                                                                                                                                                                                                                              
-                                                                                                                                                                                                                                              
-Debug Trace:                                                                                                                                                                                                                                  
-TRACE                                                                                                                                                                                                                                         
- DEBUG                                                                                                                                                                                                                                        
-                                                                                                                                                                                                                                              
-Messages d'erreur standard :                                                                                                                                                                                                                  
- CON                                                                                                                                                                                                                                          
-                                                                                                                                                                                                                                              
-Réussi(s) : Foo                                                                                                                                                                                                                               
-Messages de sortie standard :                                                                                                                                                                                                                 
-                                                                                                                                                                                                                                              
-                                                                                                                                                                                                                                              
-Debug Trace:                                                                                                                                                                                                                                  
-Size: 0,0234375                                                                                                                                                                                                                               
-                                                                                                                                                                                                                                              
-                                                                                                                                                                                                                                              
-Nombre total de tests : 2. Réussis : 2. Non réussis : 0. Ignorés : 0.                                                                                                                                                                         
-Série de tests réussie.                                                                                                                                                                                                                       
-Durée d'exécution des tests : 11,4389 Secondes 
+dotMemory Unit 3.0 part of 2017.3  build 111.0.20171219.95427. Copyright (C) 2015-2017 JetBrains s.r.o.
+Outil en ligne de commande d'exécution de tests Microsoft (R), version 15.5.0
+
+Copyright (c) Microsoft Corporation. Tous droits réservés.
+
+Démarrage de l'exécution de tests, patientez...
+
+La série de tests utilise des DLL générées pour le framework .NETFramework,Version=v4.5 et la plateforme X64. Les DLL suivantes ne font pas partie de la série de tests :
+MemTests.dll est généré pour le framework 4.6.2 et la plateforme X86.
+
+Accédez à http://go.microsoft.com/fwlink/?LinkID=236877&clcid=0x409 pour plus de détails sur la gestion de ces paramètres.
+
+Réussi(s) : Fake
+...
 ```
 
 **Tested from `C:\Users\odalet\Documents\Visual Studio 2017\Projects\ConsoleApp4\packages\JetBrains.dotMemoryUnit.3.0.20171219.105559\lib\tools`**
-
 
 ## Misc
 

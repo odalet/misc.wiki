@@ -1,10 +1,27 @@
 # .NET Tools, Tips n' Tricks
 
+## UI Frameworks
+
+* [Avalonia](https://avaloniaui.net/)
+* [SpaceVIL](https://www.codeproject.com/Articles/5257813/SpaceVIL-Framework-Cross-Platform-GUI-with-NET-JVM) (.NET, .NET Core, JVM)
+  * <https://www.spvessel.com/>
+  * <https://github.com/spvessel/spacevil>
+* [Ooui](https://github.com/praeclarum/Ooui)
+
 ## Code Generation
 
 ### Roslyn-based
 
 * <https://gunnarpeipman.com/using-roslyn-to-build-object-to-object-mapper/>
+
+## Threading / Async / Parallelism
+
+* [Async anti-patterns](https://markheath.net/post/async-antipatterns)
+* [I took Stack Overflow offline, again](https://blog.marcgravell.com/2019/02/fun-with-spiral-of-death.html)
+* [A better ThreadLocal&lt;T&gt;](https://ayende.com/blog/189793-A/the-design-and-implementation-of-a-better-threadlocal-t)
+* [Unmanaged Thread Utils](https://github.com/ptupitsyn/UnmanagedThreadUtils)
+* [C# : TASK PARALLEL LIBRARY (TPL) WITH ASYNC AWAIT AND TASKCOMPLETIONSOURCE FOR ASYNC I/O OPERATIONS](http://www.techblogcity.com/2019/06/05/task-parallel-library-with-async-await-and-taskcompletionsource/)
+* [An introduction to System.Threading.Channels](https://www.stevejgordon.co.uk/an-introduction-to-system-threading-channels)
 
 ## Performance, .NET internals
 
@@ -28,11 +45,18 @@
   * Part 2: <https://michaelscodingspot.com/pipeline-pattern-tpl-dataflow/>
   * Part 3: <https://michaelscodingspot.com/pipeline-implementations-csharp-3/>
 
-## Async, Parallelism, multi-threading
+## CLI
 
-* Async anti-patterns: <https://markheath.net/post/async-antipatterns>
-* I took Stack Overflow offline, again: <https://blog.marcgravell.com/2019/02/fun-with-spiral-of-death.html>
+* [DragonFruit and System.CommandLine is a new way to think about .NET Console apps](https://www.hanselman.com/blog/DragonFruitAndSystemCommandLineIsANewWayToThinkAboutNETConsoleApps.aspx)
 
 ## Tips
 
 * <https://blog.mzikmund.com/2020/03/how-to-create-a-blank-solution-without-a-folder/>
+* [Debugging .NET Builds with the MSBuild Structured Log Viewer](https://odetocode.com/blogs/scott/archive/2019/03/05/debugging-net-builds-with-the-msbuild-structured-log-viewer.aspx)
+* [Empty try with finally](https://www.tabsoverspaces.com/233786-empty-try-with-finally?utm_source=feed)
+* [Dynamic loading of native code with .NET](https://ericsink.com/entries/native_library.html)
+* [Making my first contribution on SourceForge using Mercurial](https://andrewlock.net/making-my-first-contribution-on-sourceforge-using-mercurial/) (note: the part concerning Hg and Sourceforge is not that interesting, but the beginning of the post is)
+
+### Libs
+
+* [Sasa](https://higherlogics.com/dev/sasa/api/index.html)

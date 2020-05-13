@@ -1,5 +1,62 @@
 # Modular Architecture & Micro-Services
 
+## Onion/Clean/Hexa Architecture
+
+* [Common Web Application Architectures](https://docs.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/common-web-application-architectures)
+
+![_Clean Architecture Layers_](https://docs.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/media/image5-8.png)
+
+![_Declined with ASP.NET Core_](https://docs.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/media/image5-9.png)
+
+* [The Onion Architecture : part 1](https://jeffreypalermo.com/2008/07/the-onion-architecture-part-1/)
+  * **The database is not the center. It is external.**
+  * **The big difference is that any outer layer can directly call any inner layer.**
+  * Infrastructure is pushed out to the edges where no business logic code couples to it.
+  * The code that interacts with the database will implement interfaces in the application core.
+  * Sample app: <https://bitbucket.org/jeffreypalermo/onion-architecture/src/default/>
+
+| Traditional | Onion |
+|-------------|-------|
+| ![Traditional](https://i0.wp.com/jeffreypalermo.com/wp-content/uploads/2018/06/image257b0257d255b61255d1.png?resize=357%2C253&ssl=1) | ![Onion](https://i0.wp.com/jeffreypalermo.com/wp-content/uploads/2018/06/image257b0257d255b59255d.png?resize=366%2C259&ssl=1) |
+
+
+_Different views of the same arch (example app is [CodeCamp Server](https://github.com/cstrahan/codecampserver)):_
+
+| Flattened | Layered |
+|-----------|-------|
+![flattened](https://i2.wp.com/jeffreypalermo.com/wp-content/uploads/2018/07/theonionarchitecturepart3_67c4image07.png?resize=376%2C240&ssl=1) | ![onion](https://i1.wp.com/jeffreypalermo.com/wp-content/uploads/2018/07/theonionarchitecturepart3_67c4image05.png?resize=376%2C263&ssl=1)
+
+* Others views on Onion arch
+  * <https://ayende.com/blog/3464/onion-architecture> 
+
+* The Clean Architecture variant (aiming at synthesizing other similar architectures, onion, hexagonal...)
+
+![clean](https://blog.cleancoder.com/uncle-bob/images/2012-08-13-the-clean-architecture/CleanArchitecture.jpg)
+
+* Hexagonal Architecture
+  * [Blog Octo (fr)](https://blog.octo.com/architecture-hexagonale-trois-principes-et-un-exemple-dimplementation/)
+
+![octo1](https://blog.octo.com/wp-content/uploads/2018/07/archi_hexa_00.png)
+![octo2](https://blog.octo.com/wp-content/uploads/2018/07/archi_hexa_02.png)
+
+**Tout dépend du Domain, le Domain ne dépend de rien.**
+
+_Ports and adapters_
+
+![octo3](https://blog.octo.com/wp-content/uploads/2018/07/archi_hexa_05.png)
+![octo4](https://blog.octo.com/wp-content/uploads/2018/07/archi_hexa_06.png)
+
+> Une organisation à éviter est de regrouper les classes par types.
+> Par exemple le répertoire des “ports”, ou le répertoire des “repositories” (si vous utilisez ce pattern), ou le répertoire des “services”.
+> Pensez 100 % métier dans votre code métier, y compris pour l’organisation de vos modules ou répertoires !
+> L’idéal est de pouvoir ouvrir un répertoire ou un module de la logique métier et de comprendre tout de suite les problèmes métier que votre programme résout ; plutôt que de ne voir que des répertoires “repositories”, “services”, ou autre “managers”.
+
+* To Read: <https://herbertograca.com/2017/11/16/explicit-architecture-01-ddd-hexagonal-onion-clean-cqrs-how-i-put-it-all-together/>
+
+![full](https://docs.google.com/drawings/d/e/2PACX-1vQ5ps72uaZcEJzwnJbPhzUfEeBbN6CJ04j7hl2i3K2HHatNcsoyG2tgX2vnrN5xxDKLp5Jm5bzzmZdv/pub?w=960&h=657)
+
+----
+
 ## TODO
 
 * Simplifier la paire Module/Definition --> Tout dans Definition
