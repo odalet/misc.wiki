@@ -24,6 +24,7 @@
       "dev@etl.md",
       "dev@lang.md",
       "dev@lang@compilation.md",
+      "dev@lang@func.md",
       "dev@lang@gcode.md",
       "dev@libs.md",
       "dev@mqtt.md",

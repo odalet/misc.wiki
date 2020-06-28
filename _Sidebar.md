@@ -17,6 +17,7 @@
   * [etl](./dev%40etl)
   * [lang](./dev%40lang)
     * [compilation](./dev%40lang%40compilation)
+    * [func](./dev%40lang%40func)
     * [g-code](./dev%40lang%40gcode)
   * [libs](./dev%40libs)
   * [mqtt](./dev%40mqtt)
