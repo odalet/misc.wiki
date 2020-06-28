@@ -12,6 +12,10 @@
 * [Web.config transformations - The definitive syntax guide](https://blog.elmah.io/web-config-transformations-the-definitive-syntax-guide/)
 * [Passing a binary file to a web service from a .NET app](http://davidgiard.com/2019/07/16/PassingABinaryFileToAWebServiceFromANETApp.aspx)
 
+### Testing
+
+* [WireMock.NET](https://github.com/WireMock-Net/WireMock.Net/wiki) and <https://github.com/WireMock-Net/WireMock.Net/wiki>
+
 ## Uno Platform
 
 * [Windows Calculator in browser - Wasm](https://calculator.platform.uno/)
@@ -33,6 +37,7 @@
 * [Sharing Data and Splitting Components in Blazor](https://visualstudiomagazine.com/articles/2020/01/23/sharing-blazor.aspx)
 * [Building a C# Interactive shell in a browser with Blazor (WebAssembly) and Roslyn](https://www.strathweb.com/2019/06/building-a-c-interactive-shell-in-a-browser-with-blazor-webassembly-and-roslyn/)
 * [Realtime Blazor Tic-Tac-Toe game - Bot vs Multiplayer using signalR](https://jeevasubburaj.com/2019/07/15/realtime-tic-tac-toe-blazor-game-with-bot-vs-multiplayer-using-signalr/)
+* [Announcing Blazm (Grid component)](http://www.engstromjimmy.se/2020-05-08-Blazm)
 
 ## gRpc
 

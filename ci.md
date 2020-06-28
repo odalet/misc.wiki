@@ -31,6 +31,8 @@
 
 ## Github Actions
 
+* Articles:
+  * [Publish VSCode extension using GitHub Actions](https://www.visualstudiogeeks.com/github/extensions/publish-vscode-extension-using-github-actions)
 * Series:
   * <https://abelsquidhead.com/index.php/2019/08/30/github-actions-2-0-is-here/>
   * <https://abelsquidhead.com/index.php/2019/09/02/github-actions-2-0-lets-do-something-a-little-more-involved/>; comment from this post:
@@ -56,6 +58,9 @@
 
 ## Azure DevOps
 
+* Articles
+  * [Azure DevOps Pipelines – Multi-Stage Pipelines and YAML for Continuous Delivery](https://devblogs.microsoft.com/premier-developer/azure-devops-pipelines-multi-stage-pipelines-and-yaml-for-continuous-delivery/)
+  * [Exploring Azure DevOps APIs](https://abhijitjana.net/2020/04/11/exploring-azure-devops-apis/)
 * Everything as Code with Azure DevOps Pipelines
   * Part #1: <https://jeremylindsayni.wordpress.com/2019/06/10/everything-as-code-with-azure-devops-pipelines-c-arm-and-yaml-part-1/>
   * Part #2: <https://jeremylindsayni.wordpress.com/2019/06/10/everything-as-code-with-azure-devops-pipelines-c-arm-and-yaml-part-2-multi-stage-builds-in-yaml/>
