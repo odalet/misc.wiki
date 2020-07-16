@@ -1,5 +1,12 @@
 # Multi-repos management
 
+## GitHub 'Profile' Repository Resources
+
+* <https://dev.to/m0nica/how-to-create-a-github-profile-readme-1paj?signin=true>
+* <https://github.com/coderjojo/creative-profile-readme>
+* <https://github.com/anuraghazra/github-readme-stats>
+* <https://github.com/MikeCodesDotNET/ColoredBadges>
+
 ## Tags and Semantic Versioning
 
 * SemVer v2.0: <https://semver.org/spec/v2.0.0.html>
