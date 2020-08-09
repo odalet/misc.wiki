@@ -1,5 +1,11 @@
 # Modular Architecture & Micro-Services
 
+## General
+
+* Fowler's [Patterns of Distributed Systems](https://martinfowler.com/articles/patterns-of-distributed-systems/index.html)
+  * [Unsynchronized Clocks and Ordering Events](https://martinfowler.com/articles/patterns-of-distributed-systems/index.html#UnsynchronizedClocksAndOrderingEvents)
+  * [Generation Clock](https://martinfowler.com/articles/patterns-of-distributed-systems/generation.html)
+
 ## Onion/Clean/Hexa Architecture
 
 * [Common Web Application Architectures](https://docs.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/common-web-application-architectures)
@@ -79,6 +85,12 @@ _Ports and adapters_
 * Limiting concurrent threads: <http://markheath.net/post/constraining-concurrent-threads-csharp>
 
 ## Micro-services
+
+### Misc
+
+* Powershell Micro-service with Docker: <https://dfinke.github.io/powershell,%20docker,%20pode/2020/08/01/PowerShell-Microservice-Hello-World.html> / See also:
+  * <https://github.com/dfinke/PowerShellMicroservice/blob/master/dockerPipeline.build.ps1>
+  * <https://github.com/Badgerati/Pode>
 
 ### Patterns
 
@@ -174,3 +186,7 @@ _Ports and adapters_
 * Akka Artery (Experimental, UDP): <https://doc.akka.io/docs/akka/2.4/scala/remoting-artery.html>
   * Based on Aeron (UDP *cast Java lib with Java/C++/.NET clients) : <https://github.com/real-logic/Aeron>
 * <https://github.com/AsynkronIT/protoactor-go/issues/35>
+
+### Plugins
+
+* [Introducing Plugin Framework 1.0.0 – Plugins for .NET apps including Blazor and ASP.NET Core with built-in support for Nuget](https://mikaelkoskinen.net/post/plugin-framework-dotnet-core-blazor-nuget-roslyn)

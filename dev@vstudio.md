@@ -13,6 +13,7 @@
 * Tutorial Series: <https://michaelscodingspot.com/visual-studio-2017-extension-development-tutorial-part-1/>
   * Github: <https://github.com/michaelscodingspot/CodyDocs>
 * Using Nuget packages: <https://devblogs.microsoft.com/visualstudio/simplify-extension-development-with-packagereference-and-the-vssdk-meta-package/>
+* <https://brianlagunas.com/adding-solution-folders-and-moving-projects-with-a-custom-iwizard/>
 
 ### Language & Editor Extensions
 

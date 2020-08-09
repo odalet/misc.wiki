@@ -10,6 +10,10 @@
 
 ## Code Generation
 
+### Generating Reference Assemblies
+
+* <https://blog.jetbrains.com/dotnet/2020/08/05/generate-reference-assemblies-with-refasmer/>
+
 ### Roslyn-based
 
 * <https://gunnarpeipman.com/using-roslyn-to-build-object-to-object-mapper/>
@@ -22,6 +26,7 @@
 * [Unmanaged Thread Utils](https://github.com/ptupitsyn/UnmanagedThreadUtils)
 * [C# : TASK PARALLEL LIBRARY (TPL) WITH ASYNC AWAIT AND TASKCOMPLETIONSOURCE FOR ASYNC I/O OPERATIONS](http://www.techblogcity.com/2019/06/05/task-parallel-library-with-async-await-and-taskcompletionsource/)
 * [An introduction to System.Threading.Channels](https://www.stevejgordon.co.uk/an-introduction-to-system-threading-channels)
+* [Enforcing asynchronous code good practices using a Roslyn analyzer](https://www.meziantou.net/enforcing-asynchronous-code-good-practices-using-a-roslyn-analyzer.htm)
 
 ## Performance, .NET internals
 

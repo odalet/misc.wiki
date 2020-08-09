@@ -22,6 +22,9 @@
 * `System.IO.Pipelines`: <https://blogs.msdn.microsoft.com/dotnet/2018/07/09/system-io-pipelines-high-performance-io-in-net/>
 * [.NET Core and systemd](https://devblogs.microsoft.com/dotnet/net-core-and-systemd/)
 * [Building Microservices On .NET Core – Part 6 Real time server client communication with SignalR and RabbitMQ](https://altkomsoftware.pl/en/blog/building-microservices-6/)
+* [How do I find which directory my .NET Core console application was started in or is running from?](https://www.hanselman.com/blog/HowDoIFindWhichDirectoryMyNETCoreConsoleApplicationWasStartedInOrIsRunningFrom.aspx)
+* [Example of a simple .NET Core Console App](https://github.com/shawnwildermuth/pinger/blob/master/src/Options.cs)
+  * And the accompanying article: <http://wildermuth.com/2020/08/02/NET-Core-Console-Apps---A-Better-Way>
 
 ### Single file deployments
 

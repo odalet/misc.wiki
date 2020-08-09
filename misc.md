@@ -12,7 +12,11 @@
 
 ## UX
 
-* [The Fluent Design System for Windows app creators](https://docs.microsoft.com/en-us/windows/apps/fluent-design-system)
+### Microsoft FAST
+
+* [Accessible Adaptive Design Systems with Microsoft's New FAST Framework](https://www.infoq.com/news/2020/08/microsoft-fast-design-system/)
+  * <https://www.fast.design/>
+  * [The Fluent Design System for Windows app creators](https://docs.microsoft.com/en-us/windows/apps/fluent-design-system)
 
 * [Rounded controls in Windows](https://mspoweruser.com/microsoft-program-manager-asks-developers-to-implement-rounded-corners-in-ui-controls/)
   * <https://github.com/microsoft/microsoft-ui-xaml/issues/524>
@@ -173,9 +177,17 @@ Réussi(s) : Fake
 
 **Tested from `C:\Users\odalet\Documents\Visual Studio 2017\Projects\ConsoleApp4\packages\JetBrains.dotMemoryUnit.3.0.20171219.105559\lib\tools`**
 
+## Search engines
+
+* Lucene.NET
+* [LunrCore, a lightweight search library for .NET](https://weblogs.asp.net/bleroy/lunrcore?WT.mc_id=DX_MVP4025064)
+
 ## Misc
 
 * Single-file C libraries: [https://github.com/nothings/stb](https://github.com/nothings/stb)
 * **VS Build Tools: [https://alastaircrabtree.com/keeping-visual-studio-2017-build-tools-up-to-date/](https://alastaircrabtree.com/keeping-visual-studio-2017-build-tools-up-to-date/)**
 * VSCode Extensions: [https://www.red-gate.com/simple-talk/dotnet/net-development/writing-vs-code-extensions-typescript](https://www.red-gate.com/simple-talk/dotnet/net-development/writing-vs-code-extensions-typescript)
 * JS Charting Libs: [https://blog.logrocket.com/comparing-the-most-popular-javascript-charting-libraries-f76fbe59ffd0](https://blog.logrocket.com/comparing-the-most-popular-javascript-charting-libraries-f76fbe59ffd0)
+* [Reading DOOM WAD Files](https://www.cyotek.com/blog/reading-doom-wad-files)
+* [free-programming-books](https://ebookfoundation.github.io/free-programming-books/)
+

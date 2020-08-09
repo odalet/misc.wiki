@@ -1,5 +1,10 @@
 # Continuous Integration
 
+## Nuget
+
+* [Fixing a really common misunderstanding about nuget.exe](https://www.mrlacey.com/2020/08/fixing-really-common-misunderstanding.html)
+  * See also: <https://github.com/mrlacey/WindowsTestHelpers/blob/main/src/packandsignnupkg.targets>
+
 ## Cake
 
 * How to build with Cake on Linux using Cake.CoreCLR or the Cake global tool: <https://andrewlock.net/how-to-build-with-cake-on-linux-using-cake-coreclr-or-the-cake-global-tool/>
@@ -90,6 +95,9 @@
   * Yaml templates: <https://docs.microsoft.com/en-us/azure/devops/pipelines/yaml-schema?view=azure-devops&tabs=schema%2Cparameter-schema#step-templates>
 * Articles:
   * [Caching and faster artifacts in Azure Pipelines](https://devblogs.microsoft.com/devops/caching-and-faster-artifacts-in-azure-pipelines/)
+* Admin
+  * [Measuring Concurrent Jobs Over Time](https://www.andrewkanieski.com/post/azure-devops-concurrent-jobs-report/)
+
 ----
 
 * <http://www.frankysnotes.com/2020/03/how-to-know-how-much-your-application.html>
