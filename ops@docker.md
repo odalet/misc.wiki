@@ -20,7 +20,8 @@
 * <https://itnext.io/dockerizing-net-core-app-a-case-study-on-the-allready-app-4d4a3b01a12a>
 * VSCode
   * Visual Studio Code Remote - Containers: <https://www.youtube.com/watch?v=TVcoGLL6Smo>
-  * <https://code.visualstudio.com/docs/remote/containers> 
+  * <https://code.visualstudio.com/docs/remote/containers>
+* [Devcontainers AKA performance in a secure sandbox](https://blog.johnnyreilly.com/2020/08/devcontainers-aka-performance-in-secure.html)
 
 ## Docker Tooling
 

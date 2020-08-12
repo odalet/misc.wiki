@@ -4,6 +4,12 @@
 
 * How I Built a Google Docs Imitation: <https://rajrkane.com/2018/08/06/how-i-built-a-google-docs-imitation/> (node.js, React, Mongo)
 
+## Patterns
+
+### MVU
+
+* [Implementing Model View Update Pattern in Typescript](https://www.codeproject.com/Articles/5274726/Implementing-Model-View-Update-Pattern-in-Typescri)
+
 ## ASP.NET Core
 
 * [ASP.NET Core Security, Part 1](https://visualstudiomagazine.com/articles/2019/04/01/aspnet-core-security.aspx)
