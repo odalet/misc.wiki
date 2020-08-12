@@ -15,10 +15,6 @@
 
 * <https://ericlippert.com/2018/10/31/anti-unification-part-2/> (then go back back back...)
 
-## Bosque
-
-* <https://github.com/Microsoft/BosqueLanguage>
-
 ## Mikhail Barash
 
 <https://medium.com/@mikhail.barash.mikbar>
@@ -34,3 +30,64 @@
   * MPS <https://www.jetbrains.com/mps/>
     * <http://mbeddr.com/index.html>
     * <https://www.jetbrains.com/youtrack/specials/youtrack.html>
+
+## Lesser-known languages worth looking at
+
+### Microsoft Researh
+
+* [Bosque](https://github.com/Microsoft/BosqueLanguage)
+* [Koka](https://www.microsoft.com/en-us/research/project/koka/)
+  * <https://github.com/koka-lang/koka>
+  * <https://www.rise4fun.com/koka/tutorial>
+  * See also [Eff](http://math.andrej.com/wp-content/uploads/2012/03/eff.pdf) (Non-MS)
+
+### [Crystal](https://crystal-lang.org/)
+
+* Ruby-like, statically type checked, built-in type inference
+* C-bindings
+* Null representation: union between the type and nil
+
+Example:
+
+```ruby
+if rand(2) > 0
+  my_string = "hello world"
+end
+
+puts my_string.upcase
+```
+
+gives:
+
+```
+$ crystal hello_world.cr
+Error in hello_world.cr:5: undefined method 'upcase' for Nil (compile-time type is (String | Nil))
+
+puts my_string.upcase
+```
+
+### [Nim](https://nim-lang.org/)
+
+* Python-like
+* Inspiration from Ada and modula
+* Modern type system with local type inference, tuples, generics and sum types.
+* Nim's memory management is deterministic and customizable with destructors and move semantics, inspired by C++ and Rust.
+
+```nim
+import strformat
+
+type
+  Person = object
+    name: string
+    age: Natural # Ensures the age is positive
+
+let people = [
+  Person(name: "John", age: 45),
+  Person(name: "Kate", age: 30)
+]
+
+for person in people:
+  # Type-safe string interpolation,
+  # evaluated at compile time.
+  echo(fmt"{person.name} is {person.age} years old")
+```

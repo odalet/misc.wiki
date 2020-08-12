@@ -1,5 +1,9 @@
 # Ops - VM
 
+## Misc / Fun
+
+* [Run MacOS 8 or Windows 95 in an Electron app](https://www.clubic.com/pro/entreprises/apple/actualite-7809-sr-naim-windows-95-et-macos-8-sont-maintenant-telechargeables-en-tant-qu-applications-sur-vos-ordinateurs.html)
+
 ## Grafana / Influxdb deployment (Ansible + Docker)
 
 * Grafana, InfluxDB and Telegraf deployment automation with Ansible: <https://github.com/paralect/deploy-grafana>
