@@ -1,4 +1,4 @@
-# misc
+# Misc
 
 ## Fractals
 
@@ -38,7 +38,7 @@
 
 ![ui](https://cdn.dribbble.com/users/32512/screenshots/6776366/interface_flight_by_gleb3.png)
 
-## data url scheme
+## Data URL Scheme
 
 * <data:text/plain;charset=UTF-8;page=21,the%20data:1234,5678>
 
@@ -50,7 +50,7 @@
 
 * [Bring Anomaly Detector on-premises with containers support](https://channel9.msdn.com/Shows/AI-Show/Bring-Anomaly-Detector-on-premise-with-containers-support)
 
-## scoop
+## Scoop
 
 * <https://scoop.sh/>
 
@@ -62,6 +62,10 @@
 ## License Sites
 
 * LVLGO: <https://www.lvlgo.com/> (ex: <https://www.lvlgo.com/microsoft-office-2016-home-and-student-cd-key.html>)
+
+## .NET on top of Java
+
+* <https://github.com/spaceflint7/bluebonnet>
 
 ## Service Wrappers & multi-process
 

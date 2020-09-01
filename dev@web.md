@@ -27,6 +27,7 @@
 * [Windows Calculator in browser - Wasm](https://calculator.platform.uno/)
 * [Getting Started](https://platform.uno/docs/articles/getting-started-tutorial-1.html)
 * [Introducing UADO — An Uno Platform App Showcase](https://medium.com/@unoplatform/introducing-uado-an-uno-platform-app-showcase-5c86d281bf5a)
+* [Using WebAssembly Modules in C#](https://platform.uno/blog/using-webassembly-modules-in-c/)
 
 ## Blazor
 
