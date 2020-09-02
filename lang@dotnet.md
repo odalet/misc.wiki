@@ -1,5 +1,14 @@
 # .NET Tools, Tips n' Tricks
 
+## .NET 5
+
+* [Improvements in native code interop in .NET 5.0](https://devblogs.microsoft.com/dotnet/improvements-in-native-code-interop-in-net-5-0/)
+  * <https://github.com/dotnet/runtime/issues/40484>
+  * C++ Interop
+    * <https://github.com/microsoft/clangsharp> -> <https://github.com/microsoft/ClangSharp/tree/master/sources/ClangSharpPInvokeGenerator>
+    * <https://github.com/mono/CppSharp>
+    * <http://www.swig.org/>
+
 ## UI Frameworks
 
 * [Avalonia](https://avaloniaui.net/)

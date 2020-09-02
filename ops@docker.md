@@ -66,6 +66,9 @@
 * [Collecting .NET Core Linux Container CPU Traces from a Sidecar Container](https://devblogs.microsoft.com/dotnet/collecting-net-core-linux-container-cpu-traces-from-a-sidecar-container/)
 * [Building .NET Core container images using S2I](https://developers.redhat.com/blog/2018/12/13/building-net-core-container-images-using-s2i/)
 * [Reduce application image build times with .NET Core incremental builds](https://developers.redhat.com/blog/2019/04/08/reduce-application-image-build-times-with-net-core-incremental-builds/)
+* Logging
+  * NLog + Graylog + Docker: <https://sachabarbs.wordpress.com/2020/08/24/setting-up-graylog-for-use-with-nlog/>
+
 
 ## Misc
 

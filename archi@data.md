@@ -1,7 +1,9 @@
 # Data Architecture
 
-## Time Series, events, logging...
+## Time Series, events, logging
 
+* Docker-based
+  * NLog + Graylog + Docker: <https://sachabarbs.wordpress.com/2020/08/24/setting-up-graylog-for-use-with-nlog/>
 * Influxdata - **TICK** Stack: <https://www.influxdata.com/time-series-platform/>
   * Telegraf
     * RabbitMQ Input Plugin: <https://github.com/influxdata/telegraf/tree/master/plugins/inputs/rabbitmq>
