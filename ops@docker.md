@@ -68,7 +68,9 @@
 * [Reduce application image build times with .NET Core incremental builds](https://developers.redhat.com/blog/2019/04/08/reduce-application-image-build-times-with-net-core-incremental-builds/)
 * Logging
   * NLog + Graylog + Docker: <https://sachabarbs.wordpress.com/2020/08/24/setting-up-graylog-for-use-with-nlog/>
-
+* Azure
+  * [Azure Container Instances - Docker integration now in Docker Desktop stable release](https://azure.microsoft.com/en-us/blog/azure-container-instances-docker-integration-now-in-docker-desktop-stable-release/)
+  * [Docker for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker)
 
 ## Misc
 
