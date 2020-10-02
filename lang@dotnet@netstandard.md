@@ -19,7 +19,9 @@
   * Hack: <https://www.codeproject.com/Articles/5163923/Use-Windows-Forms-Designer-on-NET-Core-3-0-Preview>
   * Extension (Preview): <https://aka.ms/winforms-designer>
 * Porting desktop apps to .NET Core: <https://devblogs.microsoft.com/dotnet/porting-desktop-apps-to-net-core/>
-* `System.IO.Pipelines`: <https://blogs.msdn.microsoft.com/dotnet/2018/07/09/system-io-pipelines-high-performance-io-in-net/>
+* `System.IO.Pipelines`:
+  * <https://blogs.msdn.microsoft.com/dotnet/2018/07/09/system-io-pipelines-high-performance-io-in-net/>
+  * <https://itnext.io/use-system-io-pipelines-and-system-threading-channels-apis-to-boost-performance-832d7ab7c719>
 * [.NET Core and systemd](https://devblogs.microsoft.com/dotnet/net-core-and-systemd/)
 * [Building Microservices On .NET Core – Part 6 Real time server client communication with SignalR and RabbitMQ](https://altkomsoftware.pl/en/blog/building-microservices-6/)
 * [How do I find which directory my .NET Core console application was started in or is running from?](https://www.hanselman.com/blog/HowDoIFindWhichDirectoryMyNETCoreConsoleApplicationWasStartedInOrIsRunningFrom.aspx)
@@ -30,7 +32,7 @@
 
 * <https://www.hanselman.com/blog/MakingATinyNETCore30EntirelySelfcontainedSingleExecutable.aspx>
 
-### Multi-targetting
+### Multi-targeting
 
 * <https://www.cafe-encounter.net/p2312/multi-targetting-net-framework-and-net-core-in-a-single-project>
 
