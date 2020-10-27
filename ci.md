@@ -5,6 +5,15 @@
 * [Fixing a really common misunderstanding about nuget.exe](https://www.mrlacey.com/2020/08/fixing-really-common-misunderstanding.html)
   * See also: <https://github.com/mrlacey/WindowsTestHelpers/blob/main/src/packandsignnupkg.targets>
 
+## Dependabot
+
+Now fully integrated to GitHub, for Azure DevOps, not quite here yet...
+
+* <https://github.com/dependabot/dependabot-core/pull/1211>
+* <https://medium.com/@acraven/updating-dependencies-in-azure-devops-repos-773cbbb6029d>
+  * <https://github.com/acraven/azure-dependabot>
+* <https://david.gardiner.net.au/2020/07/dependabot.html>
+
 ## Cake
 
 * How to build with Cake on Linux using Cake.CoreCLR or the Cake global tool: <https://andrewlock.net/how-to-build-with-cake-on-linux-using-cake-coreclr-or-the-cake-global-tool/>

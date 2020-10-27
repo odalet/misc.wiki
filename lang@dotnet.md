@@ -34,8 +34,11 @@
 * [A better ThreadLocal&lt;T&gt;](https://ayende.com/blog/189793-A/the-design-and-implementation-of-a-better-threadlocal-t)
 * [Unmanaged Thread Utils](https://github.com/ptupitsyn/UnmanagedThreadUtils)
 * [C# : TASK PARALLEL LIBRARY (TPL) WITH ASYNC AWAIT AND TASKCOMPLETIONSOURCE FOR ASYNC I/O OPERATIONS](http://www.techblogcity.com/2019/06/05/task-parallel-library-with-async-await-and-taskcompletionsource/)
-* [An introduction to System.Threading.Channels](https://www.stevejgordon.co.uk/an-introduction-to-system-threading-channels)
 * [Enforcing asynchronous code good practices using a Roslyn analyzer](https://www.meziantou.net/enforcing-asynchronous-code-good-practices-using-a-roslyn-analyzer.htm)
+* [Asyncify a method and event response](https://inthehand.com/2020/10/05/asyncify-method-event/)
+* `System.Threading.Channels`: _At a high-level, it provides a modern, optimised asynchronous API for in-process publisher/subscriber patterns._
+  * Steve Gordon's [An introduction to System.Threading.Channels](https://www.stevejgordon.co.uk/an-introduction-to-system-threading-channels)
+  * Stephen Toub's [An Introduction to System.Threading.Channels](https://devblogs.microsoft.com/dotnet/an-introduction-to-system-threading-channels/)
 
 ## Performance, .NET internals
 
