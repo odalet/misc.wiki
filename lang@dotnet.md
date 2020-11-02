@@ -9,6 +9,11 @@
     * <https://github.com/mono/CppSharp>
     * <http://www.swig.org/>
 
+## SDK Style & .NET CLI
+
+* [Adding AssemblyMetadataAttribute using new SDK project, with MSBuild](https://stu.dev/adding-assemblymetadataattribute-using-new-sdk-project-with-msbuild/)
+* [Creating Custom .NET Project Types with .NET CLI Project Templates](https://weblog.west-wind.com/posts/2020/Oct/05/Creating-a-dotnet-new-Project-Template)
+
 ## UI Frameworks
 
 * [Avalonia](https://avaloniaui.net/)

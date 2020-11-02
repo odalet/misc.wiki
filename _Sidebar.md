@@ -36,6 +36,7 @@
   * [web](./dev%40web)
 * [Visual Studio](./dev%40vstudio)
 * ops
+  * [azure](./ops%40azure)
   * [windows](./ops%40windows)
   * [linux](./ops%40linux)
   * [wsl](./ops%40wsl)
