@@ -16,6 +16,7 @@
   * [Use .NET Core task (DevOps)](https://docs.microsoft.com/en-us/azure/devops/pipelines/tasks/tool/dotnet-core-tool-installer?view=azure-devops)
   * [Sample Docker image](https://github.com/dotnet/dotnet-docker/blob/244804c9b8/samples/dotnetapp/README.md)
   * [Upgrading our .NET Core 3.1 project to .NET 5](https://samlearnsazure.blog/2020/10/02/upgrading-our-net-core-3-1-project-to-net-5/)
+  * **[.NET 5 Breaking Changes](https://blog.miguelbernard.com/net-5-the-breaking-changes-you-need-to-know-about/)**
 
 ### Multi-platform, SDK detection, and more
 
