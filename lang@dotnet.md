@@ -8,6 +8,14 @@
     * <https://github.com/microsoft/clangsharp> -> <https://github.com/microsoft/ClangSharp/tree/master/sources/ClangSharpPInvokeGenerator>
     * <https://github.com/mono/CppSharp>
     * <http://www.swig.org/>
+* [Breaking Change: .NET Docker Repo Name Change](https://github.com/dotnet/dotnet-docker/issues/2375)
+  * [.NET Runtime](https://hub.docker.com/_/microsoft-dotnet-runtime/)
+* [GitHub & Azure DevOps Microsoft-Hosted agents](https://github.com/actions/virtual-environments/issues/1891)
+  > Please consider using of actions/setup-net-core-sdk action for GitHub Actions or Use .NET Core task for Azure Pipelines to specify the needed .NET version.
+  * [Setup .NET Core SDK GitHub Action](https://github.com/marketplace/actions/setup-net-core-sdk)
+  * [Use .NET Core task (DevOps)](https://docs.microsoft.com/en-us/azure/devops/pipelines/tasks/tool/dotnet-core-tool-installer?view=azure-devops)
+  * [Sample Docker image](https://github.com/dotnet/dotnet-docker/blob/244804c9b8/samples/dotnetapp/README.md)
+  * [Upgrading our .NET Core 3.1 project to .NET 5](https://samlearnsazure.blog/2020/10/02/upgrading-our-net-core-3-1-project-to-net-5/)
 
 ## SDK Style & .NET CLI
 
