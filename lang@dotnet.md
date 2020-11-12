@@ -17,6 +17,10 @@
   * [Sample Docker image](https://github.com/dotnet/dotnet-docker/blob/244804c9b8/samples/dotnetapp/README.md)
   * [Upgrading our .NET Core 3.1 project to .NET 5](https://samlearnsazure.blog/2020/10/02/upgrading-our-net-core-3-1-project-to-net-5/)
 
+### Multi-platform, SDK detection, and more
+
+* [The Road to Cross-Platform Setup & Bootstrapping in .NET](https://ithrowexceptions.com/2020/07/01/road-to-cross-platform-setup-and-bootstrapping-in-dotnet.html)
+
 ## SDK Style & .NET CLI
 
 * [Adding AssemblyMetadataAttribute using new SDK project, with MSBuild](https://stu.dev/adding-assemblymetadataattribute-using-new-sdk-project-with-msbuild/)
