@@ -53,6 +53,7 @@
       "lang@dotnet@netstandard.md",
       "lang@dotnet@nuget.md",
       "lang@fun.md",
+	  "lang@js.md",
       "lang@python.md",
       "lang@rust.md",
       "lang@twincat.md",

@@ -27,6 +27,10 @@
 * [Adding AssemblyMetadataAttribute using new SDK project, with MSBuild](https://stu.dev/adding-assemblymetadataattribute-using-new-sdk-project-with-msbuild/)
 * [Creating Custom .NET Project Types with .NET CLI Project Templates](https://weblog.west-wind.com/posts/2020/Oct/05/Creating-a-dotnet-new-Project-Template)
 
+## Services
+
+* [dotnet new worker - Windows Services or Linux systemd services in .NET Core](https://www.hanselman.com/blog/dotnet-new-worker-windows-services-or-linux-systemd-services-in-net-core)
+
 ## UI Frameworks
 
 * [Avalonia](https://avaloniaui.net/)
@@ -34,10 +38,20 @@
   * <https://www.spvessel.com/>
   * <https://github.com/spvessel/spacevil>
 * [Ooui](https://github.com/praeclarum/Ooui)
+* [Comet](https://github.com/Clancey/Comet)
 * Uno
   * [Beyond Uno Platform “Getting Started” – Navigation, Platform Specific XAML and C#, MVVM, JavaScript interop and more](https://platform.uno/blog/beyond-uno-platform-getting-started-navigation-platform-specific-xaml-and-c-mvvm-javascript-interop-and-more/)
 
+### UI Tricks
+
+* [How to use CancellationToken With ICommand - A Solid Implementation of ICommand](https://medium.com/@csharpwriter/how-to-use-canellationtoken-with-icommand-a-solid-implementation-of-icommand-ea562a4d3281)
+
 ## Code Generation
+
+### IQueryable & Expressions
+
+* **[Look Behind the IQueryable Curtain](https://blog.jeremylikness.com/blog/look-behind-the-iqueryable-curtain/)**
+* [Dynamically Build LINQ Expressions](https://blog.jeremylikness.com/blog/dynamically-build-linq-expressions/)
 
 ### Generating Reference Assemblies
 

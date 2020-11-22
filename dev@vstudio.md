@@ -6,6 +6,9 @@
   * <https://marketplace.visualstudio.com/items?itemName=misaz.multiplesolutionexplorertools>
   * <https://www.davidyardy.com/blog/multiple-solution-explorer-tools–visual-studio-extension/>
 * VSX Blog: <http://www.visualstudioextensibility.com/>
+* WSL Debugging
+  * VSCode: <https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl>
+  * VS: <https://marketplace.visualstudio.com/items?itemName=ms-azuretools.Dot-Net-Core-Debugging-With-Wsl2>
 
 ## Extensibility
 

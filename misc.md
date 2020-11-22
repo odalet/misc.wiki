@@ -1,5 +1,9 @@
 # Misc
 
+## Emulation
+
+* [Emulating a PlayStation 1 (PSX) entirely with C# and .NET](https://www.hanselman.com/blog/emulating-a-playstation-1-psx-entirely-with-c-and-net)
+
 ## Fractals
 
 * [Play the Chaos Game to Understand WebAssembly Memory Management](https://blog.jeremylikness.com/blog/2019-04-22_play-the-chaos-game-to-understand-webassembly-memory-management/)

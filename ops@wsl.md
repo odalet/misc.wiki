@@ -8,6 +8,9 @@
 
 ## WSL
 
+* [Cool WSL tips and tricks you (or I) didn't know were possible](https://www.hanselman.com/blog/cool-wsl-windows-subsystem-for-linux-tips-and-tricks-you-or-i-didnt-know-were-possible)
+* [Keeping your WSL Linux instances up to date automatically within Windows 10](https://www.hanselman.com/blog/keeping-your-wsl-linux-instances-up-to-date-automatically-within-windows-10)
+
 ### Ubuntu meta-package for WSL
 
 * See <https://wiki.ubuntu.com/WSL>
@@ -166,6 +169,11 @@ $ wget http://download.qt.io/official_releases/qt/5.11/5.11.1/qt-opensource-linu
 * <https://askubuntu.com/questions/410244/a-command-to-list-all-users-and-how-to-add-delete-modify-users>
 * <https://stackoverflow.com/questions/44088855/connecting-to-the-windows-subsystem-for-linux-from-visual-studio-2017>
 * <https://www.hanselman.com/blog/WritingAndDebuggingLinuxCApplicationsFromVisualStudioUsingTheWindowsSubsystemForLinux.aspx>
+
+### Extensions
+
+* VSCode: <https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl>
+* VS: <https://marketplace.visualstudio.com/items?itemName=ms-azuretools.Dot-Net-Core-Debugging-With-Wsl2>
 
 ### CMake
 
