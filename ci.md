@@ -4,6 +4,7 @@
 
 * [Fixing a really common misunderstanding about nuget.exe](https://www.mrlacey.com/2020/08/fixing-really-common-misunderstanding.html)
   * See also: <https://github.com/mrlacey/WindowsTestHelpers/blob/main/src/packandsignnupkg.targets>
+* Using GitHub actions and .NET templates: <https://rehansaeed.com/the-fastest-nuget-package-ever-published-probably/>
 
 ## Dependabot
 
@@ -106,6 +107,8 @@ Now fully integrated to GitHub, for Azure DevOps, not quite here yet...
   * [Caching and faster artifacts in Azure Pipelines](https://devblogs.microsoft.com/devops/caching-and-faster-artifacts-in-azure-pipelines/)
 * Admin
   * [Measuring Concurrent Jobs Over Time](https://www.andrewkanieski.com/post/azure-devops-concurrent-jobs-report/)
+* Docker
+  * [How the .NET Team uses Azure Pipelines to produce Docker Images](https://devblogs.microsoft.com/dotnet/how-the-net-team-uses-azure-pipelines-to-produce-docker-images/)  
 
 ----
 

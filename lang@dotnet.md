@@ -8,11 +8,28 @@
     * <https://github.com/microsoft/clangsharp> -> <https://github.com/microsoft/ClangSharp/tree/master/sources/ClangSharpPInvokeGenerator>
     * <https://github.com/mono/CppSharp>
     * <http://www.swig.org/>
+* [Breaking Change: .NET Docker Repo Name Change](https://github.com/dotnet/dotnet-docker/issues/2375)
+  * [.NET Runtime](https://hub.docker.com/_/microsoft-dotnet-runtime/)
+* [GitHub & Azure DevOps Microsoft-Hosted agents](https://github.com/actions/virtual-environments/issues/1891)
+  > Please consider using of actions/setup-net-core-sdk action for GitHub Actions or Use .NET Core task for Azure Pipelines to specify the needed .NET version.
+  * [Setup .NET Core SDK GitHub Action](https://github.com/marketplace/actions/setup-net-core-sdk)
+  * [Use .NET Core task (DevOps)](https://docs.microsoft.com/en-us/azure/devops/pipelines/tasks/tool/dotnet-core-tool-installer?view=azure-devops)
+  * [Sample Docker image](https://github.com/dotnet/dotnet-docker/blob/244804c9b8/samples/dotnetapp/README.md)
+  * [Upgrading our .NET Core 3.1 project to .NET 5](https://samlearnsazure.blog/2020/10/02/upgrading-our-net-core-3-1-project-to-net-5/)
+  * **[.NET 5 Breaking Changes](https://blog.miguelbernard.com/net-5-the-breaking-changes-you-need-to-know-about/)**
+
+### Multi-platform, SDK detection, and more
+
+* [The Road to Cross-Platform Setup & Bootstrapping in .NET](https://ithrowexceptions.com/2020/07/01/road-to-cross-platform-setup-and-bootstrapping-in-dotnet.html)
 
 ## SDK Style & .NET CLI
 
 * [Adding AssemblyMetadataAttribute using new SDK project, with MSBuild](https://stu.dev/adding-assemblymetadataattribute-using-new-sdk-project-with-msbuild/)
 * [Creating Custom .NET Project Types with .NET CLI Project Templates](https://weblog.west-wind.com/posts/2020/Oct/05/Creating-a-dotnet-new-Project-Template)
+
+## Services
+
+* [dotnet new worker - Windows Services or Linux systemd services in .NET Core](https://www.hanselman.com/blog/dotnet-new-worker-windows-services-or-linux-systemd-services-in-net-core)
 
 ## UI Frameworks
 
@@ -21,10 +38,20 @@
   * <https://www.spvessel.com/>
   * <https://github.com/spvessel/spacevil>
 * [Ooui](https://github.com/praeclarum/Ooui)
+* [Comet](https://github.com/Clancey/Comet)
 * Uno
   * [Beyond Uno Platform “Getting Started” – Navigation, Platform Specific XAML and C#, MVVM, JavaScript interop and more](https://platform.uno/blog/beyond-uno-platform-getting-started-navigation-platform-specific-xaml-and-c-mvvm-javascript-interop-and-more/)
 
+### UI Tricks
+
+* [How to use CancellationToken With ICommand - A Solid Implementation of ICommand](https://medium.com/@csharpwriter/how-to-use-canellationtoken-with-icommand-a-solid-implementation-of-icommand-ea562a4d3281)
+
 ## Code Generation
+
+### IQueryable & Expressions
+
+* **[Look Behind the IQueryable Curtain](https://blog.jeremylikness.com/blog/look-behind-the-iqueryable-curtain/)**
+* [Dynamically Build LINQ Expressions](https://blog.jeremylikness.com/blog/dynamically-build-linq-expressions/)
 
 ### Generating Reference Assemblies
 
