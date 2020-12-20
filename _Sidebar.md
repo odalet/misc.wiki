@@ -23,6 +23,7 @@
     * [g-code](./dev%40lang%40gcode)
   * [libs](./dev%40libs)
   * [mqtt](./dev%40mqtt)
+  * [obfuscation](./dev%40obfuscation)
   * [os](./dev%40os)
     * [boot](./dev%40os%40boot)
     * [compilation](./dev%40os%40compilation)
