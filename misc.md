@@ -1,5 +1,11 @@
 # Misc
 
+## Drawing things, Winforms, WPF
+
+* [Cyotek blog](https://www.cyotek.com/blog/)
+  * [Ant Simulator](https://github.com/cyotek/LangtonsAntSimulator)
+* [C# Helper Blog](http://csharphelper.com/blog/)
+
 ## Emulation
 
 * [Emulating a PlayStation 1 (PSX) entirely with C# and .NET](https://www.hanselman.com/blog/emulating-a-playstation-1-psx-entirely-with-c-and-net)

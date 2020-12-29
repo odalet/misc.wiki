@@ -2,6 +2,10 @@
 
 ## Resources
 
+### Books
+
+* [Crafting Interpreters](https://craftinginterpreters.com/)
+
 ### Scholar
 
 #### Type Inference
@@ -60,6 +64,10 @@
 ### C++ based Lexer/Parser (VS Magazine)
 
 * <https://visualstudiomagazine.com/articles/2014/05/01/how-to-write-your-own-compiler-part-1.aspx>
+
+### JS
+
+* [JInt: Javascript Interpreter for .NET](https://github.com/sebastienros/jint)
 
 ## Misc Tricks
 
