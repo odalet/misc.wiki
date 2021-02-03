@@ -1,5 +1,20 @@
 # Continuous Integration
 
+## Gitlab
+
+### Resources
+
+* [CI/CD Examples](https://docs.gitlab.com/ee/ci/examples/)
+* Pipeline Examples
+  * [.NET Example](https://gitlab.com/gitlab-org/gitlab/-/blob/master/lib/gitlab/ci/templates/dotNET.gitlab-ci.yml)
+  * [.NET Core Example](https://gitlab.com/gitlab-org/gitlab/-/blob/master/lib/gitlab/ci/templates/dotNET-Core.yml)
+  * [All examples](https://gitlab.com/gitlab-examples)
+* Medium:
+  * [GitLab CI/CD with .Net Framework](https://medium.com/@gabriel.faraday.barros/gitlab-ci-cd-with-net-framework-39220808b18f)
+  * [Continuous Integration with .NET Core and Gitlab](https://medium.com/faun/continuous-integration-with-net-core-and-gitlab-5cd51161c072)
+
+See also: <https://www.one-tab.com/page/bkeYdZhaTESMtPXdbHIZvQ>
+
 ## Nuget
 
 * [Fixing a really common misunderstanding about nuget.exe](https://www.mrlacey.com/2020/08/fixing-really-common-misunderstanding.html)
