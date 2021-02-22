@@ -64,6 +64,6 @@
   * **<https://stackoverflow.com/questions/44901004/how-to-only-build-one-directory-in-a-jenkins-multi-branch-pipeline-job>**
   * Chaining... <https://stackoverflow.com/questions/49703118/how-do-i-chain-jenkins-pipelines-from-a-checked-out-git-repo>
 
-## Tutos
+## Tutorials
 
 * <https://dev.to/chrisachard/confused-by-git-here-s-a-git-crash-course-to-fix-that-4cmi>

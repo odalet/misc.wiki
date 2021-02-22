@@ -1,0 +1,128 @@
+{
+  "main": {
+    "id": "02e14503ab350ede",
+    "type": "split",
+    "children": [
+      {
+        "id": "e27386af6323c8db",
+        "type": "leaf",
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "dev@lang@compilation.md",
+            "mode": "source"
+          }
+        },
+        "group": "980d618c65a07748"
+      },
+      {
+        "id": "55eac59057f789a2",
+        "type": "leaf",
+        "active": true,
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "dev@lang@compilation.md",
+            "mode": "preview"
+          }
+        },
+        "group": "980d618c65a07748"
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "bbe8ad705e1d859c",
+    "type": "split",
+    "children": [
+      {
+        "id": "a8ef15f4c240eaa4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6362b076e4138902",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          },
+          {
+            "id": "a2db5936ef703484",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "41be99a31986d8c8",
+    "type": "split",
+    "children": [
+      {
+        "id": "a84bcaaa508cd6f5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9b6357a18330b246",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "dev@lang@compilation.md"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "21003d1cdb23555e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "650a535dabbdfb84",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "dev@lang@compilation.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "lastOpenFiles": [
+    "dev@lang@compilation.md",
+    "dev@os@emulation.md",
+    "misc.md",
+    "dev@libs.md",
+    "dev@mqtt.md",
+    "dev@logging.md",
+    "dev@lang@gcode.md",
+    "ci@git.md",
+    "ci.md",
+    "lang@rust.md"
+  ]
+}
