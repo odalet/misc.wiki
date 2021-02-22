@@ -6,10 +6,11 @@
       {
         "id": "e27386af6323c8db",
         "type": "leaf",
+        "active": true,
         "state": {
           "type": "markdown",
           "state": {
-            "file": "dev@lang@compilation.md",
+            "file": "dev@lang.md",
             "mode": "source"
           }
         },
@@ -18,11 +19,10 @@
       {
         "id": "55eac59057f789a2",
         "type": "leaf",
-        "active": true,
         "state": {
           "type": "markdown",
           "state": {
-            "file": "dev@lang@compilation.md",
+            "file": "dev@lang.md",
             "mode": "preview"
           }
         },
@@ -82,7 +82,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "dev@lang@compilation.md"
+                "file": "dev@lang.md"
               }
             }
           }
@@ -98,7 +98,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "dev@lang@compilation.md",
+                "file": "dev@lang.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -114,6 +114,7 @@
     "width": 300
   },
   "lastOpenFiles": [
+    "dev@lang.md",
     "dev@lang@compilation.md",
     "dev@os@emulation.md",
     "misc.md",
@@ -122,7 +123,6 @@
     "dev@logging.md",
     "dev@lang@gcode.md",
     "ci@git.md",
-    "ci.md",
-    "lang@rust.md"
+    "ci.md"
   ]
 }
