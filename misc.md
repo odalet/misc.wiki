@@ -1,5 +1,18 @@
 # Misc
 
+## Music
+
+* Nyan Cat Music: <https://newscrewdriver.com/2018/11/06/hackaday-badge-nyan-cat-playing-the-music-and-animation/>
+* Making sound in C#
+  * <https://stackoverflow.com/questions/14042630/how-to-generate-sounds-according-to-frequency>
+  * <https://social.msdn.microsoft.com/Forums/vstudio/en-US/08d52d56-91cc-40d6-ab44-5be868cd0cf9/sound-synthesis-with-c?forum=netfxbcl>
+  * <https://channel9.msdn.com/coding4fun/articles/Generating-Sound-Waves-with-C-Wave-Oscillators>
+  * `Console.Beep()`: 
+  ```csharp
+  // Beep at 5000 Hz for 1 second
+  Console.Beep(5000, 1000);
+  ```
+ 
 ## Drawing things, Winforms, WPF
 
 * [Cyotek blog](https://www.cyotek.com/blog/)

@@ -10,7 +10,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "dev@lang.md",
+            "file": "misc.md",
             "mode": "source"
           }
         },
@@ -22,7 +22,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "dev@lang.md",
+            "file": "misc.md",
             "mode": "preview"
           }
         },
@@ -82,7 +82,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "dev@lang.md"
+                "file": "misc.md"
               }
             }
           }
@@ -98,7 +98,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "dev@lang.md",
+                "file": "misc.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -114,10 +114,10 @@
     "width": 300
   },
   "lastOpenFiles": [
+    "misc.md",
     "dev@lang.md",
     "dev@lang@compilation.md",
     "dev@os@emulation.md",
-    "misc.md",
     "dev@libs.md",
     "dev@mqtt.md",
     "dev@logging.md",
