@@ -2,11 +2,21 @@
 
 ## Resources
 
+### Blogs
+
+* Joe Duffy's blog:
+  * Midori: <http://joeduffyblog.com/2015/11/03/blogging-about-midori/>
+
+* Paranoid Coding
+  * [Exploring borrowed annotations in C#](https://blog.paranoidcoding.com/2019/12/02/borrowing.html)
+
 ### Books
 
 * [Crafting Interpreters](https://craftinginterpreters.com/)
 
 ### Scholar
+
+* [Increasing the scope and resolution of Interprocedural Static Single Assignment](https://llvm.org/pubs/2009-08-SAS-IPSSA.pdf)
 
 #### Type Inference
 
@@ -73,7 +83,23 @@
 
 * **TextReader** to **IEnumerable**: <http://blog.einbu.no/2009/03/parsing-textfiles-with-linq/>
 
+## Cross-compilation
+
+* toolchains: [https://toolchains.bootlin.com/](https://toolchains.bootlin.com/)
+
 ## Backend
+
+### SSA
+
+* <https://en.wikipedia.org/wiki/Static_single_assignment_form>
+* [Understanding static single assignment forms](https://blog.yossarian.net/2020/10/23/Understanding-static-single-assignment-forms)
+* [Methods to implement a register-based IR in static single assignment form](https://stackoverflow.com/questions/8657557/methods-to-implement-a-register-based-ir-in-static-single-assignment-form)
+* [SSA in Scheme](https://www.cs.umd.edu/class/fall2017/cmsc430/slides/SSA.pdf)
+* [Translating Out of Static Single Assignment Form](https://graal.ens-lyon.fr/~pkchouha/presentation/ssa/ssaf.pdf)
+
+### LLVM
+
+* [Mapping High Level Constructs to LLVM IR](https://mapping-high-level-constructs-to-llvm-ir.readthedocs.io/en/latest/README.html)
 
 ### IL
 

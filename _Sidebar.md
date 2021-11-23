@@ -8,6 +8,7 @@
 * [ci](./ci)
   * [git](./ci%40git)
   * [vagrant](./ci%40vagrant)
+* [dataviz](./dataviz)
 * data
   * [OPC-UA](./data%40opcua.md)
 * dev

@@ -17,6 +17,7 @@
       "ci.md",
       "ci@git.md",
       "ci@vagrant.md",  
+      "dataviz.md",
       "data@opcua.md",    
       "dev@api@doc.md",    
       "dev@db.md",
