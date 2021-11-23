@@ -4,29 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "e27386af6323c8db",
+        "id": "55eac59057f789a2",
         "type": "leaf",
         "active": true,
         "state": {
           "type": "markdown",
           "state": {
             "file": "misc.md",
-            "mode": "source"
-          }
-        },
-        "group": "980d618c65a07748"
-      },
-      {
-        "id": "55eac59057f789a2",
-        "type": "leaf",
-        "state": {
-          "type": "markdown",
-          "state": {
-            "file": "misc.md",
             "mode": "preview"
           }
-        },
-        "group": "980d618c65a07748"
+        }
       }
     ],
     "direction": "vertical"
