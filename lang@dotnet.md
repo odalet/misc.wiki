@@ -6,7 +6,8 @@
   * <https://github.com/dotnet/runtime/issues/40484>
   * C++ Interop
     * <https://github.com/microsoft/clangsharp> -> <https://github.com/microsoft/ClangSharp/tree/master/sources/ClangSharpPInvokeGenerator>
-    * <https://github.com/mono/CppSharp>
+    * **<https://github.com/mono/CppSharp>**
+      * Used by QtSharp, MonoGame, LLDBSharp, Xamarin... 
     * <http://www.swig.org/>
 * [Breaking Change: .NET Docker Repo Name Change](https://github.com/dotnet/dotnet-docker/issues/2375)
   * [.NET Runtime](https://hub.docker.com/_/microsoft-dotnet-runtime/)
@@ -41,6 +42,25 @@
 * [Comet](https://github.com/Clancey/Comet)
 * Uno
   * [Beyond Uno Platform “Getting Started” – Navigation, Platform Specific XAML and C#, MVVM, JavaScript interop and more](https://platform.uno/blog/beyond-uno-platform-getting-started-navigation-platform-specific-xaml-and-c-mvvm-javascript-interop-and-more/)
+* Cross-platform toolkits: <https://grbd.github.io/posts/2016/01/28/gtksharp-part-1-cross-platform-toolkits/>
+
+### QT Sharp
+
+* <https://www.mono-project.com/community/google-summer-of-code/reports/2017/cppsharp-dimitar-dobrev/>
+
+### GtkSharp
+
+* Old Gtk2 wrapper:
+  * <https://github.com/mono/gtk-sharp>
+  * <https://www.mono-project.com/docs/gui/gtksharp/>
+* New Gtk3 wrapper:
+  * <https://github.com/GtkSharp/GtkSharp>
+  * Gtk 4 support: <https://github.com/GtkSharp/GtkSharp/issues/166>
+* Example apps:
+  * Banshee: <https://gitlab.gnome.org/Archive/banshee>
+  * Smuxi: <https://github.com/meebey/smuxi>
+  * Monodevelop: <https://github.com/mono/monodevelop>
+  * Tomboy: <https://github.com/tomboy-notes/tomboy>
 
 ### UI Tricks
 
