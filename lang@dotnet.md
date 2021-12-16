@@ -42,6 +42,10 @@
 * Uno
   * [Beyond Uno Platform “Getting Started” – Navigation, Platform Specific XAML and C#, MVVM, JavaScript interop and more](https://platform.uno/blog/beyond-uno-platform-getting-started-navigation-platform-specific-xaml-and-c-mvvm-javascript-interop-and-more/)
 
+### Avalonia
+
+> See [here](dev%40gui%40avalonia)
+
 ### UI Tricks
 
 * [How to use CancellationToken With ICommand - A Solid Implementation of ICommand](https://medium.com/@csharpwriter/how-to-use-canellationtoken-with-icommand-a-solid-implementation-of-icommand-ea562a4d3281)
