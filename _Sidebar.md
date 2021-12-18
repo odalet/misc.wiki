@@ -19,6 +19,8 @@
   * [electron](./dev%40electron)
   * [elk](./dev%40elk)
   * [etl](./dev%40etl)
+  * gui
+    * [avalonia](./dev%40gui%40avalonia)
   * [lang](./dev%40lang)
     * [compilation](./dev%40lang%40compilation)
     * [func](./dev%40lang%40func)
