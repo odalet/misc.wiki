@@ -2,8 +2,14 @@
 
 ## VS Extension
 
-* Found a recent build here: <https://dev.azure.com/AvaloniaUI/AvaloniaUI/_build/results?buildId=17236&view=artifacts&pathAsName=false&type=publishedArtifacts>
-* Seems it won't be long before it's officially published: <https://github.com/AvaloniaUI/AvaloniaVS/pull/229>
+* For VS2022: <https://marketplace.visualstudio.com/items?itemName=AvaloniaTeam.AvaloniaVS>
+* For VS2017/2019: <https://marketplace.visualstudio.com/items?itemName=AvaloniaTeam.AvaloniaforVisualStudio>
+
+## OpenGL
+
+* <https://github.com/AvaloniaUI/Avalonia/discussions/6842#discussioncomment-1576834>
+  * <https://github.com/AvaloniaUI/Avalonia/pull/6391>
+* Vulkan: <https://github.com/AvaloniaUI/Avalonia/discussions/7137>
 
 ## Links
 
@@ -50,4 +56,3 @@
   * [UVtools](https://github.com/sn4k3/UVtools)
     > 3D Printing tool, uses OpenCV (EmguCV), no 3D, contains an "advanced" image box...
     ![uvtools](https://raw.githubusercontent.com/sn4k3/UVtools/master/UVtools.GUI/Images/Screenshots/UVtools_GUI_Islands.png)
-  * 
