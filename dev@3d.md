@@ -26,6 +26,31 @@
 
 ### Gui
 
+#### DearImGui
+
+* <https://github.com/ocornut/imgui>
+* <https://github.com/mellinoe/ImGui.NET>
+* Article: <https://ruurdsdevlog.wordpress.com/2020/03/07/c-desktop-application-with-dear-imgui/>
+* Screenshots: <https://github.com/ocornut/imgui/issues/2847>
+* Companion projects:
+  * ImGuiFreetype: <https://github.com/ocornut/imgui/blob/master/misc/freetype/imgui_freetype.h>, <https://github.com/ocornut/imgui/issues/618>
+  * ImGuiFontStudio: <https://github.com/aiekick/ImGuiFontStudio>
+* Styling: <https://github.com/ocornut/imgui/issues/4722>
+  * ![s1](https://user-images.githubusercontent.com/8225057/83686737-094a8e00-a5eb-11ea-9046-3b9f1c4b5e62.png)
+  * ![s2](https://user-images.githubusercontent.com/8225057/101669949-e1812a80-3a52-11eb-8e1b-b93baf73f7ed.png) ![s3](https://user-images.githubusercontent.com/8225057/101669972-e80fa200-3a52-11eb-97cf-ff12cbd5e45e.png)
+  * ![s4](https://user-images.githubusercontent.com/8225057/141762569-92d0ff1d-1bb0-49ee-84a7-56157903c420.png) ![s5](https://user-images.githubusercontent.com/8225057/141763071-bb0fc6aa-3f37-4a0a-89e6-ddb48c65f411.png)
+
+### ImGui.NET
+
+* rgat: <https://github.com/ncatlin/rgat> (See also <https://ncatlin.github.io/rgatPages/tracing/2021/11/19/visualising-hello-world.html>)
+  * ![rgat](https://camo.githubusercontent.com/e76a2d40d2a7d4ad1a3444838aa9f6ab29247e0e6d6a59ba4f7c897fbcaf48bf/68747470733a2f2f6e6361746c696e2e6769746875622e696f2f7267617450616765732f696d672f706c6f746769662e676966)
+* Cafe Shader Studio: <https://github.com/KillzXGaming/Cafe-Shader-Studio>
+* ![Cafe Shader Studio](https://user-images.githubusercontent.com/13475262/115976415-eba45100-a53b-11eb-9893-a6988c57e7d6.png)
+
+#### Others
+
+* Adrien Heruble's imgui: <https://github.com/AdrienHerubel/imgui>
+
 * SO Questions, Youtube Videos, Articles:
   * <https://gamedev.stackexchange.com/questions/3617/good-gui-for-opengl>
   * <https://gamedev.stackexchange.com/questions/24103/immediate-gui-yae-or-nay>
@@ -39,15 +64,6 @@
     * See also <https://gist.github.com/mochja/c4788a4801885b58c1e38d7fb4c091a9>
   * [C++ OpenGL GUI](https://www.youtube.com/watch?v=3Ig7ijHNNh4)
   * [Developing Graphical user interface widgets with OpenGL](http://www.cs.sjsu.edu/~bruce/fall_2016_cs_116a_lecture_developing_graphical_user_interface_widgets_with_opengl.html)
-* Dear ImGui
-  * <https://github.com/ocornut/imgui>
-  * <https://github.com/mellinoe/ImGui.NET>
-  * Article: <https://ruurdsdevlog.wordpress.com/2020/03/07/c-desktop-application-with-dear-imgui/>
-  * Screenshots: <https://github.com/ocornut/imgui/issues/2847>
-  * Companion projects:
-    * ImGuiFreetype: <https://github.com/ocornut/imgui/blob/master/misc/freetype/imgui_freetype.h>, <https://github.com/ocornut/imgui/issues/618>
-    * ImGuiFontStudio: <https://github.com/aiekick/ImGuiFontStudio>
-* Adrien Heruble's imgui: <https://github.com/AdrienHerubel/imgui>
 * NanoGUI
   * <https://github.com/wjakob/nanogui>
   * NanoVG: <https://github.com/memononen/NanoVG>
@@ -87,6 +103,14 @@
 ### Screenshots
 
 #### Dear ImGui
+
+![Dear ImGUI 1.86](https://user-images.githubusercontent.com/1991296/139575872-af594c30-e77a-4655-9de0-9dad25a4cf39.gif)
+
+![Dear ImGUI 1.86](https://user-images.githubusercontent.com/8225057/140297918-81e23ddc-7a03-4fd1-9291-ed09d4873442.jpg)
+
+[Luapad](https://coffeecupentertainment.com/static/luapad/luapad.html):
+
+![Dear ImGUI 1.85](https://user-images.githubusercontent.com/22665978/132129920-c130b94e-0bda-4cc6-b253-3f626b5fb351.png)
 
 ![Dear ImGUI](https://raw.githubusercontent.com/wiki/ocornut/imgui/web/v167/v167-misc.png)
 
