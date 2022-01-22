@@ -1,14 +1,9 @@
 # .NET Tools, Tips n' Tricks
 
-## .NET 5
+## .NET 5/6
 
 * [Improvements in native code interop in .NET 5.0](https://devblogs.microsoft.com/dotnet/improvements-in-native-code-interop-in-net-5-0/)
   * <https://github.com/dotnet/runtime/issues/40484>
-  * C++ Interop
-    * <https://github.com/microsoft/clangsharp> -> <https://github.com/microsoft/ClangSharp/tree/master/sources/ClangSharpPInvokeGenerator>
-    * **<https://github.com/mono/CppSharp>**
-      * Used by QtSharp, MonoGame, LLDBSharp, Xamarin... 
-    * <http://www.swig.org/>
 * [Breaking Change: .NET Docker Repo Name Change](https://github.com/dotnet/dotnet-docker/issues/2375)
   * [.NET Runtime](https://hub.docker.com/_/microsoft-dotnet-runtime/)
 * [GitHub & Azure DevOps Microsoft-Hosted agents](https://github.com/actions/virtual-environments/issues/1891)
@@ -19,9 +14,37 @@
   * [Upgrading our .NET Core 3.1 project to .NET 5](https://samlearnsazure.blog/2020/10/02/upgrading-our-net-core-3-1-project-to-net-5/)
   * **[.NET 5 Breaking Changes](https://blog.miguelbernard.com/net-5-the-breaking-changes-you-need-to-know-about/)**
 
-### Multi-platform, SDK detection, and more
+### Multi-platform, SDK detection, Interop, and more
 
 * [The Road to Cross-Platform Setup & Bootstrapping in .NET](https://ithrowexceptions.com/2020/07/01/road-to-cross-platform-setup-and-bootstrapping-in-dotnet.html)
+* C++ Interop
+  * <https://github.com/microsoft/clangsharp> -> <https://github.com/microsoft/ClangSharp/tree/master/sources/ClangSharpPInvokeGenerator>
+  * **<https://github.com/mono/CppSharp>**
+    * Used by QtSharp, MonoGame, LLDBSharp, Xamarin...
+  * <http://www.swig.org/>
+* [SO: Cross platform C++ in C# .net Core/5 application](https://stackoverflow.com/questions/65968143/cross-platform-c-in-c-sharp-net-core-5-application)
+  * <https://github.com/xanatos/CSharpCPlusPlusInteropSamples>
+* CLANG/CMake in VS:
+  * <https://docs.microsoft.com/en-us/cpp/build/clang-support-msbuild?view=msvc-170>
+  * <https://docs.microsoft.com/en-us/cpp/build/cmake-projects-in-visual-studio?view=msvc-170>
+  * <https://docs.microsoft.com/en-us/cpp/linux/cmake-linux-project?view=msvc-170>
+  * <https://docs.microsoft.com/en-us/cpp/build/get-started-linux-cmake?view=msvc-170>
+* Porting C++/CLI to .NET Core - Example:
+  * <https://devblogs.microsoft.com/cppblog/porting-a-c-cli-project-to-net-core/>
+    * <https://github.com/mjrousos/CppCliMigrationSample>
+* SLN Handling
+  * [slngen](https://microsoft.github.io/slngen/)
+* Example multi-platform libs
+  * <https://github.com/ryancheung/FreeTypeSharp/blob/main/FreeTypeSharp/FreeTypeSharp.csproj>
+  * <https://github.com/freetype/freetype>
+  * <https://github.com/bulletphysics/bullet3.git> (used by VS Tutorial [here](https://docs.microsoft.com/en-us/cpp/build/get-started-linux-cmake?view=msvc-170))
+* How to install latest clang:
+  * Linux
+    * use this? <https://apt.llvm.org/>
+  * Windows
+    * go to <https://github.com/llvm/llvm-project/releases/tag/llvmorg-13.0.0>
+    * download & execute <https://github.com/llvm/llvm-project/releases/download/llvmorg-13.0.0/LLVM-13.0.0-win64.exe>
+    * Add to the system path for all users! (into C:\Program Files\LLVM)
 
 ## SDK Style & .NET CLI
 
