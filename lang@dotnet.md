@@ -34,6 +34,8 @@
     * <https://github.com/mjrousos/CppCliMigrationSample>
 * SLN Handling
   * [slngen](https://microsoft.github.io/slngen/)
+* CMake/WSL Support in VS
+  * <https://devblogs.microsoft.com/cppblog/build-and-debug-c-with-wsl-2-distributions-and-visual-studio-2022/>
 * Example multi-platform libs
   * <https://github.com/ryancheung/FreeTypeSharp/blob/main/FreeTypeSharp/FreeTypeSharp.csproj>
   * <https://github.com/freetype/freetype>
