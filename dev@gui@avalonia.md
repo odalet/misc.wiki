@@ -10,6 +10,9 @@
 * <https://github.com/AvaloniaUI/Avalonia/discussions/6842#discussioncomment-1576834>
   * <https://github.com/AvaloniaUI/Avalonia/pull/6391>
 * Vulkan: <https://github.com/AvaloniaUI/Avalonia/discussions/7137>
+* OpenTK binding: <https://github.com/SamboyCoding/OpenTKAvalonia>
+* Example OpenGL Rendering: <https://github.com/emmauss/Ryujinx/blob/avalonia/Ryujinx.Ava/Ui/Controls/OpenGlRenderer.cs>
+* TODO: <https://github.com/AvaloniaUI/Avalonia/issues/7519>
 
 ## Links
 
