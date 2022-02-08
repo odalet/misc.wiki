@@ -4,6 +4,11 @@
 
 * For VS2022: <https://marketplace.visualstudio.com/items?itemName=AvaloniaTeam.AvaloniaVS>
 * For VS2017/2019: <https://marketplace.visualstudio.com/items?itemName=AvaloniaTeam.AvaloniaforVisualStudio>
+* Issues:
+  * <https://github.com/AvaloniaUI/AvaloniaVS/issues/108>
+  * <https://github.com/AvaloniaUI/AvaloniaVS/pull/116>
+  * <https://github.com/AvaloniaUI/AvaloniaVS/issues/117>
+  * <https://github.com/AvaloniaUI/AvaloniaVS/issues/231>
 
 ## OpenGL
 
