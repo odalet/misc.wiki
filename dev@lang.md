@@ -199,7 +199,7 @@ function main() {
 }
 ```
 
-### Other ones (toy languages)
+### Other ones (toy & small languages)
 
 * [Aki](https://github.com/syegulalp/Akilang) - a compiler for a simple language, built with Python 3.6+ and the LLVM framework by way of the llvmlite library
   * Windows-only
@@ -212,3 +212,7 @@ function main() {
 * [Tiny C](http://www.iro.umontreal.ca/~felipe/IFT2030-Automne2002/Complements/tinyc.c)
 * [Simple MSIL Compiler](https://github.com/bencz/Simple-MSIL-Compiler) - C -> IL
 * [Wren](https://github.com/wren-lang/wren)
+* Micro language (math expr parser with .NET API support):
+  * <https://www.codeproject.com/Articles/1108939/MAGES-Ultimate-Scripting-for-NET>
+  * <https://github.com/FlorianRappl/Mages>
+  * <https://github.com/FlorianRappl/YAMP>
