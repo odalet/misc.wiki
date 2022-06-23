@@ -35,17 +35,21 @@
   * Compiler Design (Lexical analysis): <https://www.tutorialspoint.com/compiler_design/compiler_design_lexical_analysis.htm>
   * Compiler Construction/Lexical analysis: <https://en.wikibooks.org/wiki/Compiler_Construction/Lexical_analysis>
 
-### LLVM
-
-* <http://llvm.org/docs/LangRef.html>
-* <https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html>
-
 ### Wikipedia
 
 * <https://en.wikipedia.org/wiki/Operator-precedence_parser>
 * <https://en.wikipedia.org/wiki/Shunting-yard_algorithm>  
 
 ## Code / sample languages
+
+### C
+
+* [chibicc: A Small C Compiler](https://github.com/rui314/chibicc)
+  * [An Incremental Approach to Compiler Construction](http://scheme2006.cs.uchicago.edu/11-ghuloum.pdf)
+  * <https://github.com/rui314/8cc>
+* [tcc](https://bellard.org/tcc/)
+* [lcc](https://github.com/drh/lcc)
+  * Companion book: <https://drh.github.io/lcc/>
 
 ### XSharp
 
@@ -99,6 +103,8 @@
 
 ### LLVM
 
+* <http://llvm.org/docs/LangRef.html>
+* <https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html>
 * [Mapping High Level Constructs to LLVM IR](https://mapping-high-level-constructs-to-llvm-ir.readthedocs.io/en/latest/README.html)
 
 ### IL

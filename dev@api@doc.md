@@ -1,4 +1,39 @@
-# API Documentation Tools
+# API Documentation Tools & Diagrams as Code
+
+## Diagraming
+
+**<https://www.thoughtworks.com/radar/techniques/diagrams-as-code>**
+
+* [Diagrams](https://diagrams.mingrammer.com/)
+* [Structurizr](https://structurizr.com/dsl)
+* [Asciidoctor Diagrams](https://docs.asciidoctor.org/diagram-extension/latest/)
+* [WebSequenceDiagrams](https://www.websequencediagrams.com/)
+* [PlantUML](https://plantuml.com/en/)
+* [Graphviz](https://graphviz.org/)
+
+### Markdown diagraming
+
+* <https://support.typora.io/Draw-Diagrams-With-Markdown/> // Editor _beta_
+  * <https://bramp.github.io/js-sequence-diagrams/>
+  * <http://flowchart.js.org/>
+* **Mermaid**: <https://mermaidjs.github.io/>
+  * [Markdown Plus](https://mdp.tylingsoft.com/) - Markdown editor with extra features
+  * [gitbook-plugin](https://github.com/JozoVilcek/gitbook-plugin-mermaid)
+    * <https://github.com/GitbookIO/gitbook>
+    * <https://legacy.gitbook.com/editor>  
+  * [Confluence plugin](https://marketplace.atlassian.com/apps/1214124/mermaid-plugin-for-confluence?hosting=server&tab=overview)
+  * [Using mermaid via docpad](http://nauvalatmaja.com/2015/01/13/rendering-mermaid-in-docpad/)
+  * [Using mermaid in Jekyll](https://rubygems.org/gems/jekyll-mermaid/versions/1.0.0)
+  * [Using mermaid via Octopress](http://mostlyblather.com/blog/2015/05/23/mermaid-jekyll-octopress/)
+  * [Using mermaid via Gatsby](https://github.com/konsumer/gatsby-remark-graph)
+    * <https://www.gatsbyjs.org/>
+  * [Mardown editor Haroopad](http://pad.haroopress.com/user.html) // Editor _beta_
+  * [Sphinx extension](https://github.com/mgaitan/sphinxcontrib-mermaid) // Python
+  * [Pandoc filter](https://github.com/raghur/mermaid-filter)
+    * <https://pandoc.org/>
+  * [hads](https://github.com/sinedied/hads)
+  * [Mermaid Preview for VS Code](https://marketplace.visualstudio.com/items?itemName=vstirbu.vscode-mermaid-preview) // Editor
+  * [Package for Sublime Text 3](https://packagecontrol.io/packages/Mermaid) // Editor
 
 ## Wyam (.NET)
 
@@ -15,7 +50,7 @@
 
 <https://github.com/lord/slate>, <https://github.com/lord/slate>
 
-* <https://lord.github.io/slate/#introduction> 
+* <https://lord.github.io/slate/#introduction>
 * Versioning: <https://github.com/lord/slate/issues/479>, <https://github.com/lord/slate/issues/138> --> Open Issue :(
   * Example (with hacky versioning): <http://lfex.github.io/lhc/current/>
 * 2-column layout?
@@ -42,7 +77,7 @@
 
 * Example: <http://project-osrm.org/docs/v5.10.0/api/#general-options>
 
-### Tests
+### Docbox Tests
 
 * multi-lang: ok
 * automatic layout from file-system: doable, but work to do...
@@ -61,7 +96,7 @@
 * Help:
   * <https://luctst.github.io/docusaurus-starter-pack/docs/sidebar.html>
 
-### Tests
+### Docusaurus Tests
 
 * Adaptation of **BuckleScript** Doc Site: <https://github.com/BuckleScript/bucklescript.github.io>
   * multi-lang: tweaked _website\static\css\custom.css_, _website\static\js\toggleSyntaxButton.js_
@@ -137,47 +172,17 @@
 * ~~<https://apiblueprint.org/>~~
 * ~~<https://dotnet.github.io/docfx/>~~
 
-## Inspiration
-
-* Ably
-  * Lang selection: <https://www.ably.io/documentation/mqtt>, <https://www.ably.io/documentation/quick-start-guide>
-  * Version selection: <https://www.ably.io/documentation/realtime>
-  * Source (in [Textile](https://textile-lang.com/)): <https://github.com/ably/docs>
-    * Master branch published here: <https://docs.ably.io/>
-
 ## Misc
 
 * Running node in production: <http://pm2.keymetrics.io/> (grabbed from <https://github.com/Matterwiki/Matterwiki>)
-
-## G: markdown diagram
-
-* <https://support.typora.io/Draw-Diagrams-With-Markdown/> // Editor _beta_
-  * <https://bramp.github.io/js-sequence-diagrams/> 
-  * <http://flowchart.js.org/>
-* **Mermaid**: <https://mermaidjs.github.io/>
-  * [Markdown Plus](https://mdp.tylingsoft.com/) - Markdown editor with extra features
-  * [gitbook-plugin](https://github.com/JozoVilcek/gitbook-plugin-mermaid)
-    * <https://github.com/GitbookIO/gitbook>
-    * <https://legacy.gitbook.com/editor>  
-  * [Confluence plugin](https://marketplace.atlassian.com/apps/1214124/mermaid-plugin-for-confluence?hosting=server&tab=overview)
-  * [Using mermaid via docpad](http://nauvalatmaja.com/2015/01/13/rendering-mermaid-in-docpad/)
-  * [Using mermaid in Jekyll](https://rubygems.org/gems/jekyll-mermaid/versions/1.0.0)
-  * [Using mermaid via Octopress](http://mostlyblather.com/blog/2015/05/23/mermaid-jekyll-octopress/)
-  * [Using mermaid via Gatsby](https://github.com/konsumer/gatsby-remark-graph)
-    * <https://www.gatsbyjs.org/>
-  * [Mardown editor Haroopad](http://pad.haroopress.com/user.html) // Editor _beta_
-  * [Sphinx extension](https://github.com/mgaitan/sphinxcontrib-mermaid) // Python
-  * [Pandoc filter](https://github.com/raghur/mermaid-filter)
-    * <https://pandoc.org/>
-  * [hads](https://github.com/sinedied/hads)
-  * [Mermaid Preview for VS Code](https://marketplace.visualstudio.com/items?itemName=vstirbu.vscode-mermaid-preview) // Editor
-  * [Package for Sublime Text 3](https://packagecontrol.io/packages/Mermaid) // Editor
+* Markdown Lorem Ipsum: <https://jaspervdj.be/lorem-markdownum/>
+* Syntax: <https://daringfireball.net/projects/markdown/syntax>
 
 ## Asciidoc
 
 * <http://www.cirosantilli.com/markdown-style-guide/#use-asciidoc>
 * Diagramming:
-  * <https://asciidoctor.org/docs/asciidoctor-diagram/> 
+  * <https://asciidoctor.org/docs/asciidoctor-diagram/>
 * Antora: <https://antora.org/> (JS)
   * Showcase: <https://docs.antora.org/antora/2.0/install/install-antora/>
   * Insert an image: <https://docs.antora.org/antora/2.0/asciidoc/insert-image/>
@@ -195,15 +200,15 @@
 * Example of a huge adoc: <https://github.com/cirosantilli/linux-kernel-module-cheat/blob/v3.0/README.adoc>
 * Asciidoc doc: <http://www.methods.co.nz/asciidoc/userguide.html>
 
-## Misc
-
-* Markdown Lorem Ipsum: <https://jaspervdj.be/lorem-markdownum/>
-* Syntax: <https://daringfireball.net/projects/markdown/syntax>
-
 ----
 
 ## Inspiration
 
+* Ably
+  * Lang selection: <https://www.ably.io/documentation/mqtt>, <https://www.ably.io/documentation/quick-start-guide>
+  * Version selection: <https://www.ably.io/documentation/realtime>
+  * Source (in [Textile](https://textile-lang.com/)): <https://github.com/ably/docs>
+    * Master branch published here: <https://docs.ably.io/>
 * Stripe API: <https://stripe.com/docs/api>
 * <https://www.staticgen.com/>
   * <https://github.com/lord/slate/wiki/Slate-in-the-Wild>

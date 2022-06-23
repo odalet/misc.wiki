@@ -7,12 +7,13 @@
   * <https://stackoverflow.com/questions/14042630/how-to-generate-sounds-according-to-frequency>
   * <https://social.msdn.microsoft.com/Forums/vstudio/en-US/08d52d56-91cc-40d6-ab44-5be868cd0cf9/sound-synthesis-with-c?forum=netfxbcl>
   * <https://channel9.msdn.com/coding4fun/articles/Generating-Sound-Waves-with-C-Wave-Oscillators>
-  * `Console.Beep()`: 
+  * `Console.Beep()`:
+
   ```csharp
   // Beep at 5000 Hz for 1 second
   Console.Beep(5000, 1000);
   ```
- 
+
 ## Drawing things, Winforms, WPF
 
 * [Cyotek blog](https://www.cyotek.com/blog/)
@@ -209,7 +210,7 @@ Réussi(s) : Fake
 * Lucene.NET
 * [LunrCore, a lightweight search library for .NET](https://weblogs.asp.net/bleroy/lunrcore?WT.mc_id=DX_MVP4025064)
 
-## Misc
+## Misc misc
 
 * Single-file C libraries: [https://github.com/nothings/stb](https://github.com/nothings/stb)
 * **VS Build Tools: [https://alastaircrabtree.com/keeping-visual-studio-2017-build-tools-up-to-date/](https://alastaircrabtree.com/keeping-visual-studio-2017-build-tools-up-to-date/)**
@@ -217,4 +218,3 @@ Réussi(s) : Fake
 * JS Charting Libs: [https://blog.logrocket.com/comparing-the-most-popular-javascript-charting-libraries-f76fbe59ffd0](https://blog.logrocket.com/comparing-the-most-popular-javascript-charting-libraries-f76fbe59ffd0)
 * [Reading DOOM WAD Files](https://www.cyotek.com/blog/reading-doom-wad-files)
 * [free-programming-books](https://ebookfoundation.github.io/free-programming-books/)
-

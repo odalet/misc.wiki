@@ -63,3 +63,10 @@ X-compil: [Compilation](dev@os@compilation.md)
 
 * Free Live OS Zoo: **<http://floz.v2.cs.unibo.it:8880/>**
   * Wayback Machine: <https://web.archive.org/web/20130627052645/http://floz.v2.cs.unibo.it:8880/>
+
+## Weird hairy stuff!
+
+* [Justine Tunney's Web Page](https://justine.lol/)
+  * [Cosmopolitan Libc](https://justine.lol/cosmopolitan/) -> <https://github.com/jart/cosmopolitan>
+  * [αcτµαlly pδrταblε εxεcµταblε](https://justine.lol/ape.html)
+  * [Blinkenlights (emulator/debugger)](https://justine.lol/blinkenlights/)
