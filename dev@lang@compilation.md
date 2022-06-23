@@ -12,7 +12,12 @@
 
 ### Books
 
-* [Crafting Interpreters](https://craftinginterpreters.com/)
+* ~~[Crafting Interpreters](https://craftinginterpreters.com/)~~
+  * Wayback Machine:
+    * <https://web.archive.org/web/*/https://craftinginterpreters.com/>
+    * <https://web.archive.org/web/20220424045616/https://craftinginterpreters.com/sample.pdf>
+  * Other works by the author:
+    * <https://web.archive.org/web/20220611091546/http://gameprogrammingpatterns.com/sample.pdf>
 
 ### Scholar
 
