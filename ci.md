@@ -1,5 +1,14 @@
 # Continuous Integration
 
+## Worth looking at
+
+* [dotnet-releaser](https://github.com/xoofx/dotnet-releaser):
+
+  dotnet-releaser is an all-in-one command line tool that fully automates the release
+  cycle of your .NET libraries and applications to NuGet and GitHub by building, testing,
+  running coverage, cross-compiling, packaging, creating release notes from PR/commits and
+  publishing.
+
 ## Gitlab
 
 ### Resources
