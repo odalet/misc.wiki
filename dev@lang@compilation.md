@@ -80,6 +80,19 @@
 * <https://web.archive.org/web/2005*/http://iti.spbu.ru/eng/grants/Cflat.asp>
 * <https://web.archive.org/web/20051003220405/http://iti.spbu.ru/eng/grants/Cflat.asp>  
 
+### Pony
+
+* <https://github.com/ponylang/ponyc>
+  * <https://www.ponylang.io/learn/>
+  * <https://www.ponylang.io/discover/>
+  * <https://playground.ponylang.io/>
+
+### Stark
+
+* <https://github.com/stark-lang/stark>
+  * <https://xoofx.com/blog/2020/03/06/stark-language-frontend-compiler/>
+  * <https://xoofx.com/blog/2020/03/05/stark-melody-dotnet-sel4/>
+
 ### C++ based Lexer/Parser (VS Magazine)
 
 * <https://visualstudiomagazine.com/articles/2014/05/01/how-to-write-your-own-compiler-part-1.aspx>
