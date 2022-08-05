@@ -11,6 +11,10 @@
 
 ## Gitlab
 
+### Documentation Generation
+
+* [Document generator for Gitlab : from Markdown to PDF](https://mathieupassenaud.fr/markdown-pdf/)
+
 ### Resources
 
 * [CI/CD Examples](https://docs.gitlab.com/ee/ci/examples/)
