@@ -100,6 +100,8 @@
 ### JS
 
 * [JInt: Javascript Interpreter for .NET](https://github.com/sebastienros/jint)
+* JS + Wasm: <https://www.courier.com/blog/build-a-webassembly-language-lexing/>
+  * <https://github.com/drew-y/wispy>
 
 ## Misc Tricks
 
